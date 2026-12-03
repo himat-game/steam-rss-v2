@@ -64,11 +64,31 @@ def changes(old,new):
     return out
 
 def media(d):
+    def valid(v):
+        return isinstance(v,str) and v.startswith(("https://","http://"))
     for m in d.get("movies") or []:
-        mp4=m.get("mp4") or {}
-        v=mp4.get("max") or mp4.get("480")
-        if v and v.startswith("https://"): return m.get("thumbnail") or d.get("header_image",""),v
+        poster=m.get("thumbnail") or d.get("header_image","")
+        for key in ("mp4","webm"):
+            src=m.get(key) or {}
+            candidates=[src.get("max"),src.get("480")] if isinstance(src,dict) else [src]
+            for v in candidates:
+                if valid(v): return poster,v
+        for key in ("microtrailer","microtrailer_mp4","microtrailer_webm","hls_h264","hls_av1","dash_h264","dash_av1","dash_vp9"):
+            v=m.get(key)
+            if valid(v): return poster,v
+        for key,v in m.items():
+            if key.startswith(("hls_","dash_","microtrailer")) and valid(v):
+                return poster,v
+        if poster: return poster,""
     return d.get("header_image",""),""
+
+def video_type(url):
+    p=url.split("?",1)[0].lower()
+    if p.endswith(".m3u8"): return "application/vnd.apple.mpegurl"
+    if p.endswith(".mpd"): return "application/dash+xml"
+    if p.endswith(".webm"): return "video/webm"
+    if p.endswith(".mp4"): return "video/mp4"
+    return "application/octet-stream"
 
 def add(s,k,a,d,label,desc,stamp,identity,link=None):
     im,v=media(d)
@@ -94,8 +114,15 @@ def rss(k,rows):
             ET.SubElement(it,"{http://search.yahoo.com/mrss/}thumbnail",url=x["image"])
             body='<p><a href="'+(v or html.escape(x["link"],quote=True))+'"><img src="'+im+'"/></a></p>'
         if v:
-            ET.SubElement(it,"{http://search.yahoo.com/mrss/}content",url=x["video"],type="video/mp4",medium="video")
-            body='<video controls preload="none" poster="'+im+'" src="'+v+'"></video>'+body+'<p><a href="'+v+'">公式トレーラーを再生</a></p>'
+            mime=video_type(x["video"])
+            ET.SubElement(it,"{http://search.yahoo.com/mrss/}content",url=x["video"],type=mime,medium="video")
+            if mime in ("video/mp4","video/webm"):
+                body='<video controls preload="none" poster="'+im+'" src="'+v+'"></video><p><a href="'+v+'">公式トレーラーを再生</a></p>'+body
+            else:
+                store=html.escape(x["link"],quote=True)
+                body='<p><a href="'+store+'"><img src="'+im+'"/></a></p>' if im else ""
+                body+='<p><a href="'+store+'">Steamで公式トレーラーを再生</a></p>'
+                body+='<p><a href="'+v+'">動画ストリーム（対応プレーヤー用）</a></p>'
         ET.SubElement(it,"{http://purl.org/rss/1.0/modules/content/}encoded").text=body+"<p>"+html.escape(x["desc"])+"</p>"
     ET.indent(root)
     return ET.tostring(root,encoding="utf-8",xml_declaration=True)
