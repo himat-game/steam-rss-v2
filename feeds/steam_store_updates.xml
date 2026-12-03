@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
-    <title>Steam RSS v2 - steam_store_updates</title>
+    <title>Steam 発売・日本語対応情報</title>
     <link>https://github.com/himat-game/steam-rss-v2</link>
     <description>steam_store_updates</description>
     <language>ja</language>

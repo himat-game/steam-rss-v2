@@ -1,9 +1,90 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
-    <title>Steam RSS v2 - steam_new_store</title>
+    <title>Steam 新規ストア公開</title>
     <link>https://github.com/himat-game/steam-rss-v2</link>
     <description>steam_new_store</description>
     <language>ja</language>
+    <item>
+      <title>【新規公開】Backrooms : Zombie Crisis</title>
+      <link>https://store.steampowered.com/app/5642270/</link>
+      <description>A first-person 3D adventure action shooter set in the Backrooms with a zombie theme. You must hide from or fight zombies across different maze-like scenes. Along the way, weapons and items help you in combat or to solve puzzles. Players ultimately escape the maze.</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">6d2a190ab0c707e5f76e85d92eeb0839088c047d30ae9445771c827d75e559c5</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642270/935a79d23e06355976757ec7ca53ffc4d97e3b21/header.jpg?t=1796271870" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5642270/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642270/935a79d23e06355976757ec7ca53ffc4d97e3b21/header.jpg?t=1796271870"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A first-person 3D adventure action shooter set in the Backrooms with a zombie theme. You must hide from or fight zombies across different maze-like scenes. Along the way, weapons and items help you in combat or to solve puzzles. Players ultimately escape the maze.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Totality Online</title>
+      <link>https://store.steampowered.com/app/4154650/</link>
+      <description>A space sandbox MMO where all players share one galaxy on one server. Mine asteroids, build ships, haul cargo, trade with other players, explore hidden sites and fight pirates or pilots. Your skills grow while you use your gear, and you can't buy them with real money.</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">62c63ab05e9b06a4930adbcfdc6a1f1c6ce1bb0924671d6507c9139261991f28</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154650/475ad5f998a0f5f86a28e7d59796b0dbc45082db/header.jpg?t=1796271996" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4154650/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154650/475ad5f998a0f5f86a28e7d59796b0dbc45082db/header.jpg?t=1796271996"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A space sandbox MMO where all players share one galaxy on one server. Mine asteroids, build ships, haul cargo, trade with other players, explore hidden sites and fight pirates or pilots. Your skills grow while you use your gear, and you can&amp;#x27;t buy them with real money.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Dominotion</title>
+      <link>https://store.steampowered.com/app/5471260/</link>
+      <description>A tactical roguelike where every move is a chain reaction. Lay out your dominoes, fire the first piece, and watch the wave topple an army, while a ventriloquist dummy watches your every move.</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">db55bca5dc75e58d2b6b605a497907021dc591d853fdde91c00dad752dc45ac0</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471260/3f0909c01d687812458ab51a0c28868971a7aab5/header.jpg?t=1796272011" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5471260/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471260/3f0909c01d687812458ab51a0c28868971a7aab5/header.jpg?t=1796272011"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A tactical roguelike where every move is a chain reaction. Lay out your dominoes, fire the first piece, and watch the wave topple an army, while a ventriloquist dummy watches your every move.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Love Next Note</title>
+      <link>https://store.steampowered.com/app/4894850/</link>
+      <description>Join a local indie band and live a little outside the ordinary. When the music drowns out what’s left unsaid, can you still truly hear each other?</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">1870f5dad869aca080c27816fdc97696a1e2ccff611131c09b2b959a1b514014</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894850/03c3b3767544b0385d7869fc9f12ed9f79451d58/header.jpg?t=1796275340" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4894850/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894850/03c3b3767544b0385d7869fc9f12ed9f79451d58/header.jpg?t=1796275340"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Join a local indie band and live a little outside the ordinary. When the music drowns out what’s left unsaid, can you still truly hear each other?&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Sufferance</title>
+      <link>https://store.steampowered.com/app/5625380/</link>
+      <description>It is 1:26 AM. Daniel Mercer, a burned-out programmer, discards his resignation email and stays for one more task. Then the office becomes Attrition Penitentiary. A third-person psychological survival horror game about burnout and obligation, where all sentences are self-imposed.</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">0cd014bed1a311f1e882fc55e832ca4dd8ab483dcf97106f10bef784c67a95b1</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625380/f92d73f3c0faa97016e991cc6501d16574dd6512/header.jpg?t=1796275582" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5625380/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625380/f92d73f3c0faa97016e991cc6501d16574dd6512/header.jpg?t=1796275582"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;It is 1:26 AM. Daniel Mercer, a burned-out programmer, discards his resignation email and stays for one more task. Then the office becomes Attrition Penitentiary. A third-person psychological survival horror game about burnout and obligation, where all sentences are self-imposed.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Trifactor</title>
+      <link>https://store.steampowered.com/app/5572070/</link>
+      <description>A very simple poker game — calculate the total point value​ of the cards played × number of cards sharing the same suit​ × number of cards sharing the same rank. Pass each round by scoring higher than the target score. Collect chips with various effects during stages to build your own deck.</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">f0a571977d0a0cda52c650737da6fa5d5deaeb9cb81afa0034c6e2c0cb430f4b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572070/9b7b51d5e04543d1673a4592b34c5deceaf28565/header.jpg?t=1796276040" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5572070/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572070/9b7b51d5e04543d1673a4592b34c5deceaf28565/header.jpg?t=1796276040"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A very simple poker game — calculate the total point value​ of the cards played × number of cards sharing the same suit​ × number of cards sharing the same rank. Pass each round by scoring higher than the target score. Collect chips with various effects during stages to build your own deck.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Planet for Sale</title>
+      <link>https://store.steampowered.com/app/5625240/</link>
+      <description>A relaxing first-person gathering and automation game. Chop, mine and fish across a low-poly planet, ship everything off-world for cash, then build factories and automate production chains until you can complete the Great Portal and sell the whole planet.</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">0b2711486ff17930cf7197587c60dfd9e962a9e52a93648b2dfa71b82d35daf5</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625240/7fcc1b22a6feb0a59ad221bab6ebea1fd3c2ae25/header.jpg?t=1796276370" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5625240/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625240/7fcc1b22a6feb0a59ad221bab6ebea1fd3c2ae25/header.jpg?t=1796276370"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A relaxing first-person gathering and automation game. Chop, mine and fish across a low-poly planet, ship everything off-world for cash, then build factories and automate production chains until you can complete the Great Portal and sell the whole planet.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】SHE WANTS SUSHI</title>
+      <link>https://store.steampowered.com/app/5546180/</link>
+      <description>Make sushi. Feed the monster! Take on a deadly mission as a “feeder” in this co-op horror game for 1–4 players. Work together to fill the monster up. Mess up, and you’re the food!!</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">50324d2788e726af9f2af9066c0312c4fccb6dd9f12bae9f7355d59e8a3b52a6</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546180/68f05ffd3a09de37ab16377dcc17e92c8694778d/header.jpg?t=1796276883" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5546180/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546180/68f05ffd3a09de37ab16377dcc17e92c8694778d/header.jpg?t=1796276883"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Make sushi. Feed the monster! Take on a deadly mission as a “feeder” in this co-op horror game for 1–4 players. Work together to fill the monster up. Mess up, and you’re the food!!&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Chicken Coup</title>
+      <link>https://store.steampowered.com/app/5480850/</link>
+      <description>The revolution is here! Blend in with the thousands of chickens on the farm as you plan your escape. Or play as the Farmer and crush the rebellion. Chicken Coup is an asymmetrical PvP game where bombs, feathers, and rockets fly as the chickens fight for their freedom. Play with up to 10 players!</description>
+      <pubDate>Thu, 03 Dec 2026 05:59:47 GMT</pubDate>
+      <guid isPermaLink="false">bafd154997ab3c0104064c9200d54e2234ac97fbab3f98cb8ac752fb6e1ab059</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5480850/870dedcb741da2ab07ece33917ce32bb8b9d4f4b/header.jpg?t=1796277467" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5480850/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5480850/870dedcb741da2ab07ece33917ce32bb8b9d4f4b/header.jpg?t=1796277467"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The revolution is here! Blend in with the thousands of chickens on the farm as you plan your escape. Or play as the Farmer and crush the rebellion. Chicken Coup is an asymmetrical PvP game where bombs, feathers, and rockets fly as the chickens fight for their freedom. Play with up to 10 players!&lt;/p&gt;</content:encoded>
+    </item>
   </channel>
 </rss>
