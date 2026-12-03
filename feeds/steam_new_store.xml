@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Steam RSS v2 - steam_new_store</title>
+    <link>https://github.com/himat-game/steam-rss-v2</link>
+    <description>steam_new_store</description>
+    <language>ja</language>
+  </channel>
+</rss>
