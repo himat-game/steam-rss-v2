@@ -64,23 +64,48 @@ def changes(old,new):
     return out
 
 def media(d):
+    # Steam creates the microtrailer from the first visible trailer.
+    from urllib.parse import urlsplit, urlunsplit
     def valid(v):
-        return isinstance(v,str) and v.startswith(("https://","http://"))
-    for m in d.get("movies") or []:
-        poster=m.get("thumbnail") or d.get("header_image","")
-        for key in ("mp4","webm"):
-            src=m.get(key) or {}
-            candidates=[src.get("max"),src.get("480")] if isinstance(src,dict) else [src]
-            for v in candidates:
-                if valid(v): return poster,v
-        for key in ("microtrailer","microtrailer_mp4","microtrailer_webm","hls_h264","hls_av1","dash_h264","dash_av1","dash_vp9"):
-            v=m.get(key)
-            if valid(v): return poster,v
-        for key,v in m.items():
-            if key.startswith(("hls_","dash_","microtrailer")) and valid(v):
-                return poster,v
-        if poster: return poster,""
-    return d.get("header_image",""),""
+        return isinstance(v,str) and v.startswith("https://") and urlsplit(v).hostname.endswith((".steamstatic.com",".steamusercontent.com"))
+    def available(v):
+        global LAST
+        if time.monotonic()+12>DEADLINE: return False
+        time.sleep(max(0,LAST+1-time.monotonic()))
+        try:
+            with urlopen(Request(v,method="HEAD",headers={"User-Agent":"steam-rss-v2"}),timeout=8) as r:
+                return r.status==200 and r.headers.get("Content-Type","").startswith("video/")
+        except Exception:
+            return False
+        finally: LAST=time.monotonic()
+    movies=d.get("movies") or []
+    if not movies: return d.get("header_image",""),""
+    m=movies[0]
+    poster=m.get("thumbnail") or d.get("header_image","")
+    candidates=[]
+    for key,v in m.items():
+        if key.startswith("microtrailer"):
+            candidates.extend(v.values() if isinstance(v,dict) else [v])
+    for v in sorted((v for v in candidates if valid(v)),key=lambda v: not urlsplit(v).path.endswith(".mp4")):
+        if available(v): return poster,v
+    # Derive candidate sibling assets only from Steam-provided media URLs,
+    # and verify the content type before publishing.
+    for key,v in m.items():
+        if not key.startswith(("mp4","webm","hls","dash")): continue
+        for src in (v.values() if isinstance(v,dict) else [v]):
+            if not valid(src): continue
+            p=urlsplit(src)
+            if not p.path.endswith((".mp4",".webm",".m3u8",".mpd")): continue
+            base=p.path.rsplit("/",1)[0]
+            for parent in dict.fromkeys([base,base.rsplit("/",1)[0]]):
+                for ext in ("mp4","webm"):
+                    candidate=urlunsplit((p.scheme,p.netloc,parent+"/microtrailer."+ext,p.query,""))
+                    if candidate not in candidates:
+                        candidates.append(candidate)
+                        if available(candidate): return poster,candidate
+            # Bound extra probes per game.
+            return poster,""
+    return poster,""
 
 def video_type(url):
     p=url.split("?",1)[0].lower()
@@ -117,7 +142,7 @@ def rss(k,rows):
             mime=video_type(x["video"])
             ET.SubElement(it,"{http://search.yahoo.com/mrss/}content",url=x["video"],type=mime,medium="video")
             if mime in ("video/mp4","video/webm"):
-                body='<video controls preload="none" poster="'+im+'" src="'+v+'"></video><p><a href="'+v+'">公式トレーラーを再生</a></p>'+body
+                body='<video controls loop muted playsinline preload="none" poster="'+im+'" src="'+v+'"></video><p><a href="'+v+'">公式トレーラーを再生</a></p>'+body
             else:
                 store=html.escape(x["link"],quote=True)
                 body='<p><a href="'+store+'"><img src="'+im+'"/></a></p>' if im else ""
