@@ -6,10 +6,10 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path("feeds")
 STATE = Path("state.json")
-FEEDS = {"new":"steam_new_store","updates":"steam_store_updates","date":"steam_release_date","ja":"steam_japanese","release":"steam_released","major":"steam_major_updates"}
+FEEDS = {"new":"steam_new_store","updates":"steam_store_updates"}
+FEED_TITLES = {"new":"Steam 新規ストア公開","updates":"Steam 発売・日本語対応情報"}
 API = "https://api.steampowered.com/IStoreService/GetAppList/v1/"
 DETAIL = "https://store.steampowered.com/api/appdetails"
-NEWS = "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/"
 DEADLINE = 0
 LAST = 0
 class Deferred(Exception): pass
@@ -73,7 +73,7 @@ def media(d):
 def add(s,k,a,d,label,desc,stamp,identity,link=None):
     im,v=media(d)
     row={"title":"【"+label+"】"+d.get("name",a),"link":link or "https://store.steampowered.com/app/"+a+"/","desc":desc,"image":im,"video":v,"stamp":stamp,"guid":hashlib.sha256(identity.encode()).hexdigest()}
-    for key in ([k,"updates"] if k in ("date","ja","release") else [k]):
+    for key in [k]:
         rows=s["feeds"].setdefault(key,[])
         if not any(x["guid"]==row["guid"] for x in rows): rows.insert(0,row)
         del rows[200:]
@@ -83,7 +83,7 @@ def rss(k,rows):
     ET.register_namespace("content","http://purl.org/rss/1.0/modules/content/")
     root=ET.Element("rss",version="2.0")
     ch=ET.SubElement(root,"channel")
-    for tag,val in [("title","Steam RSS v2 - "+FEEDS[k]),("link","https://github.com/himat-game/steam-rss-v2"),("description",FEEDS[k]),("language","ja")]: ET.SubElement(ch,tag).text=val
+    for tag,val in [("title",FEED_TITLES[k]),("link","https://github.com/himat-game/steam-rss-v2"),("description",FEEDS[k]),("language","ja")]: ET.SubElement(ch,tag).text=val
     for x in rows:
         it=ET.SubElement(ch,"item")
         for tag,val in [("title",x["title"]),("link",x["link"]),("description",x["desc"]),("pubDate",email.utils.formatdate(x["stamp"],usegmt=True))]: ET.SubElement(it,tag).text=re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]","",val)
@@ -129,14 +129,20 @@ def main():
             new=snapshot(d); old=s["snapshots"].get(a)
             if q["new"]:
                 add(s,"new",a,d,"新規公開",d.get("short_description",""),now,"new:"+a)
-            for key,label,desc in changes(old,new):
-                add(s,key,a,d,label,desc,now,a+key+str(now)+desc)
+            events=changes(old,new)
+            if events:
+                label="・".join(e[1] for e in events)
+                desc=" / ".join(e[2] for e in events)
+                add(s,"updates",a,d,label,desc,now,a+":updates:"+str(now)+desc)
             s["snapshots"][a]={**(old or {}),**{k:v for k,v in new.items() if v is not None}}
             del s["queue"][a]
         except Deferred: break
         except Exception:
             q["tries"]+=1
             q["due"]=now+min(86400,300*2**min(8,q["tries"]))
+    # Keep only the two active feeds; preserve existing combined history.
+    s["feeds"]={k:s["feeds"].get(k,[]) for k in FEEDS}
+    s.pop("news_seen",None)
     ROOT.mkdir(exist_ok=True)
     for k,f in FEEDS.items(): (ROOT/(f+".xml")).write_bytes(rss(k,s["feeds"].get(k,[])))
     temp=STATE.with_suffix(".tmp")
