@@ -1,7 +1,7 @@
 name: Steam RSS v2 test
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '2-57/5 * * * *' # Offset from the top of the hour
   workflow_dispatch:
 permissions:
   contents: write
