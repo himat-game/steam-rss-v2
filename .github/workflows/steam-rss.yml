@@ -1,7 +1,7 @@
 name: Steam RSS v2 test
 on:
   schedule:
-    - cron: '3-58/5 * * * *'
+    - cron: '*/20 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
