@@ -11,7 +11,7 @@ concurrency:
 jobs:
   detect:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 18
     env:
       STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
     steps:
@@ -23,6 +23,7 @@ jobs:
         run: |
           test -n "$STEAM_WEB_API_KEY" || { echo "Steam API key missing"; exit 1; }
           python -m py_compile steam_rss.py
+          python -m unittest discover -s tests -v
           python steam_rss.py
           python -c "from pathlib import Path; from xml.etree import ElementTree as E; [E.parse(p) for p in Path('feeds').glob('*.xml')]"
       - name: Publish test feeds
