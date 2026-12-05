@@ -1,9 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Steam 発売・日本語対応情報</title>
     <link>https://github.com/himat-game/steam-rss-v2</link>
     <description>steam_store_updates</description>
     <language>ja</language>
+    <item>
+      <title>【発売日変更】Auto Supply Simulator</title>
+      <link>https://store.steampowered.com/app/5735060/</link>
+      <description>December 2026 → 16 Dec, 2026</description>
+      <pubDate>Sat, 05 Dec 2026 16:03:19 GMT</pubDate>
+      <guid isPermaLink="false">5a66e4daa441445e2b9c1b30c9000b2c897bbe0a466698d8d1a06fa091e182dd</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3/ss_f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3.1920x1080.jpg?t=1796482439" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3/ss_f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3.1920x1080.jpg?t=1796482439" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5735060/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3/ss_f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3.1920x1080.jpg?t=1796482439"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;December 2026 → 16 Dec, 2026&lt;/p&gt;</content:encoded>
+    </item>
   </channel>
 </rss>
