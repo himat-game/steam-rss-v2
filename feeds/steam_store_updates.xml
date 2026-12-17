@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日決定】Aestra: The Last Wish</title>
+      <link>https://store.steampowered.com/app/5275580/</link>
+      <description>Coming soon → 7 Jan, 2027</description>
+      <pubDate>Thu, 17 Dec 2026 11:37:30 GMT</pubDate>
+      <guid isPermaLink="false">930222dbf9d5dad544966e47d361c1ab876241ab7f41e60e8aff023d849f01db</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275580/386f678e5f356cf1d38cc74c03a3693afc44daa3/ss_386f678e5f356cf1d38cc74c03a3693afc44daa3.1920x1080.jpg?t=1797505804" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275580/386f678e5f356cf1d38cc74c03a3693afc44daa3/ss_386f678e5f356cf1d38cc74c03a3693afc44daa3.1920x1080.jpg?t=1797505804" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5275580/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275580/386f678e5f356cf1d38cc74c03a3693afc44daa3/ss_386f678e5f356cf1d38cc74c03a3693afc44daa3.1920x1080.jpg?t=1797505804"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 7 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Get Lost</title>
       <link>https://store.steampowered.com/app/5591300/</link>
       <description>Q1 2027 → 1 Jan, 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677180/e660c24d3e20c472f64ed4115310a6a25fa3da44/ss_e660c24d3e20c472f64ed4115310a6a25fa3da44.1920x1080.jpg?t=1796607098" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677180/e660c24d3e20c472f64ed4115310a6a25fa3da44/ss_e660c24d3e20c472f64ed4115310a6a25fa3da44.1920x1080.jpg?t=1796607098" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5677180/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677180/e660c24d3e20c472f64ed4115310a6a25fa3da44/ss_e660c24d3e20c472f64ed4115310a6a25fa3da44.1920x1080.jpg?t=1796607098"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;6 Dec, 2026 → December 2026&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】RelicFairy</title>
-      <link>https://store.steampowered.com/app/4488270/</link>
-      <description>正式発売</description>
-      <pubDate>Sun, 06 Dec 2026 20:55:59 GMT</pubDate>
-      <guid isPermaLink="false">e7222d580b2b746893ce430098e367842296d941788577ba316f1f23f80602da</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488270/ee27a794dfe84b5169f13908c034540f172adb8b/ss_ee27a794dfe84b5169f13908c034540f172adb8b.1920x1080.jpg?t=1796292130" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488270/ee27a794dfe84b5169f13908c034540f172adb8b/ss_ee27a794dfe84b5169f13908c034540f172adb8b.1920x1080.jpg?t=1796292130" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4488270/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488270/ee27a794dfe84b5169f13908c034540f172adb8b/ss_ee27a794dfe84b5169f13908c034540f172adb8b.1920x1080.jpg?t=1796292130"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
