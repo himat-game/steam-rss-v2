@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】TongTongTongTong</title>
+      <link>https://store.steampowered.com/app/5762110/</link>
+      <description>15 Dec, 2026 → Coming soon</description>
+      <pubDate>Thu, 17 Dec 2026 14:07:30 GMT</pubDate>
+      <guid isPermaLink="false">db3d0920e01840da917cc27f339c68827159c182cec957b37316423c2de35556</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762110/b52d3f2b23aaba81b5a665fb7de649abf72fcb1a/ss_b52d3f2b23aaba81b5a665fb7de649abf72fcb1a.1920x1080.jpg?t=1796984772" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762110/b52d3f2b23aaba81b5a665fb7de649abf72fcb1a/ss_b52d3f2b23aaba81b5a665fb7de649abf72fcb1a.1920x1080.jpg?t=1796984772" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5762110/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762110/b52d3f2b23aaba81b5a665fb7de649abf72fcb1a/ss_b52d3f2b23aaba81b5a665fb7de649abf72fcb1a.1920x1080.jpg?t=1796984772"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;15 Dec, 2026 → Coming soon&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Merge The Kitty</title>
+      <link>https://store.steampowered.com/app/5187420/</link>
+      <description>December 2026 → 24 Dec, 2026</description>
+      <pubDate>Thu, 17 Dec 2026 14:07:30 GMT</pubDate>
+      <guid isPermaLink="false">e406292dc329254f9cfee0881fb92b1b06e24b62a3845fbab6070144ae2a29ee</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187420/9c2de48ef8baa7329a7964153eb40966e885f1bf/ss_9c2de48ef8baa7329a7964153eb40966e885f1bf.1920x1080.jpg?t=1797515618" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187420/9c2de48ef8baa7329a7964153eb40966e885f1bf/ss_9c2de48ef8baa7329a7964153eb40966e885f1bf.1920x1080.jpg?t=1797515618" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5187420/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187420/9c2de48ef8baa7329a7964153eb40966e885f1bf/ss_9c2de48ef8baa7329a7964153eb40966e885f1bf.1920x1080.jpg?t=1797515618"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;December 2026 → 24 Dec, 2026&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Greedy Wizards</title>
+      <link>https://store.steampowered.com/app/5650380/</link>
+      <description>Q1 2027 → 11 Feb, 2027</description>
+      <pubDate>Thu, 17 Dec 2026 14:07:30 GMT</pubDate>
+      <guid isPermaLink="false">ae17bad2367f2c856f199b4168dc2f3256978ab85ce9cb4770629d7777cf7b38</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650380/196ef0e085b4666e1a401910de9a4cb7d2e2e851/ss_196ef0e085b4666e1a401910de9a4cb7d2e2e851.1920x1080.jpg?t=1797515636" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650380/196ef0e085b4666e1a401910de9a4cb7d2e2e851/ss_196ef0e085b4666e1a401910de9a4cb7d2e2e851.1920x1080.jpg?t=1797515636" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5650380/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650380/196ef0e085b4666e1a401910de9a4cb7d2e2e851/ss_196ef0e085b4666e1a401910de9a4cb7d2e2e851.1920x1080.jpg?t=1797515636"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → 11 Feb, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】The Chronicles of Jaruu Tenk</title>
       <link>https://store.steampowered.com/app/5817290/</link>
       <description>March 2027 → January 2027</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1796720018" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1796720018" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5622630/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1796720018"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → January 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】ZANSHIN</title>
-      <link>https://store.steampowered.com/app/5012150/</link>
-      <description>April 2027 → February 2027</description>
-      <pubDate>Tue, 08 Dec 2026 11:54:50 GMT</pubDate>
-      <guid isPermaLink="false">67aa2dcc76e4cb56fb4158c834433b0ac419b989f6641e324ac68384ff2c43c6</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012150/9e06838376b49fc55cc0f9c3ee8d0f16dbbfbfcd/ss_9e06838376b49fc55cc0f9c3ee8d0f16dbbfbfcd.1920x1080.jpg?t=1796720438" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012150/9e06838376b49fc55cc0f9c3ee8d0f16dbbfbfcd/ss_9e06838376b49fc55cc0f9c3ee8d0f16dbbfbfcd.1920x1080.jpg?t=1796720438" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5012150/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012150/9e06838376b49fc55cc0f9c3ee8d0f16dbbfbfcd/ss_9e06838376b49fc55cc0f9c3ee8d0f16dbbfbfcd.1920x1080.jpg?t=1796720438"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;April 2027 → February 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本語対応追加】Sports In Motion</title>
-      <link>https://store.steampowered.com/app/5604910/</link>
-      <description>日本語対応が追加されました</description>
-      <pubDate>Tue, 08 Dec 2026 11:54:50 GMT</pubDate>
-      <guid isPermaLink="false">59ee53c0f0666da2b28104edad2c6d2783a212c7025b0cc5dec019e1b9a48396</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604910/2de555f3c8cd27f2b048630063ddae451324e014/ss_2de555f3c8cd27f2b048630063ddae451324e014.1920x1080.jpg?t=1796721964" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604910/2de555f3c8cd27f2b048630063ddae451324e014/ss_2de555f3c8cd27f2b048630063ddae451324e014.1920x1080.jpg?t=1796721964" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5604910/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604910/2de555f3c8cd27f2b048630063ddae451324e014/ss_2de555f3c8cd27f2b048630063ddae451324e014.1920x1080.jpg?t=1796721964"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本語対応追加】HEXponential: Engine Auto Battler</title>
-      <link>https://store.steampowered.com/app/5602710/</link>
-      <description>日本語対応が追加されました</description>
-      <pubDate>Tue, 08 Dec 2026 11:54:50 GMT</pubDate>
-      <guid isPermaLink="false">7fe00b55a837f68e8a7b73accb6f4a54837cccc193d1404bba276e0ea1866a7a</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602710/ceb1fe5fe4cde6ac62441f447efedce11f88f1ba/ss_ceb1fe5fe4cde6ac62441f447efedce11f88f1ba.1920x1080.jpg?t=1796722997" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602710/ceb1fe5fe4cde6ac62441f447efedce11f88f1ba/ss_ceb1fe5fe4cde6ac62441f447efedce11f88f1ba.1920x1080.jpg?t=1796722997" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5602710/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602710/ceb1fe5fe4cde6ac62441f447efedce11f88f1ba/ss_ceb1fe5fe4cde6ac62441f447efedce11f88f1ba.1920x1080.jpg?t=1796722997"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
