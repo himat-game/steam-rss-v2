@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【正式発売】lexiclix</title>
+      <link>https://store.steampowered.com/app/5562740/</link>
+      <description>正式発売</description>
+      <pubDate>Thu, 17 Dec 2026 15:37:31 GMT</pubDate>
+      <guid isPermaLink="false">f417e9d51d77496fa42c97a9053def9c6d470fabfe2883d2c0fba96d7da316f8</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562740/299ddc7f4532f0e9b78ba12bb11ac182810652e2/ss_299ddc7f4532f0e9b78ba12bb11ac182810652e2.1920x1080.jpg?t=1797520528" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562740/299ddc7f4532f0e9b78ba12bb11ac182810652e2/ss_299ddc7f4532f0e9b78ba12bb11ac182810652e2.1920x1080.jpg?t=1797520528" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5562740/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562740/299ddc7f4532f0e9b78ba12bb11ac182810652e2/ss_299ddc7f4532f0e9b78ba12bb11ac182810652e2.1920x1080.jpg?t=1797520528"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日決定】Harrowmore Manor</title>
       <link>https://store.steampowered.com/app/5681900/</link>
       <description>Coming soon → Q2 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274960/a0d1c36f87540d2538b1ffacfbae7bd8735250b9/ss_a0d1c36f87540d2538b1ffacfbae7bd8735250b9.1920x1080.jpg?t=1796786003" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274960/a0d1c36f87540d2538b1ffacfbae7bd8735250b9/ss_a0d1c36f87540d2538b1ffacfbae7bd8735250b9.1920x1080.jpg?t=1796786003" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3274960/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274960/a0d1c36f87540d2538b1ffacfbae7bd8735250b9/ss_a0d1c36f87540d2538b1ffacfbae7bd8735250b9.1920x1080.jpg?t=1796786003"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;December 2026 → Coming soon&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Midnight Garage</title>
-      <link>https://store.steampowered.com/app/5679980/</link>
-      <description>23 Dec, 2026 → 22 Dec, 2026</description>
-      <pubDate>Wed, 09 Dec 2026 07:29:09 GMT</pubDate>
-      <guid isPermaLink="false">2190552848a5870486ae11fa9686eda8b585064520124dda8ba6d7106569f958</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679980/ddac20ff380e3206bb5f2d4a4255a7313c0d05c0/ss_ddac20ff380e3206bb5f2d4a4255a7313c0d05c0.1920x1080.jpg?t=1796789611" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679980/ddac20ff380e3206bb5f2d4a4255a7313c0d05c0/ss_ddac20ff380e3206bb5f2d4a4255a7313c0d05c0.1920x1080.jpg?t=1796789611" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5679980/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679980/ddac20ff380e3206bb5f2d4a4255a7313c0d05c0/ss_ddac20ff380e3206bb5f2d4a4255a7313c0d05c0.1920x1080.jpg?t=1796789611"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;23 Dec, 2026 → 22 Dec, 2026&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
