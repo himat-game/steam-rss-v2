@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Commission Island委托岛</title>
+      <link>https://store.steampowered.com/app/5817740/</link>
+      <description>Explore a waterfront town as a shape-shifting slime. Leap, glide, and squeeze through tight spaces. Step through time gates to play through historical stories and challenges, or fish, farm, build, and visit nearby islands at your own pace.</description>
+      <pubDate>Fri, 18 Dec 2026 06:23:34 GMT</pubDate>
+      <guid isPermaLink="false">b43669d11c7e3501206c5c863fad850773a832b5e36af23513fddf888ec7796b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817740/a458bbf3ea2c9d125820f7259871f0a388f16e20/ss_a458bbf3ea2c9d125820f7259871f0a388f16e20.1920x1080.jpg?t=1797574999" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817740/a458bbf3ea2c9d125820f7259871f0a388f16e20/ss_a458bbf3ea2c9d125820f7259871f0a388f16e20.1920x1080.jpg?t=1797574999" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5817740/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817740/a458bbf3ea2c9d125820f7259871f0a388f16e20/ss_a458bbf3ea2c9d125820f7259871f0a388f16e20.1920x1080.jpg?t=1797574999"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Explore a waterfront town as a shape-shifting slime. Leap, glide, and squeeze through tight spaces. Step through time gates to play through historical stories and challenges, or fish, farm, build, and visit nearby islands at your own pace.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Garden of Gamelan</title>
       <link>https://store.steampowered.com/app/5854620/</link>
       <description>Meditative 3D movement platformer set in a surreal floating Zen garden. Chain massive leaps, wall-jumps and rail-grinds across sandy courtyards and floating islands of marble, all while your actions dynamically generate a reactive soundtrack. Optimise your route and get your time on the leaderboard.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788040/094b14161ed16e5e391789e36182d527a1fc957d/ss_094b14161ed16e5e391789e36182d527a1fc957d.1920x1080.jpg?t=1797418491" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788040/094b14161ed16e5e391789e36182d527a1fc957d/ss_094b14161ed16e5e391789e36182d527a1fc957d.1920x1080.jpg?t=1797418491" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5788040/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788040/094b14161ed16e5e391789e36182d527a1fc957d/ss_094b14161ed16e5e391789e36182d527a1fc957d.1920x1080.jpg?t=1797418491"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;You are a young demon who rents a space in hell. But in hell, rent is paid in human souls. So you raise your army and lead it into the lands of the living. Claim souls from the fallen enemies, upgrade your skills, and try to keep a low profile until you are ready to face the ultimate challenge.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Only Booze: Liquor Store Simulator - Prologue</title>
-      <link>https://store.steampowered.com/app/5787570/</link>
-      <description>When an alcoholic opens a liquor store… what could go wrong? Run, manage, and grow your own liquor empire in a dynamic market where prices change daily, trends shift overnight, and your reputation lives or dies on social media. This isn’t just another shop simulator. Welcome to OnlyBooze.</description>
-      <pubDate>Thu, 17 Dec 2026 04:52:32 GMT</pubDate>
-      <guid isPermaLink="false">a4fcb7adf0cb143169f4a4f707f03e621a6b809d68929351423f2ccedac5307f</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787570/d849f85414b79bf8d4c771efcfc762cd774b969f/ss_d849f85414b79bf8d4c771efcfc762cd774b969f.1920x1080.jpg?t=1797424644" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787570/d849f85414b79bf8d4c771efcfc762cd774b969f/ss_d849f85414b79bf8d4c771efcfc762cd774b969f.1920x1080.jpg?t=1797424644" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5787570/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787570/d849f85414b79bf8d4c771efcfc762cd774b969f/ss_d849f85414b79bf8d4c771efcfc762cd774b969f.1920x1080.jpg?t=1797424644"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;When an alcoholic opens a liquor store… what could go wrong? Run, manage, and grow your own liquor empire in a dynamic market where prices change daily, trends shift overnight, and your reputation lives or dies on social media. This isn’t just another shop simulator. Welcome to OnlyBooze.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>

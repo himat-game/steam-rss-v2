@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】破煞吧，大师！</title>
+      <link>https://store.steampowered.com/app/5508150/</link>
+      <description>11 Dec, 2026 → Coming soon</description>
+      <pubDate>Fri, 18 Dec 2026 06:23:34 GMT</pubDate>
+      <guid isPermaLink="false">26cd394197dd3066d19f86d7d4c56db7e65b40a07493ed29e50ec4ed36120dcf</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508150/9e638cf081d3fd27880003cbcf6105b10a7a2c8e/ss_9e638cf081d3fd27880003cbcf6105b10a7a2c8e.1920x1080.jpg?t=1796732508" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508150/9e638cf081d3fd27880003cbcf6105b10a7a2c8e/ss_9e638cf081d3fd27880003cbcf6105b10a7a2c8e.1920x1080.jpg?t=1796732508" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5508150/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508150/9e638cf081d3fd27880003cbcf6105b10a7a2c8e/ss_9e638cf081d3fd27880003cbcf6105b10a7a2c8e.1920x1080.jpg?t=1796732508"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;11 Dec, 2026 → Coming soon&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【正式発売】Anomaly Sweepers</title>
       <link>https://store.steampowered.com/app/4757770/</link>
       <description>正式発売</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5718180/2a8483adf997b7fe5d0f8972cf0d072a69ff26b2/ss_2a8483adf997b7fe5d0f8972cf0d072a69ff26b2.1920x1080.jpg?t=1797411321" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5718180/2a8483adf997b7fe5d0f8972cf0d072a69ff26b2/ss_2a8483adf997b7fe5d0f8972cf0d072a69ff26b2.1920x1080.jpg?t=1797411321" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5718180/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5718180/2a8483adf997b7fe5d0f8972cf0d072a69ff26b2/ss_2a8483adf997b7fe5d0f8972cf0d072a69ff26b2.1920x1080.jpg?t=1797411321"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Desktop Ranch</title>
-      <link>https://store.steampowered.com/app/5769960/</link>
-      <description>正式発売</description>
-      <pubDate>Thu, 17 Dec 2026 07:57:55 GMT</pubDate>
-      <guid isPermaLink="false">79f098e7c6010ecf40d8f40007eda853f98ef51bb7d022f2144ad39874361fb0</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769960/7318e4de3ab4ccaa8964a30ed960dc16696034c7/ss_7318e4de3ab4ccaa8964a30ed960dc16696034c7.1920x1080.jpg?t=1797411816" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769960/7318e4de3ab4ccaa8964a30ed960dc16696034c7/ss_7318e4de3ab4ccaa8964a30ed960dc16696034c7.1920x1080.jpg?t=1797411816" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5769960/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769960/7318e4de3ab4ccaa8964a30ed960dc16696034c7/ss_7318e4de3ab4ccaa8964a30ed960dc16696034c7.1920x1080.jpg?t=1797411816"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
