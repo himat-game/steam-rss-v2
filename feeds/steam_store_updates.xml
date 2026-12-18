@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Model Factory</title>
+      <link>https://store.steampowered.com/app/5671410/</link>
+      <description>December 2026 → January 2027</description>
+      <pubDate>Fri, 18 Dec 2026 00:48:26 GMT</pubDate>
+      <guid isPermaLink="false">b09d1f4e04598235044acf7678f0317297c32af8ef80224a1af5b21bdbd39f5d</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671410/36501670bb9e5c83e58793f09725f1fdac05c4b4/ss_36501670bb9e5c83e58793f09725f1fdac05c4b4.1920x1080.jpg?t=1797554374" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671410/36501670bb9e5c83e58793f09725f1fdac05c4b4/ss_36501670bb9e5c83e58793f09725f1fdac05c4b4.1920x1080.jpg?t=1797554374" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5671410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671410/36501670bb9e5c83e58793f09725f1fdac05c4b4/ss_36501670bb9e5c83e58793f09725f1fdac05c4b4.1920x1080.jpg?t=1797554374"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;December 2026 → January 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Zynthronauts</title>
       <link>https://store.steampowered.com/app/5223110/</link>
       <description>17 Dec, 2026 → Coming soon</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909780/c42b52d3309fc5bb80a4dd09457cc006fd102341/ss_c42b52d3309fc5bb80a4dd09457cc006fd102341.1920x1080.jpg?t=1797444010" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909780/c42b52d3309fc5bb80a4dd09457cc006fd102341/ss_c42b52d3309fc5bb80a4dd09457cc006fd102341.1920x1080.jpg?t=1797444010" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4909780/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909780/c42b52d3309fc5bb80a4dd09457cc006fd102341/ss_c42b52d3309fc5bb80a4dd09457cc006fd102341.1920x1080.jpg?t=1797444010"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】North Pole Returns</title>
-      <link>https://store.steampowered.com/app/5589680/</link>
-      <description>15 Dec, 2026 → 22 Dec, 2026</description>
-      <pubDate>Thu, 17 Dec 2026 07:32:31 GMT</pubDate>
-      <guid isPermaLink="false">afc0ba934394c3634e712aa37f5cd1e4fa632a40eb8302a84b9269fcbaadd209</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589680/25ba0a0c918490245265556b6ab762e074386938/ss_25ba0a0c918490245265556b6ab762e074386938.1920x1080.jpg?t=1797444800" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589680/25ba0a0c918490245265556b6ab762e074386938/ss_25ba0a0c918490245265556b6ab762e074386938.1920x1080.jpg?t=1797444800" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5589680/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589680/25ba0a0c918490245265556b6ab762e074386938/ss_25ba0a0c918490245265556b6ab762e074386938.1920x1080.jpg?t=1797444800"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;15 Dec, 2026 → 22 Dec, 2026&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
