@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Broken Accord</title>
+      <link>https://store.steampowered.com/app/5783930/</link>
+      <description>5 Jan, 2027 → 12 Jan, 2027</description>
+      <pubDate>Fri, 18 Dec 2026 04:17:48 GMT</pubDate>
+      <guid isPermaLink="false">6a3210e743f581137d9b7ac64660de44ce87230835bb1a46772697f2721d4ab0</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783930/7f6dfc53f3d5c5fb52fb87cc43b704b6d99b67e4/ss_7f6dfc53f3d5c5fb52fb87cc43b704b6d99b67e4.1920x1080.jpg?t=1797567088" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783930/7f6dfc53f3d5c5fb52fb87cc43b704b6d99b67e4/ss_7f6dfc53f3d5c5fb52fb87cc43b704b6d99b67e4.1920x1080.jpg?t=1797567088" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5783930/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783930/7f6dfc53f3d5c5fb52fb87cc43b704b6d99b67e4/ss_7f6dfc53f3d5c5fb52fb87cc43b704b6d99b67e4.1920x1080.jpg?t=1797567088"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;5 Jan, 2027 → 12 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Willowrest</title>
       <link>https://store.steampowered.com/app/5419690/</link>
       <description>14 Dec, 2026 → Coming soon</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556060/b43537cfb9e1ad8b4a1f9b1c3c32ad3ef10bbb21/ss_b43537cfb9e1ad8b4a1f9b1c3c32ad3ef10bbb21.1920x1080.jpg?t=1797423760" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556060/b43537cfb9e1ad8b4a1f9b1c3c32ad3ef10bbb21/ss_b43537cfb9e1ad8b4a1f9b1c3c32ad3ef10bbb21.1920x1080.jpg?t=1797423760" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5556060/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556060/b43537cfb9e1ad8b4a1f9b1c3c32ad3ef10bbb21/ss_b43537cfb9e1ad8b4a1f9b1c3c32ad3ef10bbb21.1920x1080.jpg?t=1797423760"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To be announced → Q4 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】3 Little Pigs: Wolf Siege</title>
-      <link>https://store.steampowered.com/app/5645460/</link>
-      <description>Coming soon → 5 Jan, 2027</description>
-      <pubDate>Thu, 17 Dec 2026 07:32:31 GMT</pubDate>
-      <guid isPermaLink="false">f2d9c35bf56a9ae721f1e9a65dc01cf2d89ba145513ce79183daeb56c4057d1b</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645460/c017755c04852712e316e51a4322469b8c3e23ff/ss_c017755c04852712e316e51a4322469b8c3e23ff.1920x1080.jpg?t=1797424405" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645460/c017755c04852712e316e51a4322469b8c3e23ff/ss_c017755c04852712e316e51a4322469b8c3e23ff.1920x1080.jpg?t=1797424405" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5645460/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645460/c017755c04852712e316e51a4322469b8c3e23ff/ss_c017755c04852712e316e51a4322469b8c3e23ff.1920x1080.jpg?t=1797424405"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 5 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
