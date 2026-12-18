@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【日本語対応追加】RETROPULSE Lunar</title>
+      <link>https://store.steampowered.com/app/5837260/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Fri, 18 Dec 2026 21:52:51 GMT</pubDate>
+      <guid isPermaLink="false">68d5218e49f6d610433242c2c30421757d8f10b303981401c240d8727f5ef33e</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837260/7dce1e31f30f8b318981e7a158f079cfc37f9ea8/ss_7dce1e31f30f8b318981e7a158f079cfc37f9ea8.1920x1080.jpg?t=1797628991" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837260/7dce1e31f30f8b318981e7a158f079cfc37f9ea8/ss_7dce1e31f30f8b318981e7a158f079cfc37f9ea8.1920x1080.jpg?t=1797628991" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5837260/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837260/7dce1e31f30f8b318981e7a158f079cfc37f9ea8/ss_7dce1e31f30f8b318981e7a158f079cfc37f9ea8.1920x1080.jpg?t=1797628991"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【日本語対応追加】Bracer</title>
+      <link>https://store.steampowered.com/app/4394480/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Fri, 18 Dec 2026 21:52:51 GMT</pubDate>
+      <guid isPermaLink="false">fe091bbd66ddf48b5a0bd837d2d8f4a0f57111f6c00f9795cdc7aed69063ed45</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4394480/dcad6673a30d19f117fddd3860dde7717721a42f/ss_dcad6673a30d19f117fddd3860dde7717721a42f.1920x1080.jpg?t=1797629791" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4394480/dcad6673a30d19f117fddd3860dde7717721a42f/ss_dcad6673a30d19f117fddd3860dde7717721a42f.1920x1080.jpg?t=1797629791" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4394480/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4394480/dcad6673a30d19f117fddd3860dde7717721a42f/ss_dcad6673a30d19f117fddd3860dde7717721a42f.1920x1080.jpg?t=1797629791"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Earth Needs Water</title>
+      <link>https://store.steampowered.com/app/5640360/</link>
+      <description>25 Jan, 2027 → 14 Jan, 2027</description>
+      <pubDate>Fri, 18 Dec 2026 21:52:51 GMT</pubDate>
+      <guid isPermaLink="false">ff3e19af726205e8653bc1bbfe58f0831240fecfce6df851424da9cd59c60f8c</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640360/1b1c1f822036c8776c95af8380ff5382f9bb82bf/ss_1b1c1f822036c8776c95af8380ff5382f9bb82bf.1920x1080.jpg?t=1797629970" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640360/1b1c1f822036c8776c95af8380ff5382f9bb82bf/ss_1b1c1f822036c8776c95af8380ff5382f9bb82bf.1920x1080.jpg?t=1797629970" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5640360/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640360/1b1c1f822036c8776c95af8380ff5382f9bb82bf/ss_1b1c1f822036c8776c95af8380ff5382f9bb82bf.1920x1080.jpg?t=1797629970"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;25 Jan, 2027 → 14 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】One More Rune</title>
       <link>https://store.steampowered.com/app/5780470/</link>
       <description>Q1 2027 → 7 Jan, 2027</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681990/4cff8f57352921a660ea1cd50b591ea4a0a065f6/ss_4cff8f57352921a660ea1cd50b591ea4a0a065f6.1920x1080.jpg?t=1797097961" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681990/4cff8f57352921a660ea1cd50b591ea4a0a065f6/ss_4cff8f57352921a660ea1cd50b591ea4a0a065f6.1920x1080.jpg?t=1797097961" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5681990/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681990/4cff8f57352921a660ea1cd50b591ea4a0a065f6/ss_4cff8f57352921a660ea1cd50b591ea4a0a065f6.1920x1080.jpg?t=1797097961"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 21 Dec, 2026&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】A Little Perspective</title>
-      <link>https://store.steampowered.com/app/5304870/</link>
-      <description> → 23 Dec, 2026</description>
-      <pubDate>Thu, 17 Dec 2026 09:52:28 GMT</pubDate>
-      <guid isPermaLink="false">6b2283a81708fbe0a210fb01f1b0cb9c756e208f21e0bdf751ac9dc0722e2940</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/b47408d829f41246b6436b6a5204622aa53f1310/ss_b47408d829f41246b6436b6a5204622aa53f1310.1920x1080.jpg?t=1797099670" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/b47408d829f41246b6436b6a5204622aa53f1310/ss_b47408d829f41246b6436b6a5204622aa53f1310.1920x1080.jpg?t=1797099670" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5304870/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/b47408d829f41246b6436b6a5204622aa53f1310/ss_b47408d829f41246b6436b6a5204622aa53f1310.1920x1080.jpg?t=1797099670"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt; → 23 Dec, 2026&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】ParelVR</title>
-      <link>https://store.steampowered.com/app/4657850/</link>
-      <description>正式発売</description>
-      <pubDate>Thu, 17 Dec 2026 09:52:28 GMT</pubDate>
-      <guid isPermaLink="false">ff245c26102afc5353c95edbc1d4b9fe0bd3904233bf940cf1aaf188a290fdda</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657850/698b7ff703e3240f1e92e64c6f5176adad85c01c/ss_698b7ff703e3240f1e92e64c6f5176adad85c01c.1920x1080.jpg?t=1797101401" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657850/698b7ff703e3240f1e92e64c6f5176adad85c01c/ss_698b7ff703e3240f1e92e64c6f5176adad85c01c.1920x1080.jpg?t=1797101401" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4657850/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657850/698b7ff703e3240f1e92e64c6f5176adad85c01c/ss_698b7ff703e3240f1e92e64c6f5176adad85c01c.1920x1080.jpg?t=1797101401"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】DesertWar</title>
-      <link>https://store.steampowered.com/app/5788330/</link>
-      <description>Q1 2027 → 11 Jan, 2027</description>
-      <pubDate>Thu, 17 Dec 2026 09:52:28 GMT</pubDate>
-      <guid isPermaLink="false">51c7aa9664ad75958a8a9c8fcc980985b8cb634be267df8e27d2b07f5f447a4c</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788330/3a27363c74572a929193ed917f8d754b17d7effa/ss_3a27363c74572a929193ed917f8d754b17d7effa.1920x1080.jpg?t=1797102406" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788330/3a27363c74572a929193ed917f8d754b17d7effa/ss_3a27363c74572a929193ed917f8d754b17d7effa.1920x1080.jpg?t=1797102406" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5788330/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788330/3a27363c74572a929193ed917f8d754b17d7effa/ss_3a27363c74572a929193ed917f8d754b17d7effa.1920x1080.jpg?t=1797102406"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → 11 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
