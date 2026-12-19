@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Hotel Sunrise</title>
+      <link>https://store.steampowered.com/app/5831240/</link>
+      <description>Take over a small hotel with a big loan and turn it into the busiest hotel in town. Check in guests, clean rooms, serve breakfast, fix what breaks and hire staff, all in first person. Keep up with rent, bills and taxes, one month at a time.</description>
+      <pubDate>Sat, 19 Dec 2026 07:39:30 GMT</pubDate>
+      <guid isPermaLink="false">6d9b7e251bcc995138575268d43377cb7f9cfa1d54fd191d96e08b05587d7385</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831240/6e01e7bfbcd12bcf44274f683768a497a6c849a5/ss_6e01e7bfbcd12bcf44274f683768a497a6c849a5.1920x1080.jpg?t=1797665920" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831240/6e01e7bfbcd12bcf44274f683768a497a6c849a5/ss_6e01e7bfbcd12bcf44274f683768a497a6c849a5.1920x1080.jpg?t=1797665920" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5831240/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831240/6e01e7bfbcd12bcf44274f683768a497a6c849a5/ss_6e01e7bfbcd12bcf44274f683768a497a6c849a5.1920x1080.jpg?t=1797665920"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Take over a small hotel with a big loan and turn it into the busiest hotel in town. Check in guests, clean rooms, serve breakfast, fix what breaks and hire staff, all in first person. Keep up with rent, bills and taxes, one month at a time.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Orbital Desktop</title>
       <link>https://store.steampowered.com/app/5872270/</link>
       <description>A living wallpaper and relaxing space game. The view from an orbiting spacecraft becomes your desktop: the Earth turning below in real time, the Moon in its true place, six more star systems and a black hole. Press Play to fly the orbit, photograph the world and keep a logbook.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768870/26de96ad131b2003733fb6617904fe58d4923083/ss_26de96ad131b2003733fb6617904fe58d4923083.1920x1080.jpg?t=1797498267" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768870/26de96ad131b2003733fb6617904fe58d4923083/ss_26de96ad131b2003733fb6617904fe58d4923083.1920x1080.jpg?t=1797498267" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5768870/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768870/26de96ad131b2003733fb6617904fe58d4923083/ss_26de96ad131b2003733fb6617904fe58d4923083.1920x1080.jpg?t=1797498267"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;You wake up in a secret scientific complex with no memory of how you got there. You quickly discover that you are in mortal danger and the staff have turned into bloodthirsty monsters. A survival horror with immersive sim elements set in a dark sci-fi world.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Vineyard Empire: Production Simulator</title>
-      <link>https://store.steampowered.com/app/4979090/</link>
-      <description>Build your own wine empire! Cultivate and protect your vineyards, master complex production chains, craft premium wines and specialty products, trade and export your goods, and compete to become a successful wine producer.</description>
-      <pubDate>Thu, 17 Dec 2026 09:23:05 GMT</pubDate>
-      <guid isPermaLink="false">df356b7873d5900ea3678c43c321da7ebe3a3b04b2339de8ea74543599a08c62</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979090/bba9645194ac02a1567ffbe6ea616681d9444009/ss_bba9645194ac02a1567ffbe6ea616681d9444009.1920x1080.jpg?t=1797498744" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979090/bba9645194ac02a1567ffbe6ea616681d9444009/ss_bba9645194ac02a1567ffbe6ea616681d9444009.1920x1080.jpg?t=1797498744" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4979090/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979090/bba9645194ac02a1567ffbe6ea616681d9444009/ss_bba9645194ac02a1567ffbe6ea616681d9444009.1920x1080.jpg?t=1797498744"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Build your own wine empire! Cultivate and protect your vineyards, master complex production chains, craft premium wines and specialty products, trade and export your goods, and compete to become a successful wine producer.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
