@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Mutagenic 2</title>
+      <link>https://store.steampowered.com/app/4127500/</link>
+      <description>Q4 2026 → Coming soon</description>
+      <pubDate>Sat, 19 Dec 2026 07:37:33 GMT</pubDate>
+      <guid isPermaLink="false">ea4bbacd7c243aa8a601d56ccf228998e5a9a52a1662f29c02bef66d6ba392e3</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4127500/e2551c0cabe9b8982c00c0dfec7869802a1c99c4/ss_e2551c0cabe9b8982c00c0dfec7869802a1c99c4.1920x1080.jpg?t=1797665205" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4127500/e2551c0cabe9b8982c00c0dfec7869802a1c99c4/ss_e2551c0cabe9b8982c00c0dfec7869802a1c99c4.1920x1080.jpg?t=1797665205" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4127500/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4127500/e2551c0cabe9b8982c00c0dfec7869802a1c99c4/ss_e2551c0cabe9b8982c00c0dfec7869802a1c99c4.1920x1080.jpg?t=1797665205"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q4 2026 → Coming soon&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日決定】Where the Lost Remain</title>
+      <link>https://store.steampowered.com/app/2962710/</link>
+      <description>Coming soon → 8 Jan, 2027</description>
+      <pubDate>Sat, 19 Dec 2026 07:37:33 GMT</pubDate>
+      <guid isPermaLink="false">12b45521b41950d64b6a96a958231e97e0245971970f8b13bc5f72fec097cc12</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962710/c3a7b154a667b122c72a77a7e58b742d7f44e101/ss_c3a7b154a667b122c72a77a7e58b742d7f44e101.1920x1080.jpg?t=1797665842" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962710/c3a7b154a667b122c72a77a7e58b742d7f44e101/ss_c3a7b154a667b122c72a77a7e58b742d7f44e101.1920x1080.jpg?t=1797665842" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2962710/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962710/c3a7b154a667b122c72a77a7e58b742d7f44e101/ss_c3a7b154a667b122c72a77a7e58b742d7f44e101.1920x1080.jpg?t=1797665842"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 8 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日決定】Middle Ages Survivors</title>
+      <link>https://store.steampowered.com/app/5276730/</link>
+      <description>To be announced → 21 Jan, 2027</description>
+      <pubDate>Sat, 19 Dec 2026 07:37:33 GMT</pubDate>
+      <guid isPermaLink="false">d94d4556457c0d05f1693905f7b32d4f9bc0e0a20dcca7ee8a0529f9006bd0ed</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276730/3c68768eaf90ff388091497ff3bb04d55c230bcc/ss_3c68768eaf90ff388091497ff3bb04d55c230bcc.1920x1080.jpg?t=1797665749" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276730/3c68768eaf90ff388091497ff3bb04d55c230bcc/ss_3c68768eaf90ff388091497ff3bb04d55c230bcc.1920x1080.jpg?t=1797665749" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5276730/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276730/3c68768eaf90ff388091497ff3bb04d55c230bcc/ss_3c68768eaf90ff388091497ff3bb04d55c230bcc.1920x1080.jpg?t=1797665749"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To be announced → 21 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】洛兮无限</title>
       <link>https://store.steampowered.com/app/5736210/</link>
       <description>16 Dec, 2026 → Coming soon</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529100/f3aba54479be27f37ac237559532cab16e51c93e/ss_f3aba54479be27f37ac237559532cab16e51c93e.1920x1080.jpg?t=1796804565" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529100/f3aba54479be27f37ac237559532cab16e51c93e/ss_f3aba54479be27f37ac237559532cab16e51c93e.1920x1080.jpg?t=1796804565" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5529100/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529100/f3aba54479be27f37ac237559532cab16e51c93e/ss_f3aba54479be27f37ac237559532cab16e51c93e.1920x1080.jpg?t=1796804565"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → Q1 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Crossword Rivals</title>
-      <link>https://store.steampowered.com/app/5634540/</link>
-      <description>22 Dec, 2026 → 8 Feb, 2027</description>
-      <pubDate>Thu, 17 Dec 2026 10:37:33 GMT</pubDate>
-      <guid isPermaLink="false">52c0b29b5fb6e64b198882421ba2da6f3ebb5a11ed78ad90c009a5dd8b873838</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634540/9c6165101e55386c2eb9d18038399382217a6c9d/ss_9c6165101e55386c2eb9d18038399382217a6c9d.1920x1080.jpg?t=1796814616" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634540/9c6165101e55386c2eb9d18038399382217a6c9d/ss_9c6165101e55386c2eb9d18038399382217a6c9d.1920x1080.jpg?t=1796814616" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5634540/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634540/9c6165101e55386c2eb9d18038399382217a6c9d/ss_9c6165101e55386c2eb9d18038399382217a6c9d.1920x1080.jpg?t=1796814616"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;22 Dec, 2026 → 8 Feb, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】12 Zodiac</title>
-      <link>https://store.steampowered.com/app/5590570/</link>
-      <description>Q1 2027 → Coming soon</description>
-      <pubDate>Thu, 17 Dec 2026 10:37:33 GMT</pubDate>
-      <guid isPermaLink="false">83006ca9f7848ca98a2ef5daabb8d1600ef0ec9c192e083cd1644c7ee01a7748</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590570/a96f6ed1e13cc87518b231d68cae92cbdab0db6b/ss_a96f6ed1e13cc87518b231d68cae92cbdab0db6b.1920x1080.jpg?t=1796816836" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590570/a96f6ed1e13cc87518b231d68cae92cbdab0db6b/ss_a96f6ed1e13cc87518b231d68cae92cbdab0db6b.1920x1080.jpg?t=1796816836" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5590570/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590570/a96f6ed1e13cc87518b231d68cae92cbdab0db6b/ss_a96f6ed1e13cc87518b231d68cae92cbdab0db6b.1920x1080.jpg?t=1796816836"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → Coming soon&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Has Anyone Seen the Code?</title>
-      <link>https://store.steampowered.com/app/5612850/</link>
-      <description>Coming soon → 7 Jan, 2027</description>
-      <pubDate>Thu, 17 Dec 2026 10:37:33 GMT</pubDate>
-      <guid isPermaLink="false">6057b4f85eba8cb0522e141c0c1c897246e03c751bda8a6bf06007663d1edbf5</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612850/b813f2a1dacdc46512c8249bde5b81132b15acf6/ss_b813f2a1dacdc46512c8249bde5b81132b15acf6.1920x1080.jpg?t=1796822153" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612850/b813f2a1dacdc46512c8249bde5b81132b15acf6/ss_b813f2a1dacdc46512c8249bde5b81132b15acf6.1920x1080.jpg?t=1796822153" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5612850/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612850/b813f2a1dacdc46512c8249bde5b81132b15acf6/ss_b813f2a1dacdc46512c8249bde5b81132b15acf6.1920x1080.jpg?t=1796822153"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 7 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
