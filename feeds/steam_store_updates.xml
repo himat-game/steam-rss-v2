@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】The Billion-Dollar Cartridge</title>
+      <link>https://store.steampowered.com/app/5865540/</link>
+      <description>Q1 2027 → 22 Jan, 2027</description>
+      <pubDate>Sat, 19 Dec 2026 17:55:40 GMT</pubDate>
+      <guid isPermaLink="false">cd7c3b5430494b822656063d9f7b1463adda682bb9412ee6b03712209af5ff2a</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865540/439b242137338ab99b3f2cde0000990bdefd5877/ss_439b242137338ab99b3f2cde0000990bdefd5877.1920x1080.jpg?t=1797701534" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865540/439b242137338ab99b3f2cde0000990bdefd5877/ss_439b242137338ab99b3f2cde0000990bdefd5877.1920x1080.jpg?t=1797701534" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5865540/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865540/439b242137338ab99b3f2cde0000990bdefd5877/ss_439b242137338ab99b3f2cde0000990bdefd5877.1920x1080.jpg?t=1797701534"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → 22 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】VOXELCHEMY: Element Alchemy</title>
+      <link>https://store.steampowered.com/app/5801220/</link>
+      <description>February 2027 → January 2027</description>
+      <pubDate>Sat, 19 Dec 2026 17:55:40 GMT</pubDate>
+      <guid isPermaLink="false">ff4d980c646fbb1ca940a266af07f24eb3703e517f514aba5d6cc05051517d94</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801220/67aa90f81712bea03d80bd4c9198a07708e45039/ss_67aa90f81712bea03d80bd4c9198a07708e45039.1920x1080.jpg?t=1797701698" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801220/67aa90f81712bea03d80bd4c9198a07708e45039/ss_67aa90f81712bea03d80bd4c9198a07708e45039.1920x1080.jpg?t=1797701698" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5801220/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801220/67aa90f81712bea03d80bd4c9198a07708e45039/ss_67aa90f81712bea03d80bd4c9198a07708e45039.1920x1080.jpg?t=1797701698"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;February 2027 → January 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【日本語対応追加】Antistatic</title>
+      <link>https://store.steampowered.com/app/944500/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Sat, 19 Dec 2026 17:55:40 GMT</pubDate>
+      <guid isPermaLink="false">fa5c371b54bb188fe15a3d54cc09952143f58d432e5d547c99b0e37bcfa43c1a</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944500/79aa3f4ec74b2cc1caf7f08e1322a1e8b83e82f5/ss_79aa3f4ec74b2cc1caf7f08e1322a1e8b83e82f5.1920x1080.jpg?t=1797701879" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944500/79aa3f4ec74b2cc1caf7f08e1322a1e8b83e82f5/ss_79aa3f4ec74b2cc1caf7f08e1322a1e8b83e82f5.1920x1080.jpg?t=1797701879" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/944500/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944500/79aa3f4ec74b2cc1caf7f08e1322a1e8b83e82f5/ss_79aa3f4ec74b2cc1caf7f08e1322a1e8b83e82f5.1920x1080.jpg?t=1797701879"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Eggverest</title>
       <link>https://store.steampowered.com/app/5773380/</link>
       <description>December 2026 → January 2027</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448020/b5bad5c4c1893e47809a74d41a519b8553c1b34f/ss_b5bad5c4c1893e47809a74d41a519b8553c1b34f.1920x1080.jpg?t=1797537221" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448020/b5bad5c4c1893e47809a74d41a519b8553c1b34f/ss_b5bad5c4c1893e47809a74d41a519b8553c1b34f.1920x1080.jpg?t=1797537221" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5448020/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448020/b5bad5c4c1893e47809a74d41a519b8553c1b34f/ss_b5bad5c4c1893e47809a74d41a519b8553c1b34f.1920x1080.jpg?t=1797537221"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Blue Ground</title>
-      <link>https://store.steampowered.com/app/5659520/</link>
-      <description>正式発売</description>
-      <pubDate>Thu, 17 Dec 2026 20:07:51 GMT</pubDate>
-      <guid isPermaLink="false">5b9ce92c755b023ab4411bc4ecbe406a7c0f655a803bd8f31b2a6dfe8af79f52</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659520/d6b88572b266988a954c0540a02e33a6dd149509/ss_d6b88572b266988a954c0540a02e33a6dd149509.1920x1080.jpg?t=1797537309" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659520/d6b88572b266988a954c0540a02e33a6dd149509/ss_d6b88572b266988a954c0540a02e33a6dd149509.1920x1080.jpg?t=1797537309" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5659520/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659520/d6b88572b266988a954c0540a02e33a6dd149509/ss_d6b88572b266988a954c0540a02e33a6dd149509.1920x1080.jpg?t=1797537309"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Sort the Ball Hall</title>
-      <link>https://store.steampowered.com/app/5671290/</link>
-      <description>Coming soon → 19 Jan, 2027</description>
-      <pubDate>Thu, 17 Dec 2026 20:07:51 GMT</pubDate>
-      <guid isPermaLink="false">5c91ba9c2e57e9a3eb458c1bb6070f78857536eca9fc91836c9465577f127d5b</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671290/bcdef99a3eb2ae1015833569b648974af4055bbb/ss_bcdef99a3eb2ae1015833569b648974af4055bbb.1920x1080.jpg?t=1797537740" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671290/bcdef99a3eb2ae1015833569b648974af4055bbb/ss_bcdef99a3eb2ae1015833569b648974af4055bbb.1920x1080.jpg?t=1797537740" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5671290/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671290/bcdef99a3eb2ae1015833569b648974af4055bbb/ss_bcdef99a3eb2ae1015833569b648974af4055bbb.1920x1080.jpg?t=1797537740"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 19 Jan, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本語対応追加】Sunderwall</title>
-      <link>https://store.steampowered.com/app/4841910/</link>
-      <description>日本語対応が追加されました</description>
-      <pubDate>Thu, 17 Dec 2026 20:07:51 GMT</pubDate>
-      <guid isPermaLink="false">d0da4e66450b9abb28426a5fc9c6c547ccb605a61ab673eec360b8e123674885</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841910/a1066c81ded98b9e684034bdc93d6b57a59c0213/ss_a1066c81ded98b9e684034bdc93d6b57a59c0213.1920x1080.jpg?t=1797537785" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841910/a1066c81ded98b9e684034bdc93d6b57a59c0213/ss_a1066c81ded98b9e684034bdc93d6b57a59c0213.1920x1080.jpg?t=1797537785" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4841910/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841910/a1066c81ded98b9e684034bdc93d6b57a59c0213/ss_a1066c81ded98b9e684034bdc93d6b57a59c0213.1920x1080.jpg?t=1797537785"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
