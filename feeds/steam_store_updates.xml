@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日決定】Forge and Empire</title>
+      <link>https://store.steampowered.com/app/5717460/</link>
+      <description>Coming soon → 1 Jan, 2027</description>
+      <pubDate>Sat, 19 Dec 2026 04:37:47 GMT</pubDate>
+      <guid isPermaLink="false">db27165b6a8ea97769ddc7af8e8fdd139038b2118c037ae61f7ff3fc061cca69</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717460/013aacfdff21f2f16fefab7553573402beed848b/ss_013aacfdff21f2f16fefab7553573402beed848b.1920x1080.jpg?t=1797653990" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717460/013aacfdff21f2f16fefab7553573402beed848b/ss_013aacfdff21f2f16fefab7553573402beed848b.1920x1080.jpg?t=1797653990" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5717460/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717460/013aacfdff21f2f16fefab7553573402beed848b/ss_013aacfdff21f2f16fefab7553573402beed848b.1920x1080.jpg?t=1797653990"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 1 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Halloween Quest Retreat</title>
       <link>https://store.steampowered.com/app/5546510/</link>
       <description>29 Dec, 2026 → Coming soon</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536440/3f9d8506718cbf5d601efc6926756f156ed03589/ss_3f9d8506718cbf5d601efc6926756f156ed03589.1920x1080.jpg?t=1796936543" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536440/3f9d8506718cbf5d601efc6926756f156ed03589/ss_3f9d8506718cbf5d601efc6926756f156ed03589.1920x1080.jpg?t=1796936543" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5536440/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536440/3f9d8506718cbf5d601efc6926756f156ed03589/ss_3f9d8506718cbf5d601efc6926756f156ed03589.1920x1080.jpg?t=1796936543"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;January 2027 → 7 Jan, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Property Lion</title>
-      <link>https://store.steampowered.com/app/5537780/</link>
-      <description>Coming soon → January 2027</description>
-      <pubDate>Thu, 17 Dec 2026 10:37:33 GMT</pubDate>
-      <guid isPermaLink="false">99d9b0a9878d5f3d0c6ef595c0e47bb9093bca0669607ea9b91df09f83c896be</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537780/4be4b1305e456e47dab5f699db5fc2fe49e16be5/ss_4be4b1305e456e47dab5f699db5fc2fe49e16be5.1920x1080.jpg?t=1796937344" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537780/4be4b1305e456e47dab5f699db5fc2fe49e16be5/ss_4be4b1305e456e47dab5f699db5fc2fe49e16be5.1920x1080.jpg?t=1796937344" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5537780/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537780/4be4b1305e456e47dab5f699db5fc2fe49e16be5/ss_4be4b1305e456e47dab5f699db5fc2fe49e16be5.1920x1080.jpg?t=1796937344"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → January 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
