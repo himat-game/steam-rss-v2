@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】One Last Night</title>
+      <link>https://store.steampowered.com/app/5719410/</link>
+      <description>December 2026 → Coming soon</description>
+      <pubDate>Sat, 19 Dec 2026 20:52:54 GMT</pubDate>
+      <guid isPermaLink="false">3de4788b33f69c2e131d8db4b69edb27324ffd8cdf6fb2617d587824ea1ddf7b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719410/d2827c97f0b7f6785878ba2436fbf421de8a304c/ss_d2827c97f0b7f6785878ba2436fbf421de8a304c.1920x1080.jpg?t=1797711850" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719410/d2827c97f0b7f6785878ba2436fbf421de8a304c/ss_d2827c97f0b7f6785878ba2436fbf421de8a304c.1920x1080.jpg?t=1797711850" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5719410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719410/d2827c97f0b7f6785878ba2436fbf421de8a304c/ss_d2827c97f0b7f6785878ba2436fbf421de8a304c.1920x1080.jpg?t=1797711850"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;December 2026 → Coming soon&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【日本語対応追加】Flak &amp; Glory</title>
       <link>https://store.steampowered.com/app/5769160/</link>
       <description>日本語対応が追加されました</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423010/751ca6c61cd6fdb564d4ce29a8c43af1831deaa1/ss_751ca6c61cd6fdb564d4ce29a8c43af1831deaa1.1920x1080.jpg?t=1797545576" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423010/751ca6c61cd6fdb564d4ce29a8c43af1831deaa1/ss_751ca6c61cd6fdb564d4ce29a8c43af1831deaa1.1920x1080.jpg?t=1797545576" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5423010/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423010/751ca6c61cd6fdb564d4ce29a8c43af1831deaa1/ss_751ca6c61cd6fdb564d4ce29a8c43af1831deaa1.1920x1080.jpg?t=1797545576"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 21 Jan, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Bunny Adventure: Golden Carrot</title>
-      <link>https://store.steampowered.com/app/5794170/</link>
-      <description>5 Mar, 2027 → 1 Jan, 2027</description>
-      <pubDate>Thu, 17 Dec 2026 21:57:31 GMT</pubDate>
-      <guid isPermaLink="false">bbd73ffb91cd84b80592b9c11bb73b689696ed0f32c5166cc99556735af6337d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794170/04249fc1f6ee18677cdac9c7a3061a657445ce64/ss_04249fc1f6ee18677cdac9c7a3061a657445ce64.1920x1080.jpg?t=1797542632" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794170/04249fc1f6ee18677cdac9c7a3061a657445ce64/ss_04249fc1f6ee18677cdac9c7a3061a657445ce64.1920x1080.jpg?t=1797542632" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5794170/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794170/04249fc1f6ee18677cdac9c7a3061a657445ce64/ss_04249fc1f6ee18677cdac9c7a3061a657445ce64.1920x1080.jpg?t=1797542632"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;5 Mar, 2027 → 1 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
