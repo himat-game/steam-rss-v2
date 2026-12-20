@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Gilded Vigil</title>
+      <link>https://store.steampowered.com/app/5865920/</link>
+      <description>8 Jan, 2027 → 1 Jan, 2027</description>
+      <pubDate>Sun, 20 Dec 2026 02:52:34 GMT</pubDate>
+      <guid isPermaLink="false">e9e6c84e6177d2efcab125059d8d77c0fad1f1c347d520fb872f632aaf697646</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865920/93c49433ee9956cb231a17910fda4e34e347a735/ss_93c49433ee9956cb231a17910fda4e34e347a735.1920x1080.jpg?t=1797630406" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865920/93c49433ee9956cb231a17910fda4e34e347a735/ss_93c49433ee9956cb231a17910fda4e34e347a735.1920x1080.jpg?t=1797630406" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5865920/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865920/93c49433ee9956cb231a17910fda4e34e347a735/ss_93c49433ee9956cb231a17910fda4e34e347a735.1920x1080.jpg?t=1797630406"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;8 Jan, 2027 → 1 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【日本語対応追加】Never Enough Firepower</title>
+      <link>https://store.steampowered.com/app/5672390/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Sun, 20 Dec 2026 02:52:34 GMT</pubDate>
+      <guid isPermaLink="false">9d16ba21d97201bddb13c02312bd96a3a4ef09f1780d268634dc1c242e2ac991</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672390/2c68f7cb54f685370bb4cbc744a21ab74585065f/ss_2c68f7cb54f685370bb4cbc744a21ab74585065f.1920x1080.jpg?t=1797733761" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672390/2c68f7cb54f685370bb4cbc744a21ab74585065f/ss_2c68f7cb54f685370bb4cbc744a21ab74585065f.1920x1080.jpg?t=1797733761" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5672390/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672390/2c68f7cb54f685370bb4cbc744a21ab74585065f/ss_2c68f7cb54f685370bb4cbc744a21ab74585065f.1920x1080.jpg?t=1797733761"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】A Thousand Miles of Grain: Three Kingdoms</title>
+      <link>https://store.steampowered.com/app/5813620/</link>
+      <description>February 2027 → 2 Mar, 2027</description>
+      <pubDate>Sun, 20 Dec 2026 02:52:34 GMT</pubDate>
+      <guid isPermaLink="false">58737661f86e6a33804317e0cd22ad807f5f8337cb0b2bd739c1177655dbe222</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813620/3ca48f0ea4b601b709fa8eacc2b8ff681b213f44/ss_3ca48f0ea4b601b709fa8eacc2b8ff681b213f44.1920x1080.jpg?t=1797734047" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813620/3ca48f0ea4b601b709fa8eacc2b8ff681b213f44/ss_3ca48f0ea4b601b709fa8eacc2b8ff681b213f44.1920x1080.jpg?t=1797734047" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5813620/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813620/3ca48f0ea4b601b709fa8eacc2b8ff681b213f44/ss_3ca48f0ea4b601b709fa8eacc2b8ff681b213f44.1920x1080.jpg?t=1797734047"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;February 2027 → 2 Mar, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【日本語対応追加】GLOOPRESS</title>
       <link>https://store.steampowered.com/app/5685280/</link>
       <description>日本語対応が追加されました</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4236900/02aafae393197e61fb83b739e3995db9b385b3f3/ss_02aafae393197e61fb83b739e3995db9b385b3f3.1920x1080.jpg?t=1797574601" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4236900/02aafae393197e61fb83b739e3995db9b385b3f3/ss_02aafae393197e61fb83b739e3995db9b385b3f3.1920x1080.jpg?t=1797574601" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4236900/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4236900/02aafae393197e61fb83b739e3995db9b385b3f3/ss_02aafae393197e61fb83b739e3995db9b385b3f3.1920x1080.jpg?t=1797574601"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;1 Feb, 2027 → 7 Jan, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Guilty, Your Honor?</title>
-      <link>https://store.steampowered.com/app/5692580/</link>
-      <description>Coming soon → 6 Jan, 2027</description>
-      <pubDate>Fri, 18 Dec 2026 05:47:31 GMT</pubDate>
-      <guid isPermaLink="false">a95122082cd73e9fa908e169717f4113fbd1b26fb3be69ee5ba331e6166699fc</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692580/6775e2d610e633600295d970b41dea108038cce3/ss_6775e2d610e633600295d970b41dea108038cce3.1920x1080.jpg?t=1797571136" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692580/6775e2d610e633600295d970b41dea108038cce3/ss_6775e2d610e633600295d970b41dea108038cce3.1920x1080.jpg?t=1797571136" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5692580/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692580/6775e2d610e633600295d970b41dea108038cce3/ss_6775e2d610e633600295d970b41dea108038cce3.1920x1080.jpg?t=1797571136"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 6 Jan, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本語対応追加】FPV Teams</title>
-      <link>https://store.steampowered.com/app/5582040/</link>
-      <description>日本語対応が追加されました</description>
-      <pubDate>Fri, 18 Dec 2026 05:47:31 GMT</pubDate>
-      <guid isPermaLink="false">93c121ecc63260de3fc85ecbc213aacc5f773d4ed7984ed84fed5f5789b7d52d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582040/f014f888bbef38cee1d489d5f373260f02b65207/ss_f014f888bbef38cee1d489d5f373260f02b65207.1920x1080.jpg?t=1797571189" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582040/f014f888bbef38cee1d489d5f373260f02b65207/ss_f014f888bbef38cee1d489d5f373260f02b65207.1920x1080.jpg?t=1797571189" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5582040/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582040/f014f888bbef38cee1d489d5f373260f02b65207/ss_f014f888bbef38cee1d489d5f373260f02b65207.1920x1080.jpg?t=1797571189"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Gauntlet of Greed</title>
-      <link>https://store.steampowered.com/app/5800580/</link>
-      <description>To be announced → 2027</description>
-      <pubDate>Fri, 18 Dec 2026 05:47:31 GMT</pubDate>
-      <guid isPermaLink="false">073d9a33bf316fc4f179834ea89c6b3ae33dd5cceb4ba427aa0e6241796d3025</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800580/2cbca779f74390630316fe0e5178daec246e10aa/ss_2cbca779f74390630316fe0e5178daec246e10aa.1920x1080.jpg?t=1797571572" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800580/2cbca779f74390630316fe0e5178daec246e10aa/ss_2cbca779f74390630316fe0e5178daec246e10aa.1920x1080.jpg?t=1797571572" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5800580/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800580/2cbca779f74390630316fe0e5178daec246e10aa/ss_2cbca779f74390630316fe0e5178daec246e10aa.1920x1080.jpg?t=1797571572"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To be announced → 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
