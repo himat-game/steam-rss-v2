@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Clankfall</title>
+      <link>https://store.steampowered.com/app/5824150/</link>
+      <description>Thirty years ago the machines won. Take Earth back one drop pod at a time, starting with your home town, in a fast real-time strategy game where the enemy commander learns how you play. Runs offline.</description>
+      <pubDate>Sun, 20 Dec 2026 18:22:35 GMT</pubDate>
+      <guid isPermaLink="false">6773569e0bf9f27c155795455dfb64819b0ce6d9bde946146291a288c8180074</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824150/41ce7b9d00737d670083c0a90778f45cd1993c5d/ss_41ce7b9d00737d670083c0a90778f45cd1993c5d.1920x1080.jpg?t=1797790635" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824150/41ce7b9d00737d670083c0a90778f45cd1993c5d/ss_41ce7b9d00737d670083c0a90778f45cd1993c5d.1920x1080.jpg?t=1797790635" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5824150/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824150/41ce7b9d00737d670083c0a90778f45cd1993c5d/ss_41ce7b9d00737d670083c0a90778f45cd1993c5d.1920x1080.jpg?t=1797790635"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Thirty years ago the machines won. Take Earth back one drop pod at a time, starting with your home town, in a fast real-time strategy game where the enemy commander learns how you play. Runs offline.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Isloria</title>
       <link>https://store.steampowered.com/app/5826430/</link>
       <description>Isloria is a relaxing, minimalist city builder where every building finds its place. Turn untouched islands into thriving coastal towns, grow your population and unlock new islands through clever placement.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327940/b4755b7d3052b658863aadd922d13720a81bd9c7/ss_b4755b7d3052b658863aadd922d13720a81bd9c7.1920x1080.jpg?t=1797569334" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327940/b4755b7d3052b658863aadd922d13720a81bd9c7/ss_b4755b7d3052b658863aadd922d13720a81bd9c7.1920x1080.jpg?t=1797569334" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5327940/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327940/b4755b7d3052b658863aadd922d13720a81bd9c7/ss_b4755b7d3052b658863aadd922d13720a81bd9c7.1920x1080.jpg?t=1797569334"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Build your dream restaurant on a tropical island! Welcome customers arriving by boat, prepare delicious meals, manage ingredients, expand your restaurant, and turn your small island business into a thriving dining destination.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Deepminers</title>
-      <link>https://store.steampowered.com/app/5852300/</link>
-      <description>Deepminers is a tower defense game that blends survival strategy with incremental progression. As an interstellar miner, dig, build, expand, and upgrade to fend off relentless waves of monsters.</description>
-      <pubDate>Fri, 18 Dec 2026 04:47:38 GMT</pubDate>
-      <guid isPermaLink="false">4e1ffc321d8ad6b94fff5d0fcadecc17f4431e275796357da4ac52b1be1e99fd</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852300/485f340fc3ca518290c42b75b57335865b2e16b4/ss_485f340fc3ca518290c42b75b57335865b2e16b4.1920x1080.jpg?t=1797568430" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852300/485f340fc3ca518290c42b75b57335865b2e16b4/ss_485f340fc3ca518290c42b75b57335865b2e16b4.1920x1080.jpg?t=1797568430" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5852300/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852300/485f340fc3ca518290c42b75b57335865b2e16b4/ss_485f340fc3ca518290c42b75b57335865b2e16b4.1920x1080.jpg?t=1797568430"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Deepminers is a tower defense game that blends survival strategy with incremental progression. As an interstellar miner, dig, build, expand, and upgrade to fend off relentless waves of monsters.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
