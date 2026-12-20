@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【正式発売】Dice Clash RPG</title>
+      <link>https://store.steampowered.com/app/5172350/</link>
+      <description>正式発売</description>
+      <pubDate>Sun, 20 Dec 2026 05:42:32 GMT</pubDate>
+      <guid isPermaLink="false">7d9a04fadac5d3c0fc715d42e1501f7c6ff3d6cc6f7733ebb08c291d165281c2</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172350/2890fd11757f0c7fe1102678f8cabdcf447863f4/ss_2890fd11757f0c7fe1102678f8cabdcf447863f4.1920x1080.jpg?t=1797744315" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172350/2890fd11757f0c7fe1102678f8cabdcf447863f4/ss_2890fd11757f0c7fe1102678f8cabdcf447863f4.1920x1080.jpg?t=1797744315" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5172350/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172350/2890fd11757f0c7fe1102678f8cabdcf447863f4/ss_2890fd11757f0c7fe1102678f8cabdcf447863f4.1920x1080.jpg?t=1797744315"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Spin Towers</title>
       <link>https://store.steampowered.com/app/5868630/</link>
       <description>1 Jan, 2027 → Coming soon</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807630/63807fedab40f1ebe49c3bf9079ae5c5e614b50f/ss_63807fedab40f1ebe49c3bf9079ae5c5e614b50f.1920x1080.jpg?t=1797579604" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807630/63807fedab40f1ebe49c3bf9079ae5c5e614b50f/ss_63807fedab40f1ebe49c3bf9079ae5c5e614b50f.1920x1080.jpg?t=1797579604" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5807630/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807630/63807fedab40f1ebe49c3bf9079ae5c5e614b50f/ss_63807fedab40f1ebe49c3bf9079ae5c5e614b50f.1920x1080.jpg?t=1797579604"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;December 2026 → 21 Dec, 2026&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Pixel &amp; Packs</title>
-      <link>https://store.steampowered.com/app/5820080/</link>
-      <description>30 Dec, 2026 → Coming soon</description>
-      <pubDate>Fri, 18 Dec 2026 07:22:54 GMT</pubDate>
-      <guid isPermaLink="false">594b08eb84b66c74e19d7e4185bfbc28c90456b3bd7f30f64bf83063df7d9c27</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820080/2e4410d9772c984826c71507c557dc89f1dfb91b/ss_2e4410d9772c984826c71507c557dc89f1dfb91b.1920x1080.jpg?t=1797576087" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820080/2e4410d9772c984826c71507c557dc89f1dfb91b/ss_2e4410d9772c984826c71507c557dc89f1dfb91b.1920x1080.jpg?t=1797576087" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5820080/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820080/2e4410d9772c984826c71507c557dc89f1dfb91b/ss_2e4410d9772c984826c71507c557dc89f1dfb91b.1920x1080.jpg?t=1797576087"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;30 Dec, 2026 → Coming soon&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
