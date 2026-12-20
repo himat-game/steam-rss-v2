@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Byte Beasts</title>
+      <link>https://store.steampowered.com/app/2987210/</link>
+      <description>January 2027 → 14 Jan, 2027</description>
+      <pubDate>Sun, 20 Dec 2026 23:02:32 GMT</pubDate>
+      <guid isPermaLink="false">9d381a997ec55bfe016265581ef022e93dcd42c2e288c5bceb1beeb9821da4cd</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987210/a17cd3209416877a9205fc0aa5f18cae7804193f/ss_a17cd3209416877a9205fc0aa5f18cae7804193f.1920x1080.jpg?t=1797806155" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987210/a17cd3209416877a9205fc0aa5f18cae7804193f/ss_a17cd3209416877a9205fc0aa5f18cae7804193f.1920x1080.jpg?t=1797806155" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2987210/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987210/a17cd3209416877a9205fc0aa5f18cae7804193f/ss_a17cd3209416877a9205fc0aa5f18cae7804193f.1920x1080.jpg?t=1797806155"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;January 2027 → 14 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Desert Diggers</title>
       <link>https://store.steampowered.com/app/5556030/</link>
       <description>22 Jun, 2027 → 27 Jul, 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667570/c519e75eabe48b99fecb85d414d749abbe81fcf1/ss_c519e75eabe48b99fecb85d414d749abbe81fcf1.1920x1080.jpg?t=1797610426" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667570/c519e75eabe48b99fecb85d414d749abbe81fcf1/ss_c519e75eabe48b99fecb85d414d749abbe81fcf1.1920x1080.jpg?t=1797610426" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5667570/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667570/c519e75eabe48b99fecb85d414d749abbe81fcf1/ss_c519e75eabe48b99fecb85d414d749abbe81fcf1.1920x1080.jpg?t=1797610426"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Guilty, Your Honor?</title>
-      <link>https://store.steampowered.com/app/5692580/</link>
-      <description>6 Jan, 2027 → 14 Jan, 2027</description>
-      <pubDate>Fri, 18 Dec 2026 16:47:31 GMT</pubDate>
-      <guid isPermaLink="false">8f7cd883daf6659a1933d690c306b9fd7f90ac2ee36e4f5fb3562d9cd904369f</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692580/6775e2d610e633600295d970b41dea108038cce3/ss_6775e2d610e633600295d970b41dea108038cce3.1920x1080.jpg?t=1797611493" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692580/6775e2d610e633600295d970b41dea108038cce3/ss_6775e2d610e633600295d970b41dea108038cce3.1920x1080.jpg?t=1797611493" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5692580/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692580/6775e2d610e633600295d970b41dea108038cce3/ss_6775e2d610e633600295d970b41dea108038cce3.1920x1080.jpg?t=1797611493"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;6 Jan, 2027 → 14 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
