@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Pocket Eden</title>
+      <link>https://store.steampowered.com/app/5564920/</link>
+      <description>March 2027 → December 2026</description>
+      <pubDate>Sun, 20 Dec 2026 08:12:32 GMT</pubDate>
+      <guid isPermaLink="false">a42dddf841108e8f88548bb5911740cb4958835ebe99d73a2e69ee1cde1aae3e</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564920/fcadc0c5a0c68b9c8ee5479ca39ebe0c1bece4e5/ss_fcadc0c5a0c68b9c8ee5479ca39ebe0c1bece4e5.1920x1080.jpg?t=1797753387" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564920/fcadc0c5a0c68b9c8ee5479ca39ebe0c1bece4e5/ss_fcadc0c5a0c68b9c8ee5479ca39ebe0c1bece4e5.1920x1080.jpg?t=1797753387" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5564920/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564920/fcadc0c5a0c68b9c8ee5479ca39ebe0c1bece4e5/ss_fcadc0c5a0c68b9c8ee5479ca39ebe0c1bece4e5.1920x1080.jpg?t=1797753387"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;March 2027 → December 2026&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【正式発売】Plug the strip</title>
+      <link>https://store.steampowered.com/app/5672410/</link>
+      <description>正式発売</description>
+      <pubDate>Sun, 20 Dec 2026 08:12:32 GMT</pubDate>
+      <guid isPermaLink="false">2860c2ba965f4118c64eb39c2c09c9fcba59d696f71872210b9123c4ac97be53</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672410/aef6cffbedc39e840632f3e4264f11f865b45628/ss_aef6cffbedc39e840632f3e4264f11f865b45628.1920x1080.jpg?t=1797753803" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672410/aef6cffbedc39e840632f3e4264f11f865b45628/ss_aef6cffbedc39e840632f3e4264f11f865b45628.1920x1080.jpg?t=1797753803" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5672410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672410/aef6cffbedc39e840632f3e4264f11f865b45628/ss_aef6cffbedc39e840632f3e4264f11f865b45628.1920x1080.jpg?t=1797753803"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【日本語対応追加】Wonder Crawler</title>
+      <link>https://store.steampowered.com/app/5827410/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Sun, 20 Dec 2026 08:12:32 GMT</pubDate>
+      <guid isPermaLink="false">19b99ea1de021328bc1c11971f711b36cf5f954bcef08eef9d4132cf8f18e5f7</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827410/0a78c08e3c2b297081b9a0c4c4366d8b2c7afe1b/ss_0a78c08e3c2b297081b9a0c4c4366d8b2c7afe1b.1920x1080.jpg?t=1797754105" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827410/0a78c08e3c2b297081b9a0c4c4366d8b2c7afe1b/ss_0a78c08e3c2b297081b9a0c4c4366d8b2c7afe1b.1920x1080.jpg?t=1797754105" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5827410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827410/0a78c08e3c2b297081b9a0c4c4366d8b2c7afe1b/ss_0a78c08e3c2b297081b9a0c4c4366d8b2c7afe1b.1920x1080.jpg?t=1797754105"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Maydan</title>
       <link>https://store.steampowered.com/app/5341870/</link>
       <description>Q1 2027 → 2027</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645970/2d035c37d6386f1d68a4df8abde2c8fd9e82eb31/ss_2d035c37d6386f1d68a4df8abde2c8fd9e82eb31.1920x1080.jpg?t=1797581260" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645970/2d035c37d6386f1d68a4df8abde2c8fd9e82eb31/ss_2d035c37d6386f1d68a4df8abde2c8fd9e82eb31.1920x1080.jpg?t=1797581260" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5645970/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645970/2d035c37d6386f1d68a4df8abde2c8fd9e82eb31/ss_2d035c37d6386f1d68a4df8abde2c8fd9e82eb31.1920x1080.jpg?t=1797581260"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】The Witch Is Out</title>
-      <link>https://store.steampowered.com/app/5597250/</link>
-      <description>正式発売</description>
-      <pubDate>Fri, 18 Dec 2026 08:22:30 GMT</pubDate>
-      <guid isPermaLink="false">11d6bd7fe7cf600c29f888d2dbb6d934b81a9aa69508614c7fa622b96c85a022</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597250/47184bee3ed31875939af4252a28252924b632c7/ss_47184bee3ed31875939af4252a28252924b632c7.1920x1080.jpg?t=1797581355" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597250/47184bee3ed31875939af4252a28252924b632c7/ss_47184bee3ed31875939af4252a28252924b632c7.1920x1080.jpg?t=1797581355" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5597250/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597250/47184bee3ed31875939af4252a28252924b632c7/ss_47184bee3ed31875939af4252a28252924b632c7.1920x1080.jpg?t=1797581355"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Move It Bro</title>
-      <link>https://store.steampowered.com/app/4145710/</link>
-      <description>正式発売</description>
-      <pubDate>Fri, 18 Dec 2026 08:22:30 GMT</pubDate>
-      <guid isPermaLink="false">38a6da32a985303114326caae8edbfc0dfe5ab79d020da0fa6f69bfb59b648a3</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145710/02427da2d1b3be9a697c88187a7e6208ba875e45/ss_02427da2d1b3be9a697c88187a7e6208ba875e45.1920x1080.jpg?t=1797581391" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145710/02427da2d1b3be9a697c88187a7e6208ba875e45/ss_02427da2d1b3be9a697c88187a7e6208ba875e45.1920x1080.jpg?t=1797581391" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4145710/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145710/02427da2d1b3be9a697c88187a7e6208ba875e45/ss_02427da2d1b3be9a697c88187a7e6208ba875e45.1920x1080.jpg?t=1797581391"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Asteroid Company</title>
-      <link>https://store.steampowered.com/app/5668740/</link>
-      <description>正式発売</description>
-      <pubDate>Fri, 18 Dec 2026 08:22:30 GMT</pubDate>
-      <guid isPermaLink="false">fb425f06297ce386085e53ad78fed66b8a3f63ecc505638f7b4491bac30ebc6d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668740/2bdd06daac1ed400b12dd4de3e8c0fad9d1fc50e/ss_2bdd06daac1ed400b12dd4de3e8c0fad9d1fc50e.1920x1080.jpg?t=1797581440" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668740/2bdd06daac1ed400b12dd4de3e8c0fad9d1fc50e/ss_2bdd06daac1ed400b12dd4de3e8c0fad9d1fc50e.1920x1080.jpg?t=1797581440" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5668740/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668740/2bdd06daac1ed400b12dd4de3e8c0fad9d1fc50e/ss_2bdd06daac1ed400b12dd4de3e8c0fad9d1fc50e.1920x1080.jpg?t=1797581440"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
