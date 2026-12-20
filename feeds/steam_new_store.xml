@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Silent Artery</title>
+      <link>https://store.steampowered.com/app/5507650/</link>
+      <description>Silent Artery is an atmospheric single-player first-person shooter, set in a mythic digital world, with classical fast-moving FPS gameplay.</description>
+      <pubDate>Sun, 20 Dec 2026 10:12:31 GMT</pubDate>
+      <guid isPermaLink="false">977aaac1121de7078e993f8d619c9179872e04abbbb6ceedf4241d17398beaed</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507650/a567fe9a1bdd0e065ab2e2ff6f9a492a20bf975a/ss_a567fe9a1bdd0e065ab2e2ff6f9a492a20bf975a.1920x1080.jpg?t=1797759854" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507650/a567fe9a1bdd0e065ab2e2ff6f9a492a20bf975a/ss_a567fe9a1bdd0e065ab2e2ff6f9a492a20bf975a.1920x1080.jpg?t=1797759854" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5507650/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507650/a567fe9a1bdd0e065ab2e2ff6f9a492a20bf975a/ss_a567fe9a1bdd0e065ab2e2ff6f9a492a20bf975a.1920x1080.jpg?t=1797759854"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Silent Artery is an atmospheric single-player first-person shooter, set in a mythic digital world, with classical fast-moving FPS gameplay.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Clucking Mad: Chicken Warfare</title>
       <link>https://store.steampowered.com/app/5844200/</link>
       <description>Lead an army of chickens with guns in a modern war for the nation of Roost. Rescue the flock, call in tanks, jets and a Black Hawk, and push back the foxes, rebel hens and the Infected, one roguelite run at a time.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839010/5e10949a85e68c17a5babb63d5272148e4af8002/ss_5e10949a85e68c17a5babb63d5272148e4af8002.1920x1080.jpg?t=1797554758" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839010/5e10949a85e68c17a5babb63d5272148e4af8002/ss_5e10949a85e68c17a5babb63d5272148e4af8002.1920x1080.jpg?t=1797554758" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5839010/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839010/5e10949a85e68c17a5babb63d5272148e4af8002/ss_5e10949a85e68c17a5babb63d5272148e4af8002.1920x1080.jpg?t=1797554758"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Turn a cursed gumball machine in this pixel-art horror roguelite. Chase color combos, decide when to cash out, identify cursed relics, and upgrade your machine. Pay the tribute each night, manage your growing curse, and survive seven nights without being consumed.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】ENTAGORA</title>
-      <link>https://store.steampowered.com/app/5808890/</link>
-      <description>Start as a sole proprietor with one corner store in a living prairie city, and grow it into a business empire across five cities. Build supply chains from farm to shelf, take your company public, and outplay rival owners who ally, betray and scheme, while regulators watch everyone.</description>
-      <pubDate>Fri, 18 Dec 2026 01:17:34 GMT</pubDate>
-      <guid isPermaLink="false">c62e5b7444cdefcbd0143c6f165384e6a0bedf0589b88555d1b4ca6f7a8913f1</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808890/e40364bbb957a45bec92c046abcdae9dfaf6bc71/ss_e40364bbb957a45bec92c046abcdae9dfaf6bc71.1920x1080.jpg?t=1797555660" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808890/e40364bbb957a45bec92c046abcdae9dfaf6bc71/ss_e40364bbb957a45bec92c046abcdae9dfaf6bc71.1920x1080.jpg?t=1797555660" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5808890/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808890/e40364bbb957a45bec92c046abcdae9dfaf6bc71/ss_e40364bbb957a45bec92c046abcdae9dfaf6bc71.1920x1080.jpg?t=1797555660"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Start as a sole proprietor with one corner store in a living prairie city, and grow it into a business empire across five cities. Build supply chains from farm to shelf, take your company public, and outplay rival owners who ally, betray and scheme, while regulators watch everyone.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
