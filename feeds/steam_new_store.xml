@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Dealt in the Dark</title>
+      <link>https://store.steampowered.com/app/5870850/</link>
+      <description>In this deckbuilding roguelike RPG, you’re a superhero by night. Build your deck and patrol the streets of medieval Saltwick. One deck to fight, investigate, negotiate and turn your surroundings to your advantage. How will the city remember you?</description>
+      <pubDate>Mon, 21 Dec 2026 07:27:33 GMT</pubDate>
+      <guid isPermaLink="false">faa4f3b57876553c7dfe37925d46f2cd151f387b435fd665374a93949d2fdb5b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870850/f5d56a94766bde5cf65aad9839f6bb0e029733e8/ss_f5d56a94766bde5cf65aad9839f6bb0e029733e8.1920x1080.jpg?t=1797837617" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870850/f5d56a94766bde5cf65aad9839f6bb0e029733e8/ss_f5d56a94766bde5cf65aad9839f6bb0e029733e8.1920x1080.jpg?t=1797837617" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5870850/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870850/f5d56a94766bde5cf65aad9839f6bb0e029733e8/ss_f5d56a94766bde5cf65aad9839f6bb0e029733e8.1920x1080.jpg?t=1797837617"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;In this deckbuilding roguelike RPG, you’re a superhero by night. Build your deck and patrol the streets of medieval Saltwick. One deck to fight, investigate, negotiate and turn your surroundings to your advantage. How will the city remember you?&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】966: Kingdom of Polans</title>
       <link>https://store.steampowered.com/app/5886590/</link>
       <description>Forge the first Polish kingdom in a classic RTS. Build your gród, choose Perun, Swarożyc or the new faith of Christ, and lead warriors, siege engines and longships across tenth-century Poland. Then enter Nawia, a roguelite journey through the land of the dead where every run is different.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846720/d3a27cce9a336278e394a455a95cfd6c430a0232/ss_d3a27cce9a336278e394a455a95cfd6c430a0232.1920x1080.jpg?t=1797586561" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846720/d3a27cce9a336278e394a455a95cfd6c430a0232/ss_d3a27cce9a336278e394a455a95cfd6c430a0232.1920x1080.jpg?t=1797586561" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5846720/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846720/d3a27cce9a336278e394a455a95cfd6c430a0232/ss_d3a27cce9a336278e394a455a95cfd6c430a0232.1920x1080.jpg?t=1797586561"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The push-your-luck roguelike deckbuilder. One more card, or cash out? Pair foods, chain tools and devices, throw the twenty-sided die and bank enough points to clear ten tables in a strange casino. The bomb never leaves your deck. You have enough. Can you stop?&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Tidy Up the Little Boat</title>
-      <link>https://store.steampowered.com/app/5845860/</link>
-      <description>A cozy dive-and-tidy game, solo or in 4-player co-op. Swim down from your little boat, dig the sea's lost treasures out of the sand, brush them clean, mend what's broken and give each one a place. Below deck, over a thousand plushies are waiting for their shelves. No oxygen meter, nothing to fail.</description>
-      <pubDate>Fri, 18 Dec 2026 09:52:39 GMT</pubDate>
-      <guid isPermaLink="false">12e36d72e9cb6fee9097e1a936100929dddf7cc1b52e599b4164010574aa0150</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845860/55a2ddcc3502474fce6e39eab084648ceec2eb7b/ss_55a2ddcc3502474fce6e39eab084648ceec2eb7b.1920x1080.jpg?t=1797587013" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845860/55a2ddcc3502474fce6e39eab084648ceec2eb7b/ss_55a2ddcc3502474fce6e39eab084648ceec2eb7b.1920x1080.jpg?t=1797587013" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5845860/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845860/55a2ddcc3502474fce6e39eab084648ceec2eb7b/ss_55a2ddcc3502474fce6e39eab084648ceec2eb7b.1920x1080.jpg?t=1797587013"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A cozy dive-and-tidy game, solo or in 4-player co-op. Swim down from your little boat, dig the sea&amp;#x27;s lost treasures out of the sand, brush them clean, mend what&amp;#x27;s broken and give each one a place. Below deck, over a thousand plushies are waiting for their shelves. No oxygen meter, nothing to fail.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
