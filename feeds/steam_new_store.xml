@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Ant Colony Simulator</title>
+      <link>https://store.steampowered.com/app/5820810/</link>
+      <description>Raise an ant colony from a single queen to a sprawling empire. Thousands of ants forage, dig and fight on their own. You paint pheromone trails, choose what each chamber becomes and decide which rival colonies to absorb or wipe out.</description>
+      <pubDate>Mon, 21 Dec 2026 03:42:32 GMT</pubDate>
+      <guid isPermaLink="false">05af0513a10c4b40b5521a392133661804c8a06d3b4dd0c4f275b1df44b99c8b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820810/d227bd3df6c2bad39db05c51d19b9a8a250a0147/ss_d227bd3df6c2bad39db05c51d19b9a8a250a0147.1920x1080.jpg?t=1797822965" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820810/d227bd3df6c2bad39db05c51d19b9a8a250a0147/ss_d227bd3df6c2bad39db05c51d19b9a8a250a0147.1920x1080.jpg?t=1797822965" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5820810/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820810/d227bd3df6c2bad39db05c51d19b9a8a250a0147/ss_d227bd3df6c2bad39db05c51d19b9a8a250a0147.1920x1080.jpg?t=1797822965"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Raise an ant colony from a single queen to a sprawling empire. Thousands of ants forage, dig and fight on their own. You paint pheromone trails, choose what each chamber becomes and decide which rival colonies to absorb or wipe out.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Nuke The Earth</title>
       <link>https://store.steampowered.com/app/5803580/</link>
       <description>Mine the Moon. Build nukes. Blow the Earth apart one chunk at a time. A co-op incremental for 1-4 players, with beach chairs.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831530/f9076e42d1880a792ba15ee81638603c94fa750a/ss_f9076e42d1880a792ba15ee81638603c94fa750a.1920x1080.jpg?t=1797582488" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831530/f9076e42d1880a792ba15ee81638603c94fa750a/ss_f9076e42d1880a792ba15ee81638603c94fa750a.1920x1080.jpg?t=1797582488" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5831530/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831530/f9076e42d1880a792ba15ee81638603c94fa750a/ss_f9076e42d1880a792ba15ee81638603c94fa750a.1920x1080.jpg?t=1797582488"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The mahjong solitaire you&amp;#x27;ll keep coming back to. Gorgeous 3D tiles, dynamic lighting, five ways to play, 30 hand-tuned layouts, deep customisation and a one-of-a-kind soundtrack.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Whack The Nettles</title>
-      <link>https://store.steampowered.com/app/5824230/</link>
-      <description>A game for millennials. Remember fighting stinging nettles with a stick every summer at grandma's? We're giving that summer back. Trade weeds for coins, upgrade your stick, haul nettles by the wheelbarrow, then get a combine harvester. Clear every last nettle and retire to Bali with the missus.</description>
-      <pubDate>Fri, 18 Dec 2026 08:52:33 GMT</pubDate>
-      <guid isPermaLink="false">0744642b17b02d6770584522ad5da72a13984fb7f6740a751973d8efe383839f</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824230/7e11a52afd746e4b4f0fcd04e7ba36855fdcb7c6/ss_7e11a52afd746e4b4f0fcd04e7ba36855fdcb7c6.1920x1080.jpg?t=1797583387" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824230/7e11a52afd746e4b4f0fcd04e7ba36855fdcb7c6/ss_7e11a52afd746e4b4f0fcd04e7ba36855fdcb7c6.1920x1080.jpg?t=1797583387" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5824230/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824230/7e11a52afd746e4b4f0fcd04e7ba36855fdcb7c6/ss_7e11a52afd746e4b4f0fcd04e7ba36855fdcb7c6.1920x1080.jpg?t=1797583387"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A game for millennials. Remember fighting stinging nettles with a stick every summer at grandma&amp;#x27;s? We&amp;#x27;re giving that summer back. Trade weeds for coins, upgrade your stick, haul nettles by the wheelbarrow, then get a combine harvester. Clear every last nettle and retire to Bali with the missus.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
