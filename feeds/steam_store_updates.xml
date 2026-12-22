@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【日本語対応追加】Stock: Bottom Fishing Master</title>
+      <link>https://store.steampowered.com/app/4153130/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Tue, 22 Dec 2026 02:02:34 GMT</pubDate>
+      <guid isPermaLink="false">382eaa9417510f05ee08f9004ff426e0d1b47cd00fab678216c58055ab172eb4</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4153130/b9cdb7766f2c6d9b79063189742d33a29a359ba1/ss_b9cdb7766f2c6d9b79063189742d33a29a359ba1.1920x1080.jpg?t=1797904044" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4153130/b9cdb7766f2c6d9b79063189742d33a29a359ba1/ss_b9cdb7766f2c6d9b79063189742d33a29a359ba1.1920x1080.jpg?t=1797904044" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4153130/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4153130/b9cdb7766f2c6d9b79063189742d33a29a359ba1/ss_b9cdb7766f2c6d9b79063189742d33a29a359ba1.1920x1080.jpg?t=1797904044"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Pop Beat Spark</title>
       <link>https://store.steampowered.com/app/4711070/</link>
       <description>January 2027 → 19 Jan, 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717390/d54a1443f93f0eab21bdfed18a4df49b5c560eb2/ss_d54a1443f93f0eab21bdfed18a4df49b5c560eb2.1920x1080.jpg?t=1797745221" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717390/d54a1443f93f0eab21bdfed18a4df49b5c560eb2/ss_d54a1443f93f0eab21bdfed18a4df49b5c560eb2.1920x1080.jpg?t=1797745221" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5717390/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717390/d54a1443f93f0eab21bdfed18a4df49b5c560eb2/ss_d54a1443f93f0eab21bdfed18a4df49b5c560eb2.1920x1080.jpg?t=1797745221"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;20 Dec, 2026 → December 2026&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Sakilera's Guide to Dungeoneering</title>
-      <link>https://store.steampowered.com/app/3403760/</link>
-      <description>April 2027 → July 2027</description>
-      <pubDate>Sun, 20 Dec 2026 06:12:47 GMT</pubDate>
-      <guid isPermaLink="false">99e58ee059dab8da4818b1ee0c5de43441e37c4e9e2495acf5c48a1c1f290947</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403760/8c3c671acfec4b1c1941decc6be73e7865d8234c/ss_8c3c671acfec4b1c1941decc6be73e7865d8234c.1920x1080.jpg?t=1797745243" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403760/8c3c671acfec4b1c1941decc6be73e7865d8234c/ss_8c3c671acfec4b1c1941decc6be73e7865d8234c.1920x1080.jpg?t=1797745243" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3403760/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403760/8c3c671acfec4b1c1941decc6be73e7865d8234c/ss_8c3c671acfec4b1c1941decc6be73e7865d8234c.1920x1080.jpg?t=1797745243"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;April 2027 → July 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
