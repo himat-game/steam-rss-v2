@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【正式発売】AlchemyMax</title>
+      <link>https://store.steampowered.com/app/5124360/</link>
+      <description>正式発売</description>
+      <pubDate>Tue, 22 Dec 2026 22:26:49 GMT</pubDate>
+      <guid isPermaLink="false">fa0ccf136140f9e7d0d14e1d68eaabaa8ccd1269f47829d15575a77fa4362502</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124360/c5c665599cf8f28651b5e58c806d1786af6b7097/ss_c5c665599cf8f28651b5e58c806d1786af6b7097.1920x1080.jpg?t=1797976640" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124360/c5c665599cf8f28651b5e58c806d1786af6b7097/ss_c5c665599cf8f28651b5e58c806d1786af6b7097.1920x1080.jpg?t=1797976640" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5124360/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124360/c5c665599cf8f28651b5e58c806d1786af6b7097/ss_c5c665599cf8f28651b5e58c806d1786af6b7097.1920x1080.jpg?t=1797976640"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Stink Buddies</title>
+      <link>https://store.steampowered.com/app/4509370/</link>
+      <description>13 Jan, 2027 → 20 Jan, 2027</description>
+      <pubDate>Tue, 22 Dec 2026 22:26:49 GMT</pubDate>
+      <guid isPermaLink="false">df8b9e5eee4b7d4c72044d85fa678210998004d71366e348e504da76d95720cb</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4509370/969b6addcf6fccb6bd593a2d82b52179d40814ba/ss_969b6addcf6fccb6bd593a2d82b52179d40814ba.1920x1080.jpg?t=1797976846" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4509370/969b6addcf6fccb6bd593a2d82b52179d40814ba/ss_969b6addcf6fccb6bd593a2d82b52179d40814ba.1920x1080.jpg?t=1797976846" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4509370/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4509370/969b6addcf6fccb6bd593a2d82b52179d40814ba/ss_969b6addcf6fccb6bd593a2d82b52179d40814ba.1920x1080.jpg?t=1797976846"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;13 Jan, 2027 → 20 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Backyard Survivors</title>
+      <link>https://store.steampowered.com/app/5081620/</link>
+      <description>January 2027 → 19 Jan, 2027</description>
+      <pubDate>Tue, 22 Dec 2026 22:26:49 GMT</pubDate>
+      <guid isPermaLink="false">8c472a4a7a47d7afe8db43bd6431edd488cbe4da1119d9ce395fc8e0945f475b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081620/c7ccc21dae67166f8eee5efa04cb1dc1d6199141/ss_c7ccc21dae67166f8eee5efa04cb1dc1d6199141.1920x1080.jpg?t=1797977505" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081620/c7ccc21dae67166f8eee5efa04cb1dc1d6199141/ss_c7ccc21dae67166f8eee5efa04cb1dc1d6199141.1920x1080.jpg?t=1797977505" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5081620/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081620/c7ccc21dae67166f8eee5efa04cb1dc1d6199141/ss_c7ccc21dae67166f8eee5efa04cb1dc1d6199141.1920x1080.jpg?t=1797977505"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;January 2027 → 19 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Clucking Mad: Chicken Warfare</title>
       <link>https://store.steampowered.com/app/5844200/</link>
       <description>Q1 2027 → Coming soon</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089170/e3ac38fd997d12628ddc0aef827aaf7ecce85923/ss_e3ac38fd997d12628ddc0aef827aaf7ecce85923.1920x1080.jpg?t=1797861655" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089170/e3ac38fd997d12628ddc0aef827aaf7ecce85923/ss_e3ac38fd997d12628ddc0aef827aaf7ecce85923.1920x1080.jpg?t=1797861655" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5089170/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089170/e3ac38fd997d12628ddc0aef827aaf7ecce85923/ss_e3ac38fd997d12628ddc0aef827aaf7ecce85923.1920x1080.jpg?t=1797861655"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Glitchhunter</title>
-      <link>https://store.steampowered.com/app/5610070/</link>
-      <description>正式発売</description>
-      <pubDate>Mon, 21 Dec 2026 14:17:37 GMT</pubDate>
-      <guid isPermaLink="false">79ca8035eb1bd4c55e27a930db234d7c21d17415cb762dfb1dd44524a4e4a2e7</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610070/c88e4a6a92a000415243a68bb18396673c5e65fe/ss_c88e4a6a92a000415243a68bb18396673c5e65fe.1920x1080.jpg?t=1797861661" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610070/c88e4a6a92a000415243a68bb18396673c5e65fe/ss_c88e4a6a92a000415243a68bb18396673c5e65fe.1920x1080.jpg?t=1797861661" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5610070/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610070/c88e4a6a92a000415243a68bb18396673c5e65fe/ss_c88e4a6a92a000415243a68bb18396673c5e65fe.1920x1080.jpg?t=1797861661"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】The Dark Signal </title>
-      <link>https://store.steampowered.com/app/4950460/</link>
-      <description>正式発売</description>
-      <pubDate>Mon, 21 Dec 2026 14:17:37 GMT</pubDate>
-      <guid isPermaLink="false">a8755e96d94d1efdd009a2674b1f5856690abbe00875dfcfdb2943a15b7e7915</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4950460/b9fdf28c9f8f1beb4a6f98c2a84eb66f25e6440f/ss_b9fdf28c9f8f1beb4a6f98c2a84eb66f25e6440f.1920x1080.jpg?t=1797861677" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4950460/b9fdf28c9f8f1beb4a6f98c2a84eb66f25e6440f/ss_b9fdf28c9f8f1beb4a6f98c2a84eb66f25e6440f.1920x1080.jpg?t=1797861677" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4950460/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4950460/b9fdf28c9f8f1beb4a6f98c2a84eb66f25e6440f/ss_b9fdf28c9f8f1beb4a6f98c2a84eb66f25e6440f.1920x1080.jpg?t=1797861677"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Don't Break It</title>
-      <link>https://store.steampowered.com/app/5605150/</link>
-      <description>29 Dec, 2026 → 29 Jan, 2027</description>
-      <pubDate>Mon, 21 Dec 2026 14:17:37 GMT</pubDate>
-      <guid isPermaLink="false">cd35e51fc92b2d8418835e6e8ef8c9dc9b24d5093d2d5b4b2f5cc56ebf50dbc2</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605150/832a9737de1094ddc77d02f8ad597be5ce3a47a0/ss_832a9737de1094ddc77d02f8ad597be5ce3a47a0.1920x1080.jpg?t=1797862364" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605150/832a9737de1094ddc77d02f8ad597be5ce3a47a0/ss_832a9737de1094ddc77d02f8ad597be5ce3a47a0.1920x1080.jpg?t=1797862364" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5605150/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605150/832a9737de1094ddc77d02f8ad597be5ce3a47a0/ss_832a9737de1094ddc77d02f8ad597be5ce3a47a0.1920x1080.jpg?t=1797862364"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;29 Dec, 2026 → 29 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
