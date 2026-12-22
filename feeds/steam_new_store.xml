@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】投骰大陆</title>
+      <link>https://store.steampowered.com/app/5607500/</link>
+      <description>A single coin can turn the tables! Take control of a little octopus inside a die in this turn-based party game for 2–4 players, locally or online. Toss coins, outsmart your friends, and embrace the chaos of random boards and varied game modes. A little strategy, a little luck, and a lot of mischief!</description>
+      <pubDate>Tue, 22 Dec 2026 11:27:33 GMT</pubDate>
+      <guid isPermaLink="false">d12deb64232a21e93c8c1909fbb9863695537f7ca4139777f7acc2520d94fb11</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607500/c918f09b1a2d3d26f6dffb5d5097a6909277f6d5/ss_c918f09b1a2d3d26f6dffb5d5097a6909277f6d5.1920x1080.jpg?t=1797937821" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607500/c918f09b1a2d3d26f6dffb5d5097a6909277f6d5/ss_c918f09b1a2d3d26f6dffb5d5097a6909277f6d5.1920x1080.jpg?t=1797937821" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5607500/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607500/c918f09b1a2d3d26f6dffb5d5097a6909277f6d5/ss_c918f09b1a2d3d26f6dffb5d5097a6909277f6d5.1920x1080.jpg?t=1797937821"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A single coin can turn the tables! Take control of a little octopus inside a die in this turn-based party game for 2–4 players, locally or online. Toss coins, outsmart your friends, and embrace the chaos of random boards and varied game modes. A little strategy, a little luck, and a lot of mischief!&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Phase Break</title>
       <link>https://store.steampowered.com/app/5028000/</link>
       <description>A 2.5D arcade shoot-'em-up about a pilot flying home to a colony that's already gone. Six handcrafted missions, an all-original soundtrack, global leaderboards, and the PHASE BREAK: one charged shot that tears the screen open into 3D.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4480250/ae05cd142f8918d479129e62c4b6abc3161c43a9/ss_ae05cd142f8918d479129e62c4b6abc3161c43a9.1920x1080.jpg?t=1797639399" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4480250/ae05cd142f8918d479129e62c4b6abc3161c43a9/ss_ae05cd142f8918d479129e62c4b6abc3161c43a9.1920x1080.jpg?t=1797639399" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4480250/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4480250/ae05cd142f8918d479129e62c4b6abc3161c43a9/ss_ae05cd142f8918d479129e62c4b6abc3161c43a9.1920x1080.jpg?t=1797639399"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A cozy yuri visual novel about a tired flower shop owner and the irresponsible witch who crashes into her life.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Sufferance</title>
-      <link>https://store.steampowered.com/app/2325890/</link>
-      <description>Build a killing maze of traps, turrets and barricades, then wade into the horde yourself. Sufferance is an ARPG Tower Defense hybrid game for 1-4 players, couch co-op or online (or a combination of both), where monsters drop the loot you need to hold the next wave.</description>
-      <pubDate>Sat, 19 Dec 2026 00:17:34 GMT</pubDate>
-      <guid isPermaLink="false">1ad0ea30864cd779fc91fe36e18d4a2aaaeff0293d8ac7ca86c9420aa5ca3532</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325890/25c669b2f88ee59e43fde443300fadb6a461f92d/ss_25c669b2f88ee59e43fde443300fadb6a461f92d.1920x1080.jpg?t=1797637845" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325890/25c669b2f88ee59e43fde443300fadb6a461f92d/ss_25c669b2f88ee59e43fde443300fadb6a461f92d.1920x1080.jpg?t=1797637845" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2325890/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325890/25c669b2f88ee59e43fde443300fadb6a461f92d/ss_25c669b2f88ee59e43fde443300fadb6a461f92d.1920x1080.jpg?t=1797637845"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Build a killing maze of traps, turrets and barricades, then wade into the horde yourself. Sufferance is an ARPG Tower Defense hybrid game for 1-4 players, couch co-op or online (or a combination of both), where monsters drop the loot you need to hold the next wave.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
