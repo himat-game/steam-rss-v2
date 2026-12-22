@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Arenion</title>
+      <link>https://store.steampowered.com/app/2991870/</link>
+      <description>30 Jun, 2027 → May 2027</description>
+      <pubDate>Tue, 22 Dec 2026 00:32:33 GMT</pubDate>
+      <guid isPermaLink="false">0308a01f8162f0668b348bebdd324ea3aa3dc5fee2713632ef58a61de65b52bc</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2991870/f00d3d6138ffbb7c7af29e4452d886f2f404bb4c/ss_f00d3d6138ffbb7c7af29e4452d886f2f404bb4c.1920x1080.jpg?t=1797898103" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2991870/f00d3d6138ffbb7c7af29e4452d886f2f404bb4c/ss_f00d3d6138ffbb7c7af29e4452d886f2f404bb4c.1920x1080.jpg?t=1797898103" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2991870/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2991870/f00d3d6138ffbb7c7af29e4452d886f2f404bb4c/ss_f00d3d6138ffbb7c7af29e4452d886f2f404bb4c.1920x1080.jpg?t=1797898103"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;30 Jun, 2027 → May 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Officebound</title>
+      <link>https://store.steampowered.com/app/4946390/</link>
+      <description>1 Jan, 2027 → January 2027</description>
+      <pubDate>Tue, 22 Dec 2026 00:32:33 GMT</pubDate>
+      <guid isPermaLink="false">02654f3c989b0a4c622ea33440384bcfe24e957c0d55e00da3ab7b52224e3d44</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946390/5af3f537f1ee6af8bcff60f6ab4a3dc3bd376bdb/ss_5af3f537f1ee6af8bcff60f6ab4a3dc3bd376bdb.1920x1080.jpg?t=1797898385" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946390/5af3f537f1ee6af8bcff60f6ab4a3dc3bd376bdb/ss_5af3f537f1ee6af8bcff60f6ab4a3dc3bd376bdb.1920x1080.jpg?t=1797898385" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4946390/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946390/5af3f537f1ee6af8bcff60f6ab4a3dc3bd376bdb/ss_5af3f537f1ee6af8bcff60f6ab4a3dc3bd376bdb.1920x1080.jpg?t=1797898385"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;1 Jan, 2027 → January 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【日本語対応追加】JANKEN: The Art of Throwing Hands</title>
+      <link>https://store.steampowered.com/app/5864220/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Tue, 22 Dec 2026 00:32:33 GMT</pubDate>
+      <guid isPermaLink="false">1887ec2744784197417a3aa42013f94912f3df193aee06dba0aa10525cb74d4b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864220/40dcd4ae55a9d510f7d775dd30912c83a8305512/ss_40dcd4ae55a9d510f7d775dd30912c83a8305512.1920x1080.jpg?t=1797899081" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864220/40dcd4ae55a9d510f7d775dd30912c83a8305512/ss_40dcd4ae55a9d510f7d775dd30912c83a8305512.1920x1080.jpg?t=1797899081" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5864220/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864220/40dcd4ae55a9d510f7d775dd30912c83a8305512/ss_40dcd4ae55a9d510f7d775dd30912c83a8305512.1920x1080.jpg?t=1797899081"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】SoulDrop: Idle Desktop Defense</title>
       <link>https://store.steampowered.com/app/5264270/</link>
       <description>18 Dec, 2026 → Coming soon</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3959230/27def20eb5b43025de22ecda14793d3476c27a27/ss_27def20eb5b43025de22ecda14793d3476c27a27.1920x1080.jpg?t=1797735136" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3959230/27def20eb5b43025de22ecda14793d3476c27a27/ss_27def20eb5b43025de22ecda14793d3476c27a27.1920x1080.jpg?t=1797735136" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3959230/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3959230/27def20eb5b43025de22ecda14793d3476c27a27/ss_27def20eb5b43025de22ecda14793d3476c27a27.1920x1080.jpg?t=1797735136"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 31 Dec, 2026&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Loot the Dragon’s Hoard</title>
-      <link>https://store.steampowered.com/app/5526970/</link>
-      <description>11 Jan, 2027 → Q1 2027</description>
-      <pubDate>Sun, 20 Dec 2026 03:22:36 GMT</pubDate>
-      <guid isPermaLink="false">c5fdb019b4029a36100edcc8170b0ea020a8a81a94816fed890e2fcbfa2739e8</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5526970/5c005266c46e298d370e4b322839e49be407800c/ss_5c005266c46e298d370e4b322839e49be407800c.1920x1080.jpg?t=1797735232" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5526970/5c005266c46e298d370e4b322839e49be407800c/ss_5c005266c46e298d370e4b322839e49be407800c.1920x1080.jpg?t=1797735232" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5526970/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5526970/5c005266c46e298d370e4b322839e49be407800c/ss_5c005266c46e298d370e4b322839e49be407800c.1920x1080.jpg?t=1797735232"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;11 Jan, 2027 → Q1 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Robo Mayhem</title>
-      <link>https://store.steampowered.com/app/5780160/</link>
-      <description>Q1 2027 → Q2 2027</description>
-      <pubDate>Sun, 20 Dec 2026 03:22:36 GMT</pubDate>
-      <guid isPermaLink="false">addbd93c86bc09d21dcf99afc5615d5a730c03b7426b50960fd93224175572b2</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5780160/1092508eaabc59b52d73e8fae644826471494b53/ss_1092508eaabc59b52d73e8fae644826471494b53.1920x1080.jpg?t=1797735314" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5780160/1092508eaabc59b52d73e8fae644826471494b53/ss_1092508eaabc59b52d73e8fae644826471494b53.1920x1080.jpg?t=1797735314" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5780160/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5780160/1092508eaabc59b52d73e8fae644826471494b53/ss_1092508eaabc59b52d73e8fae644826471494b53.1920x1080.jpg?t=1797735314"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → Q2 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Terriball</title>
-      <link>https://store.steampowered.com/app/5637880/</link>
-      <description>Coming soon → 14 Jan, 2027</description>
-      <pubDate>Sun, 20 Dec 2026 03:22:36 GMT</pubDate>
-      <guid isPermaLink="false">61dfc90a3d49949ad6a154cf7dfda83d4c6182146a5f9c131d34eac781738fef</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637880/b567f0e033986dac217005b7fbad86f50d289154/ss_b567f0e033986dac217005b7fbad86f50d289154.1920x1080.jpg?t=1797736690" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637880/b567f0e033986dac217005b7fbad86f50d289154/ss_b567f0e033986dac217005b7fbad86f50d289154.1920x1080.jpg?t=1797736690" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5637880/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637880/b567f0e033986dac217005b7fbad86f50d289154/ss_b567f0e033986dac217005b7fbad86f50d289154.1920x1080.jpg?t=1797736690"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 14 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
