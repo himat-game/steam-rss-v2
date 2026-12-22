@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Paper Post</title>
+      <link>https://store.steampowered.com/app/5877070/</link>
+      <description>Press E. A blue bridge appears. You step onto it and fall straight through. In Paper Post, a single-player puzzle platformer, you're a rabbit with 400 letters to deliver. Collect stamps, dodge pinwheels, and think twice before trusting the instructions.</description>
+      <pubDate>Tue, 22 Dec 2026 17:29:51 GMT</pubDate>
+      <guid isPermaLink="false">753d6006e3c9707e2e339a36e1940adb8a29fcf43db2648ddf5c5b22af52078b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877070/2898b41a6195ef7cadc764d9a56b6ab873666b37/ss_2898b41a6195ef7cadc764d9a56b6ab873666b37.1920x1080.jpg?t=1797960427" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877070/2898b41a6195ef7cadc764d9a56b6ab873666b37/ss_2898b41a6195ef7cadc764d9a56b6ab873666b37.1920x1080.jpg?t=1797960427" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5877070/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877070/2898b41a6195ef7cadc764d9a56b6ab873666b37/ss_2898b41a6195ef7cadc764d9a56b6ab873666b37.1920x1080.jpg?t=1797960427"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Press E. A blue bridge appears. You step onto it and fall straight through. In Paper Post, a single-player puzzle platformer, you&amp;#x27;re a rabbit with 400 letters to deliver. Collect stamps, dodge pinwheels, and think twice before trusting the instructions.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】5 Minutes 2 Die, 5 Days 2 Survive</title>
       <link>https://store.steampowered.com/app/5853820/</link>
       <description>You wake from hypersleep in deep space. The colony ship's navigation computer has locked you on a collision course with a black hole. Can you save the ship and its crew from certain destruction.?</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680640/b568db71116b9a9eb2dd54319e68aec7926d4219/ss_b568db71116b9a9eb2dd54319e68aec7926d4219.1920x1080.jpg?t=1797652068" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680640/b568db71116b9a9eb2dd54319e68aec7926d4219/ss_b568db71116b9a9eb2dd54319e68aec7926d4219.1920x1080.jpg?t=1797652068" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5680640/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680640/b568db71116b9a9eb2dd54319e68aec7926d4219/ss_b568db71116b9a9eb2dd54319e68aec7926d4219.1920x1080.jpg?t=1797652068"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A 2D side-scrolling action RPG with an ancient Chinese aesthetic, offering a pure action-packed loot-collecting experience. Disclaimer: This game was created entirely using AI.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Eye'll Be Watching</title>
-      <link>https://store.steampowered.com/app/5533040/</link>
-      <description>A cartoony multiplayer social stealth party game. One player flies around as a laser-firing Eyeball while everyone else blends in with a crowd of identical looking NPC's.</description>
-      <pubDate>Sat, 19 Dec 2026 04:07:33 GMT</pubDate>
-      <guid isPermaLink="false">0b604df51612ddf8643212d9096528a3bb463f3409dccc7ecbe9ae2020811833</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533040/a93ff6657145d3d3f7804e2955b16e20d229d1d0/ss_a93ff6657145d3d3f7804e2955b16e20d229d1d0.1920x1080.jpg?t=1797652990" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533040/a93ff6657145d3d3f7804e2955b16e20d229d1d0/ss_a93ff6657145d3d3f7804e2955b16e20d229d1d0.1920x1080.jpg?t=1797652990" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5533040/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533040/a93ff6657145d3d3f7804e2955b16e20d229d1d0/ss_a93ff6657145d3d3f7804e2955b16e20d229d1d0.1920x1080.jpg?t=1797652990"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A cartoony multiplayer social stealth party game. One player flies around as a laser-firing Eyeball while everyone else blends in with a crowd of identical looking NPC&amp;#x27;s.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
