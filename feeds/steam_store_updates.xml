@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Destroy The Datacenter</title>
+      <link>https://store.steampowered.com/app/5665460/</link>
+      <description>Q4 2026 → 24 Dec, 2026</description>
+      <pubDate>Wed, 23 Dec 2026 02:55:27 GMT</pubDate>
+      <guid isPermaLink="false">59aac933c733415f0dac6346395e5859586b97e7015dc133a98593a42e71ecbf</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/f66777e7257ab34edfc2e63d6aeac4f02396a232/ss_f66777e7257ab34edfc2e63d6aeac4f02396a232.1920x1080.jpg?t=1797994373" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/f66777e7257ab34edfc2e63d6aeac4f02396a232/ss_f66777e7257ab34edfc2e63d6aeac4f02396a232.1920x1080.jpg?t=1797994373" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5665460/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/f66777e7257ab34edfc2e63d6aeac4f02396a232/ss_f66777e7257ab34edfc2e63d6aeac4f02396a232.1920x1080.jpg?t=1797994373"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q4 2026 → 24 Dec, 2026&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Edgie Cats</title>
       <link>https://store.steampowered.com/app/5823580/</link>
       <description>14 Jan, 2027 → 13 Jan, 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662250/c4deafe610073d2d027b041d546cee25463a5dac/ss_c4deafe610073d2d027b041d546cee25463a5dac.1920x1080.jpg?t=1797869902" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662250/c4deafe610073d2d027b041d546cee25463a5dac/ss_c4deafe610073d2d027b041d546cee25463a5dac.1920x1080.jpg?t=1797869902" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5662250/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662250/c4deafe610073d2d027b041d546cee25463a5dac/ss_c4deafe610073d2d027b041d546cee25463a5dac.1920x1080.jpg?t=1797869902"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;December 2026 → Coming soon&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本語対応追加】Sigil Wright</title>
-      <link>https://store.steampowered.com/app/5797700/</link>
-      <description>日本語対応が追加されました</description>
-      <pubDate>Mon, 21 Dec 2026 16:47:35 GMT</pubDate>
-      <guid isPermaLink="false">04db213e73d5376d2e18ee75af011dfab066c93cd369f6b564936aaaec69dcdf</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797700/80fc3eb6be9efbcf00df33b7602c9c19ace5e557/ss_80fc3eb6be9efbcf00df33b7602c9c19ace5e557.1920x1080.jpg?t=1797869969" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797700/80fc3eb6be9efbcf00df33b7602c9c19ace5e557/ss_80fc3eb6be9efbcf00df33b7602c9c19ace5e557.1920x1080.jpg?t=1797869969" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5797700/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797700/80fc3eb6be9efbcf00df33b7602c9c19ace5e557/ss_80fc3eb6be9efbcf00df33b7602c9c19ace5e557.1920x1080.jpg?t=1797869969"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
