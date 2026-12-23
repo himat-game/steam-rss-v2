@@ -6,6 +6,26 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Maiden Legion</title>
+      <link>https://store.steampowered.com/app/5039880/</link>
+      <description>Q1 2027 → Coming soon</description>
+      <pubDate>Wed, 23 Dec 2026 05:47:35 GMT</pubDate>
+      <guid isPermaLink="false">d234a9a33df1338014a9c31cc7c7c0b02e61e7f2dd3d23851ccb3661ac6bb753</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039880/d4570286467fb3ead90dff5f9227aad37acc0368/ss_d4570286467fb3ead90dff5f9227aad37acc0368.1920x1080.jpg?t=1798003089" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039880/d4570286467fb3ead90dff5f9227aad37acc0368/ss_d4570286467fb3ead90dff5f9227aad37acc0368.1920x1080.jpg?t=1798003089" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5039880/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039880/d4570286467fb3ead90dff5f9227aad37acc0368/ss_d4570286467fb3ead90dff5f9227aad37acc0368.1920x1080.jpg?t=1798003089"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → Coming soon&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【正式発売】Idle Gladiator: The Endless Arena</title>
+      <link>https://store.steampowered.com/app/5655700/</link>
+      <description>正式発売</description>
+      <pubDate>Wed, 23 Dec 2026 05:47:35 GMT</pubDate>
+      <guid isPermaLink="false">7b4a469c09977b3dddab3ca3e18cf9d444ec1b909c5e7f37d997bf3d140a9779</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655700/976b5e1774262051e341e0bb6696532dcc81bb04/ss_976b5e1774262051e341e0bb6696532dcc81bb04.1920x1080.jpg?t=1798004540" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655700/976b5e1774262051e341e0bb6696532dcc81bb04/ss_976b5e1774262051e341e0bb6696532dcc81bb04.1920x1080.jpg?t=1798004540" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5655700/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655700/976b5e1774262051e341e0bb6696532dcc81bb04/ss_976b5e1774262051e341e0bb6696532dcc81bb04.1920x1080.jpg?t=1798004540"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【日本語対応追加】Big Dig Co.</title>
       <link>https://store.steampowered.com/app/5466370/</link>
       <description>日本語対応が追加されました</description>
@@ -4984,26 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886430/f484259186f0a4fc98217e23f16c26ef447680eb/ss_f484259186f0a4fc98217e23f16c26ef447680eb.1920x1080.jpg?t=1797876122" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886430/f484259186f0a4fc98217e23f16c26ef447680eb/ss_f484259186f0a4fc98217e23f16c26ef447680eb.1920x1080.jpg?t=1797876122" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3886430/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886430/f484259186f0a4fc98217e23f16c26ef447680eb/ss_f484259186f0a4fc98217e23f16c26ef447680eb.1920x1080.jpg?t=1797876122"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;早期アクセス開始&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Tinksmith</title>
-      <link>https://store.steampowered.com/app/5675220/</link>
-      <description>正式発売</description>
-      <pubDate>Mon, 21 Dec 2026 18:17:34 GMT</pubDate>
-      <guid isPermaLink="false">63162ebc219f64b2cd3e90a228e45395513f21cacc5c0aec91cfae8459ffe201</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675220/0a98b0f59859e94a308e9a9d23091223262086cb/ss_0a98b0f59859e94a308e9a9d23091223262086cb.1920x1080.jpg?t=1797876167" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675220/0a98b0f59859e94a308e9a9d23091223262086cb/ss_0a98b0f59859e94a308e9a9d23091223262086cb.1920x1080.jpg?t=1797876167" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5675220/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675220/0a98b0f59859e94a308e9a9d23091223262086cb/ss_0a98b0f59859e94a308e9a9d23091223262086cb.1920x1080.jpg?t=1797876167"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】JUNGLE OF TITANS</title>
-      <link>https://store.steampowered.com/app/5680450/</link>
-      <description>正式発売</description>
-      <pubDate>Mon, 21 Dec 2026 18:17:34 GMT</pubDate>
-      <guid isPermaLink="false">b10c218c8d0e70fff105bc9b6308c03de0c7e0538b144e0a32115a91988edc10</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680450/7f5c638e40b5c558d4c4abf2831da76edd1dfc56/ss_7f5c638e40b5c558d4c4abf2831da76edd1dfc56.1920x1080.jpg?t=1797876215" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680450/7f5c638e40b5c558d4c4abf2831da76edd1dfc56/ss_7f5c638e40b5c558d4c4abf2831da76edd1dfc56.1920x1080.jpg?t=1797876215" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5680450/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680450/7f5c638e40b5c558d4c4abf2831da76edd1dfc56/ss_7f5c638e40b5c558d4c4abf2831da76edd1dfc56.1920x1080.jpg?t=1797876215"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
