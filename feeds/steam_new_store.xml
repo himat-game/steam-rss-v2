@@ -6,6 +6,26 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Crownshire</title>
+      <link>https://store.steampowered.com/app/5820490/</link>
+      <description>Your kingdom. Your rules. Your consequences. Build a thriving medieval kingdom, forge powerful alliances and crush your enemies. Rule with mercy or tyranny. Wage war. Rule with compassion or command through fear. In Crownshire, there is no right or wrong, only choices and their consequences.</description>
+      <pubDate>Wed, 23 Dec 2026 01:17:36 GMT</pubDate>
+      <guid isPermaLink="false">6759d64452d5da8c078e9063a5f8eca193094f4a04e4628ab974c6cb29f662ee</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820490/0ea441c357a0400e96078aecfa29a1e49bad7a72/ss_0ea441c357a0400e96078aecfa29a1e49bad7a72.1920x1080.jpg?t=1797987458" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820490/0ea441c357a0400e96078aecfa29a1e49bad7a72/ss_0ea441c357a0400e96078aecfa29a1e49bad7a72.1920x1080.jpg?t=1797987458" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5820490/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820490/0ea441c357a0400e96078aecfa29a1e49bad7a72/ss_0ea441c357a0400e96078aecfa29a1e49bad7a72.1920x1080.jpg?t=1797987458"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Your kingdom. Your rules. Your consequences. Build a thriving medieval kingdom, forge powerful alliances and crush your enemies. Rule with mercy or tyranny. Wage war. Rule with compassion or command through fear. In Crownshire, there is no right or wrong, only choices and their consequences.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Terror in Twenty - Murder House</title>
+      <link>https://store.steampowered.com/app/3266890/</link>
+      <description>Play a bite sized, twenty-minute horror experience designed to chill you to the bone. </description>
+      <pubDate>Wed, 23 Dec 2026 01:17:36 GMT</pubDate>
+      <guid isPermaLink="false">c40854116533869417fc096f7a5a357cbfef92199284b61117a8bf6ce910610d</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266890/a8926a46fdd73e59efd42df2c059743ed6562fc1/ss_a8926a46fdd73e59efd42df2c059743ed6562fc1.1920x1080.jpg?t=1797988268" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266890/a8926a46fdd73e59efd42df2c059743ed6562fc1/ss_a8926a46fdd73e59efd42df2c059743ed6562fc1.1920x1080.jpg?t=1797988268" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3266890/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266890/a8926a46fdd73e59efd42df2c059743ed6562fc1/ss_a8926a46fdd73e59efd42df2c059743ed6562fc1.1920x1080.jpg?t=1797988268"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Play a bite sized, twenty-minute horror experience designed to chill you to the bone. &lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Irasshaimase</title>
       <link>https://store.steampowered.com/app/5843750/</link>
       <description>Speak into your microphone and serve customers on the night shift at a Japanese convenience store. The customers and Ran, your senior at the next register, hear your voice and answer on the spot. A first-person customer-service game you play with your own voice, in Japanese.</description>
@@ -9984,26 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633790/079d6cea4de5fed187ad7d69334356881483e635/ss_079d6cea4de5fed187ad7d69334356881483e635.1920x1080.jpg?t=1797666284" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633790/079d6cea4de5fed187ad7d69334356881483e635/ss_079d6cea4de5fed187ad7d69334356881483e635.1920x1080.jpg?t=1797666284" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5633790/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633790/079d6cea4de5fed187ad7d69334356881483e635/ss_079d6cea4de5fed187ad7d69334356881483e635.1920x1080.jpg?t=1797666284"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The beloved Swedish classic is back! Gather doodads and thingamabobs from the workshop to build your own boat. Set sail in Mulle’s archipelago, brave the wind and weather, and visit friends on the islands.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Mulle Meck bygger bilar</title>
-      <link>https://store.steampowered.com/app/5633780/</link>
-      <description>The beloved classic is back! Dig through gizmos and gadgets, bolt together your own car, and hit the road in Mulle’s world. See how it handles, visit the neighbors, and learn how a car works along the way.</description>
-      <pubDate>Sat, 19 Dec 2026 08:07:35 GMT</pubDate>
-      <guid isPermaLink="false">fa79b9542008fa9add2fb6dfaeacea57e02c4aac05eb31752d3294cfe794aeae</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633780/30ac6c805895e9b2cb283ffcd6b30f2208e57347/ss_30ac6c805895e9b2cb283ffcd6b30f2208e57347.1920x1080.jpg?t=1797666280" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633780/30ac6c805895e9b2cb283ffcd6b30f2208e57347/ss_30ac6c805895e9b2cb283ffcd6b30f2208e57347.1920x1080.jpg?t=1797666280" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5633780/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633780/30ac6c805895e9b2cb283ffcd6b30f2208e57347/ss_30ac6c805895e9b2cb283ffcd6b30f2208e57347.1920x1080.jpg?t=1797666280"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The beloved classic is back! Dig through gizmos and gadgets, bolt together your own car, and hit the road in Mulle’s world. See how it handles, visit the neighbors, and learn how a car works along the way.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Hortus Scape</title>
-      <link>https://store.steampowered.com/app/5594970/</link>
-      <description>Hortus Scape is a relaxing 3D sightseeing and photography sandbox. With no quests or collectibles, freely explore three distinct worlds: cyberpunk, coast, and grassland. Use a versatile camera with zoom, 24 filters, and time and weather controls to capture your favorite views.</description>
-      <pubDate>Sat, 19 Dec 2026 08:07:35 GMT</pubDate>
-      <guid isPermaLink="false">2271e786fcc9a672be4572d37da07b06846eaeb1f3d85104f7d55d9b1d158586</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594970/89bfb284a75accce9548431c1b4e7fe3c44d6119/ss_89bfb284a75accce9548431c1b4e7fe3c44d6119.1920x1080.jpg?t=1797667323" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594970/89bfb284a75accce9548431c1b4e7fe3c44d6119/ss_89bfb284a75accce9548431c1b4e7fe3c44d6119.1920x1080.jpg?t=1797667323" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5594970/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594970/89bfb284a75accce9548431c1b4e7fe3c44d6119/ss_89bfb284a75accce9548431c1b4e7fe3c44d6119.1920x1080.jpg?t=1797667323"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Hortus Scape is a relaxing 3D sightseeing and photography sandbox. With no quests or collectibles, freely explore three distinct worlds: cyberpunk, coast, and grassland. Use a versatile camera with zoom, 24 filters, and time and weather controls to capture your favorite views.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
