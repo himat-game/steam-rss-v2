@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【日本語対応追加】Liminal Maze</title>
+      <link>https://store.steampowered.com/app/5653020/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Thu, 24 Dec 2026 05:52:35 GMT</pubDate>
+      <guid isPermaLink="false">62b13932220a4fc398f3d06e551d228826f8e2f725cd4a2d4af8f3103d94c379</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653020/d740c0b16443de217bbf3434cafcfa729f03e906/ss_d740c0b16443de217bbf3434cafcfa729f03e906.1920x1080.jpg?t=1798089846" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653020/d740c0b16443de217bbf3434cafcfa729f03e906/ss_d740c0b16443de217bbf3434cafcfa729f03e906.1920x1080.jpg?t=1798089846" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5653020/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653020/d740c0b16443de217bbf3434cafcfa729f03e906/ss_d740c0b16443de217bbf3434cafcfa729f03e906.1920x1080.jpg?t=1798089846"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Solitaire: Forever</title>
       <link>https://store.steampowered.com/app/5879490/</link>
       <description>18 Feb, 2027 → 5 Jan, 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361260/45da0c6f4df3886189442db39d89fc7845b21d97/ss_45da0c6f4df3886189442db39d89fc7845b21d97.1920x1080.jpg?t=1797968788" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361260/45da0c6f4df3886189442db39d89fc7845b21d97/ss_45da0c6f4df3886189442db39d89fc7845b21d97.1920x1080.jpg?t=1797968788" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2361260/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361260/45da0c6f4df3886189442db39d89fc7845b21d97/ss_45da0c6f4df3886189442db39d89fc7845b21d97.1920x1080.jpg?t=1797968788"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】A Difficult Tidy Up Game About Smoking</title>
-      <link>https://store.steampowered.com/app/4839010/</link>
-      <description>13 Jan, 2027 → 5 Jan, 2027</description>
-      <pubDate>Tue, 22 Dec 2026 19:57:52 GMT</pubDate>
-      <guid isPermaLink="false">6577b9ee16f4243ff721e0563160af699aada66b3264a7908734151c387df7e2</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839010/cad1c1799835c30197f1b417fce5c5668df71a50/ss_cad1c1799835c30197f1b417fce5c5668df71a50.1920x1080.jpg?t=1797968961" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839010/cad1c1799835c30197f1b417fce5c5668df71a50/ss_cad1c1799835c30197f1b417fce5c5668df71a50.1920x1080.jpg?t=1797968961" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4839010/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839010/cad1c1799835c30197f1b417fce5c5668df71a50/ss_cad1c1799835c30197f1b417fce5c5668df71a50.1920x1080.jpg?t=1797968961"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;13 Jan, 2027 → 5 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
