@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【正式発売】Imminence: Blacksite</title>
+      <link>https://store.steampowered.com/app/5715780/</link>
+      <description>正式発売</description>
+      <pubDate>Thu, 24 Dec 2026 23:52:35 GMT</pubDate>
+      <guid isPermaLink="false">3d3ca207fc3828d0815a3c03b3df66d198d3df56ca3cd457608014186107a932</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715780/b8494e26bf9b1c14488904e58c87bc81a2f8e9ac/ss_b8494e26bf9b1c14488904e58c87bc81a2f8e9ac.1920x1080.jpg?t=1798155457" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715780/b8494e26bf9b1c14488904e58c87bc81a2f8e9ac/ss_b8494e26bf9b1c14488904e58c87bc81a2f8e9ac.1920x1080.jpg?t=1798155457" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5715780/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715780/b8494e26bf9b1c14488904e58c87bc81a2f8e9ac/ss_b8494e26bf9b1c14488904e58c87bc81a2f8e9ac.1920x1080.jpg?t=1798155457"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【正式発売】Elfgineer</title>
       <link>https://store.steampowered.com/app/4090990/</link>
       <description>正式発売</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626680/0f5b4af12eaa93668de7cc8f248761d81ad2b16f/ss_0f5b4af12eaa93668de7cc8f248761d81ad2b16f.1920x1080.jpg?t=1798039797" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626680/0f5b4af12eaa93668de7cc8f248761d81ad2b16f/ss_0f5b4af12eaa93668de7cc8f248761d81ad2b16f.1920x1080.jpg?t=1798039797" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5626680/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626680/0f5b4af12eaa93668de7cc8f248761d81ad2b16f/ss_0f5b4af12eaa93668de7cc8f248761d81ad2b16f.1920x1080.jpg?t=1798039797"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Midnight Gyudon | 深夜牛丼</title>
-      <link>https://store.steampowered.com/app/5830680/</link>
-      <description>Coming soon → 7 Jan, 2027</description>
-      <pubDate>Wed, 23 Dec 2026 15:37:36 GMT</pubDate>
-      <guid isPermaLink="false">98b825b0e0c485ef230a7edaadd74c730e83278bc09c405a5aa8ffeed5ae0a86</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830680/80e347a01d6317bf500bcb31124218eff236d247/ss_80e347a01d6317bf500bcb31124218eff236d247.1920x1080.jpg?t=1798039966" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830680/80e347a01d6317bf500bcb31124218eff236d247/ss_80e347a01d6317bf500bcb31124218eff236d247.1920x1080.jpg?t=1798039966" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5830680/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830680/80e347a01d6317bf500bcb31124218eff236d247/ss_80e347a01d6317bf500bcb31124218eff236d247.1920x1080.jpg?t=1798039966"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 7 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
