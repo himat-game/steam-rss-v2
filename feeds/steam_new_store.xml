@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Wax'em!</title>
+      <link>https://store.steampowered.com/app/5889190/</link>
+      <description>Bigfoot wants to be smooth. Spread hot wax on his fur, press on a cloth strip and rip it off before the pain sends him over the edge. A messy co-op salon for 1 to 4 players, with a frozen yeti, a mammoth with a cold and a phoenix who gets so angry it catches fire.</description>
+      <pubDate>Thu, 24 Dec 2026 13:12:34 GMT</pubDate>
+      <guid isPermaLink="false">f0ac93362b94d3ed2a7cba840324f6e41170e164bf177e1f51f057e009502b11</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5889190/73f8becf75eb5c1a62253696e1ac1ce27e40f95a/ss_73f8becf75eb5c1a62253696e1ac1ce27e40f95a.1920x1080.jpg?t=1798116832" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5889190/73f8becf75eb5c1a62253696e1ac1ce27e40f95a/ss_73f8becf75eb5c1a62253696e1ac1ce27e40f95a.1920x1080.jpg?t=1798116832" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5889190/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5889190/73f8becf75eb5c1a62253696e1ac1ce27e40f95a/ss_73f8becf75eb5c1a62253696e1ac1ce27e40f95a.1920x1080.jpg?t=1798116832"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Bigfoot wants to be smooth. Spread hot wax on his fur, press on a cloth strip and rip it off before the pain sends him over the edge. A messy co-op salon for 1 to 4 players, with a frozen yeti, a mammoth with a cold and a phoenix who gets so angry it catches fire.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Istanbul 2156: The Barbaros Legacy</title>
       <link>https://store.steampowered.com/app/5903170/</link>
       <description>A single splash can wake the hunters sleeping beneath Istanbul. In this atmospheric first-person shooter, crouch through flooded ruins, fight your way out when the rift pulses, and follow Elif’s trail with a shotgun and a wrench.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820750/d8219bca2a368df39e64a7581df96f251e23a8f0/ss_d8219bca2a368df39e64a7581df96f251e23a8f0.1920x1080.jpg?t=1797817245" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820750/d8219bca2a368df39e64a7581df96f251e23a8f0/ss_d8219bca2a368df39e64a7581df96f251e23a8f0.1920x1080.jpg?t=1797817245" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5820750/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820750/d8219bca2a368df39e64a7581df96f251e23a8f0/ss_d8219bca2a368df39e64a7581df96f251e23a8f0.1920x1080.jpg?t=1797817245"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Neon nights, ten legends, one Blacklist. Race through Japan in pixel art, beat the bosses and take their cars.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Reins of Heaven</title>
-      <link>https://store.steampowered.com/app/5677930/</link>
-      <description>An open-ended dynasty sim inspired by Ming China. Hold court, read memorials, play the factions, name an heir, slip out in disguise or sail for distant shores. If rebels or a usurper seize the throne, rule on as founder of a new dynasty. No fixed ending; every choice enters the chronicles.</description>
-      <pubDate>Mon, 21 Dec 2026 01:42:34 GMT</pubDate>
-      <guid isPermaLink="false">09ccd0f195186067c91c9b6d7b343667d3c1481c4e75bee6f4724df578991b81</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677930/c9ceb1c39378fb047eabcd97d1baa5f62ebfa5fd/ss_c9ceb1c39378fb047eabcd97d1baa5f62ebfa5fd.1920x1080.jpg?t=1797817247" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677930/c9ceb1c39378fb047eabcd97d1baa5f62ebfa5fd/ss_c9ceb1c39378fb047eabcd97d1baa5f62ebfa5fd.1920x1080.jpg?t=1797817247" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5677930/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677930/c9ceb1c39378fb047eabcd97d1baa5f62ebfa5fd/ss_c9ceb1c39378fb047eabcd97d1baa5f62ebfa5fd.1920x1080.jpg?t=1797817247"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;An open-ended dynasty sim inspired by Ming China. Hold court, read memorials, play the factions, name an heir, slip out in disguise or sail for distant shores. If rebels or a usurper seize the throne, rule on as founder of a new dynasty. No fixed ending; every choice enters the chronicles.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
