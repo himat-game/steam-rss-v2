@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Solitaire: Forever</title>
+      <link>https://store.steampowered.com/app/5879490/</link>
+      <description>18 Feb, 2027 → 5 Jan, 2027</description>
+      <pubDate>Thu, 24 Dec 2026 05:22:35 GMT</pubDate>
+      <guid isPermaLink="false">aab243dade187dfdef996fe927047380912fd9aaf9556faffc412e2a8b5ba9cb</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879490/146b2beacdc3d59c6cb3634653d28cdedf061de6/ss_146b2beacdc3d59c6cb3634653d28cdedf061de6.1920x1080.jpg?t=1798088965" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879490/146b2beacdc3d59c6cb3634653d28cdedf061de6/ss_146b2beacdc3d59c6cb3634653d28cdedf061de6.1920x1080.jpg?t=1798088965" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5879490/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879490/146b2beacdc3d59c6cb3634653d28cdedf061de6/ss_146b2beacdc3d59c6cb3634653d28cdedf061de6.1920x1080.jpg?t=1798088965"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;18 Feb, 2027 → 5 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【日本語対応追加】Xiangqi: The Art of War</title>
       <link>https://store.steampowered.com/app/5632830/</link>
       <description>日本語対応が追加されました</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839010/cad1c1799835c30197f1b417fce5c5668df71a50/ss_cad1c1799835c30197f1b417fce5c5668df71a50.1920x1080.jpg?t=1797968961" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839010/cad1c1799835c30197f1b417fce5c5668df71a50/ss_cad1c1799835c30197f1b417fce5c5668df71a50.1920x1080.jpg?t=1797968961" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4839010/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839010/cad1c1799835c30197f1b417fce5c5668df71a50/ss_cad1c1799835c30197f1b417fce5c5668df71a50.1920x1080.jpg?t=1797968961"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;13 Jan, 2027 → 5 Jan, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Queen's Vanguard</title>
-      <link>https://store.steampowered.com/app/3628410/</link>
-      <description>March 2027 → July 2027</description>
-      <pubDate>Tue, 22 Dec 2026 19:57:52 GMT</pubDate>
-      <guid isPermaLink="false">c8e0c04ee48b9ae9ef21017e30802eb7e57d5f1f6a514476232ae797676d2e90</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3628410/4fedfc70144b858aece261b2f40e11fd80754f19/ss_4fedfc70144b858aece261b2f40e11fd80754f19.1920x1080.jpg?t=1797969183" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3628410/4fedfc70144b858aece261b2f40e11fd80754f19/ss_4fedfc70144b858aece261b2f40e11fd80754f19.1920x1080.jpg?t=1797969183" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3628410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3628410/4fedfc70144b858aece261b2f40e11fd80754f19/ss_4fedfc70144b858aece261b2f40e11fd80754f19.1920x1080.jpg?t=1797969183"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;March 2027 → July 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
