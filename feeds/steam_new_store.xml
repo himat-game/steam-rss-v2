@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Bellwake</title>
+      <link>https://store.steampowered.com/app/5848090/</link>
+      <description>A gothic creature-collecting RPG. The night your village went silent, a book chose you. Ring the bell, bind the drollkin twisted by the dark, and walk the valley shutting the doors that let the silence in.</description>
+      <pubDate>Thu, 24 Dec 2026 16:51:10 GMT</pubDate>
+      <guid isPermaLink="false">15d1edb00be7510b2b07fc0479d429f7a17d478169de84025ccdf97088d046d7</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5848090/ea5d75bb883c7c1054baa0785806ab8892de55df/ss_ea5d75bb883c7c1054baa0785806ab8892de55df.1920x1080.jpg?t=1798129993" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5848090/ea5d75bb883c7c1054baa0785806ab8892de55df/ss_ea5d75bb883c7c1054baa0785806ab8892de55df.1920x1080.jpg?t=1798129993" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5848090/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5848090/ea5d75bb883c7c1054baa0785806ab8892de55df/ss_ea5d75bb883c7c1054baa0785806ab8892de55df.1920x1080.jpg?t=1798129993"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A gothic creature-collecting RPG. The night your village went silent, a book chose you. Ring the bell, bind the drollkin twisted by the dark, and walk the valley shutting the doors that let the silence in.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Japanese Restaurant Simulator</title>
       <link>https://store.steampowered.com/app/5905000/</link>
       <description>Run an izakaya, a small Japanese pub on a Tokyo street, in first person. Slice the salmon, turn the skewers, build each bowl of ramen and count out the change yourself. Buy better equipment, hire a cook and a server, and arrange the shop your way.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520590/353718453ab6a2d9952b1f8fdde1ba67d897cb1c/ss_353718453ab6a2d9952b1f8fdde1ba67d897cb1c.1920x1080.jpg?t=1797829961" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520590/353718453ab6a2d9952b1f8fdde1ba67d897cb1c/ss_353718453ab6a2d9952b1f8fdde1ba67d897cb1c.1920x1080.jpg?t=1797829961" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5520590/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520590/353718453ab6a2d9952b1f8fdde1ba67d897cb1c/ss_353718453ab6a2d9952b1f8fdde1ba67d897cb1c.1920x1080.jpg?t=1797829961"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Nobody knows who&amp;#x27;s on whose side, so the mind games begin! Mighty, the legendary Korean 5-player trick-taking card game from 1980s college boarding rooms, is now online. Warning: Playing with friends may reveal your IQ.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】SONNIM</title>
-      <link>https://store.steampowered.com/app/2677130/</link>
-      <description>There is no Rule 7. You will be working as a part-time employee at the sauna. Please maintain the building while following the rules. Please do not follow any incorrect rules.</description>
-      <pubDate>Mon, 21 Dec 2026 05:27:36 GMT</pubDate>
-      <guid isPermaLink="false">2cd8c8595bde7424f3b733f51c5f04fefeed4054cce7d6f7f4776a232f46168a</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677130/6a81f050f2b6881b512361f5f07c8034385ce9ba/ss_6a81f050f2b6881b512361f5f07c8034385ce9ba.1920x1080.jpg?t=1797830594" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677130/6a81f050f2b6881b512361f5f07c8034385ce9ba/ss_6a81f050f2b6881b512361f5f07c8034385ce9ba.1920x1080.jpg?t=1797830594" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2677130/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677130/6a81f050f2b6881b512361f5f07c8034385ce9ba/ss_6a81f050f2b6881b512361f5f07c8034385ce9ba.1920x1080.jpg?t=1797830594"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;There is no Rule 7. You will be working as a part-time employee at the sauna. Please maintain the building while following the rules. Please do not follow any incorrect rules.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
