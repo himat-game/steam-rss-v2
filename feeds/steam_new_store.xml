@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Minefield Arena</title>
+      <link>https://store.steampowered.com/app/5232740/</link>
+      <description>Minefield Arena is a first-person puzzle platformer where every safe cube you reveal disappears beneath your feet. Decipher clues, flag hidden mines, and jump across the gaps you create. Play solo, team up with friends, or battle for victory across four multiplayer modes!</description>
+      <pubDate>Fri, 25 Dec 2026 21:54:05 GMT</pubDate>
+      <guid isPermaLink="false">f8659838bc46bcf00c6de65be27912c765b6dc6a9c19e88bd91a7c44bb1e61a7</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232740/444cbbb40ba95ebde7029acadd10911b91852b5a/ss_444cbbb40ba95ebde7029acadd10911b91852b5a.1920x1080.jpg?t=1798235578" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232740/444cbbb40ba95ebde7029acadd10911b91852b5a/ss_444cbbb40ba95ebde7029acadd10911b91852b5a.1920x1080.jpg?t=1798235578" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5232740/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232740/444cbbb40ba95ebde7029acadd10911b91852b5a/ss_444cbbb40ba95ebde7029acadd10911b91852b5a.1920x1080.jpg?t=1798235578"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Minefield Arena is a first-person puzzle platformer where every safe cube you reveal disappears beneath your feet. Decipher clues, flag hidden mines, and jump across the gaps you create. Play solo, team up with friends, or battle for victory across four multiplayer modes!&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】DOGTAGS</title>
       <link>https://store.steampowered.com/app/5899570/</link>
       <description>DOGTAGS is a large-scale squad shooter with tanks, helicopters and destructible buildings. Play as a human or anthro soldier in battles of up to 100 against 100, or fight zombies in co-op. Bots fill any open slots. Play on a normal screen or in VR.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840530/07928eaed42db2116dd392920c02da83b6e0fdbc/ss_07928eaed42db2116dd392920c02da83b6e0fdbc.1920x1080.jpg?t=1797906029" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840530/07928eaed42db2116dd392920c02da83b6e0fdbc/ss_07928eaed42db2116dd392920c02da83b6e0fdbc.1920x1080.jpg?t=1797906029" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5840530/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840530/07928eaed42db2116dd392920c02da83b6e0fdbc/ss_07928eaed42db2116dd392920c02da83b6e0fdbc.1920x1080.jpg?t=1797906029"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A co-op physics game for up to 8 players where the world is your canvas. Draw on anything to create real objects. Glue your drawings together to make boats, bridges or whatever you need to get through each level.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Sad Burst 2</title>
-      <link>https://store.steampowered.com/app/5684140/</link>
-      <description>A fast side-scrolling shooter with a campaign, online battles, co-op, and a large tradition of community-made maps. Sad Burst 2 is developed independently and has no direct affiliation with Plazma Burst 2.</description>
-      <pubDate>Tue, 22 Dec 2026 02:32:34 GMT</pubDate>
-      <guid isPermaLink="false">c9a36ea6fefff0cb6473521d409a1f6c603a3457eed41e220af0a22ac42e1f0e</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684140/72870e9315be8c56c44e1e42fee3eac5655a5166/ss_72870e9315be8c56c44e1e42fee3eac5655a5166.1920x1080.jpg?t=1797905512" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684140/72870e9315be8c56c44e1e42fee3eac5655a5166/ss_72870e9315be8c56c44e1e42fee3eac5655a5166.1920x1080.jpg?t=1797905512" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5684140/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684140/72870e9315be8c56c44e1e42fee3eac5655a5166/ss_72870e9315be8c56c44e1e42fee3eac5655a5166.1920x1080.jpg?t=1797905512"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A fast side-scrolling shooter with a campaign, online battles, co-op, and a large tradition of community-made maps. Sad Burst 2 is developed independently and has no direct affiliation with Plazma Burst 2.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
