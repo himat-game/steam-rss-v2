@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Quad Damage</title>
+      <link>https://store.steampowered.com/app/5673060/</link>
+      <description>January 2027 → To be announced</description>
+      <pubDate>Fri, 25 Dec 2026 04:17:33 GMT</pubDate>
+      <guid isPermaLink="false">f18223e707f0ab2fd4a90685ad75ad5651c866f25f9ca97beac2e86d5f532c8f</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673060/7d0824185535f96152a71fc1d2e953654f95be7e/ss_7d0824185535f96152a71fc1d2e953654f95be7e.1920x1080.jpg?t=1798170846" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673060/7d0824185535f96152a71fc1d2e953654f95be7e/ss_7d0824185535f96152a71fc1d2e953654f95be7e.1920x1080.jpg?t=1798170846" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5673060/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673060/7d0824185535f96152a71fc1d2e953654f95be7e/ss_7d0824185535f96152a71fc1d2e953654f95be7e.1920x1080.jpg?t=1798170846"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;January 2027 → To be announced&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【正式発売】VIZZA</title>
+      <link>https://store.steampowered.com/app/4945920/</link>
+      <description>正式発売</description>
+      <pubDate>Fri, 25 Dec 2026 04:17:33 GMT</pubDate>
+      <guid isPermaLink="false">2f9f8bab5ead3460dd955964afaa70b87230ab23f73e614663f7b4a308476808</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945920/e0d5feed78ea31e9ad124f334119dfaf9d6f1055/ss_e0d5feed78ea31e9ad124f334119dfaf9d6f1055.1920x1080.jpg?t=1798170882" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945920/e0d5feed78ea31e9ad124f334119dfaf9d6f1055/ss_e0d5feed78ea31e9ad124f334119dfaf9d6f1055.1920x1080.jpg?t=1798170882" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4945920/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945920/e0d5feed78ea31e9ad124f334119dfaf9d6f1055/ss_e0d5feed78ea31e9ad124f334119dfaf9d6f1055.1920x1080.jpg?t=1798170882"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Chicken Jump, Puppy Jump</title>
+      <link>https://store.steampowered.com/app/3828740/</link>
+      <description>Q1 2027 → Coming soon</description>
+      <pubDate>Fri, 25 Dec 2026 04:17:33 GMT</pubDate>
+      <guid isPermaLink="false">e5e4b3f0755ed0748630be63c06749bc9ed759dfb3e15b7965a678a4181e08e0</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3828740/99141fbd2ef9c72e0db6f976b14fae2fd6b0f3d9/ss_99141fbd2ef9c72e0db6f976b14fae2fd6b0f3d9.1920x1080.jpg?t=1798171891" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3828740/99141fbd2ef9c72e0db6f976b14fae2fd6b0f3d9/ss_99141fbd2ef9c72e0db6f976b14fae2fd6b0f3d9.1920x1080.jpg?t=1798171891" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3828740/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3828740/99141fbd2ef9c72e0db6f976b14fae2fd6b0f3d9/ss_99141fbd2ef9c72e0db6f976b14fae2fd6b0f3d9.1920x1080.jpg?t=1798171891"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → Coming soon&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Hallmoot: Manage Your Fief</title>
       <link>https://store.steampowered.com/app/5673310/</link>
       <description>January 2027 → 25 Jan, 2027</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/b47408d829f41246b6436b6a5204622aa53f1310/ss_b47408d829f41246b6436b6a5204622aa53f1310.1920x1080.jpg?t=1798047408" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/b47408d829f41246b6436b6a5204622aa53f1310/ss_b47408d829f41246b6436b6a5204622aa53f1310.1920x1080.jpg?t=1798047408" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5304870/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/b47408d829f41246b6436b6a5204622aa53f1310/ss_b47408d829f41246b6436b6a5204622aa53f1310.1920x1080.jpg?t=1798047408"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】VERDANT — Forest Archer</title>
-      <link>https://store.steampowered.com/app/5582410/</link>
-      <description>24 Dec, 2026 → Coming soon</description>
-      <pubDate>Wed, 23 Dec 2026 17:07:38 GMT</pubDate>
-      <guid isPermaLink="false">6850265bbdb5aa964d5d9b59078ef0becca9c773164ebf64cd1758f6f83ca6f3</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582410/44900d2fe587474ce461ad18aacaf20c43825f91/ss_44900d2fe587474ce461ad18aacaf20c43825f91.1920x1080.jpg?t=1798043885" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582410/44900d2fe587474ce461ad18aacaf20c43825f91/ss_44900d2fe587474ce461ad18aacaf20c43825f91.1920x1080.jpg?t=1798043885" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5582410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582410/44900d2fe587474ce461ad18aacaf20c43825f91/ss_44900d2fe587474ce461ad18aacaf20c43825f91.1920x1080.jpg?t=1798043885"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;24 Dec, 2026 → Coming soon&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本語対応追加】NOT THIS TIME: Horde Survivors</title>
-      <link>https://store.steampowered.com/app/5805040/</link>
-      <description>日本語対応が追加されました</description>
-      <pubDate>Wed, 23 Dec 2026 17:07:38 GMT</pubDate>
-      <guid isPermaLink="false">dc6dfc4e943b4a92443b4e52276a6c40f7b7e103d6c664b6e0af29ab159bb923</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805040/77e8c22bf9dffaaea63e909bbd7537617211232d/ss_77e8c22bf9dffaaea63e909bbd7537617211232d.1920x1080.jpg?t=1798043920" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805040/77e8c22bf9dffaaea63e909bbd7537617211232d/ss_77e8c22bf9dffaaea63e909bbd7537617211232d.1920x1080.jpg?t=1798043920" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5805040/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805040/77e8c22bf9dffaaea63e909bbd7537617211232d/ss_77e8c22bf9dffaaea63e909bbd7537617211232d.1920x1080.jpg?t=1798043920"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Misguidead</title>
-      <link>https://store.steampowered.com/app/1683970/</link>
-      <description>March 2027 → Coming soon</description>
-      <pubDate>Wed, 23 Dec 2026 17:07:38 GMT</pubDate>
-      <guid isPermaLink="false">073cfead27782fb24ea2cd76f79ab5fd07229059c12437452da6c8457594c510</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683970/f8534ed751e3b952ca25bcaf6540decedf77f57e/ss_f8534ed751e3b952ca25bcaf6540decedf77f57e.1920x1080.jpg?t=1798044436" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683970/f8534ed751e3b952ca25bcaf6540decedf77f57e/ss_f8534ed751e3b952ca25bcaf6540decedf77f57e.1920x1080.jpg?t=1798044436" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/1683970/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683970/f8534ed751e3b952ca25bcaf6540decedf77f57e/ss_f8534ed751e3b952ca25bcaf6540decedf77f57e.1920x1080.jpg?t=1798044436"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;March 2027 → Coming soon&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
