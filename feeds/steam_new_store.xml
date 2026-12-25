@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Immortal Realm</title>
+      <link>https://store.steampowered.com/app/5531970/</link>
+      <description>A dark fantasy survival RPG on a haunted volcanic island. Wake on the beach with nothing, then gather, craft and build a stronghold, master blade and magic, recruit followers, and descend into dungeons as a slow-burning horror wakes beneath towns that live on without you.</description>
+      <pubDate>Fri, 25 Dec 2026 19:02:31 GMT</pubDate>
+      <guid isPermaLink="false">8223c65fccc279390658517da11251f1ae189c117fb109fff90eb4eaf7a8f6fc</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531970/1080d64f91c1fb648f58492fbe58465d9859ad28/ss_1080d64f91c1fb648f58492fbe58465d9859ad28.1920x1080.jpg?t=1798223560" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531970/1080d64f91c1fb648f58492fbe58465d9859ad28/ss_1080d64f91c1fb648f58492fbe58465d9859ad28.1920x1080.jpg?t=1798223560" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5531970/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531970/1080d64f91c1fb648f58492fbe58465d9859ad28/ss_1080d64f91c1fb648f58492fbe58465d9859ad28.1920x1080.jpg?t=1798223560"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A dark fantasy survival RPG on a haunted volcanic island. Wake on the beach with nothing, then gather, craft and build a stronghold, master blade and magic, recruit followers, and descend into dungeons as a slow-burning horror wakes beneath towns that live on without you.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Ilumar: Last Ward</title>
       <link>https://store.steampowered.com/app/5888840/</link>
       <description>A free-to-play MMORPG with turn-based combat in a dark fantasy world. Find gear in dungeons, buy it at the market or craft it yourself. Hone your fighting skills in duels and team battles in the arena. Together with others, you’ll reclaim the lands seized by the forces of Darkness.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135270/298cdc49ea98191202d8484a0fc3eb540e96d4dd/ss_298cdc49ea98191202d8484a0fc3eb540e96d4dd.1920x1080.jpg?t=1797901771" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135270/298cdc49ea98191202d8484a0fc3eb540e96d4dd/ss_298cdc49ea98191202d8484a0fc3eb540e96d4dd.1920x1080.jpg?t=1797901771" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5135270/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135270/298cdc49ea98191202d8484a0fc3eb540e96d4dd/ss_298cdc49ea98191202d8484a0fc3eb540e96d4dd.1920x1080.jpg?t=1797901771"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Ski or snowboard a Cascades resort built from real terrain data. Chase your friends through the trees, throw grabs in the park, or unstrap and swing your board. In Save the Mountain, fight through waves of corporate ski patrol to bring the old crew home.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Monopolists &amp; Landlords</title>
-      <link>https://store.steampowered.com/app/5907430/</link>
-      <description>Roll the dice and buy cities across Russia in this turn-based board game. Bid at auctions, trade railways for the last city in a set and build hotels to raise the rent. Can you outlast up to seven computer rivals?</description>
-      <pubDate>Tue, 22 Dec 2026 01:02:34 GMT</pubDate>
-      <guid isPermaLink="false">2e395674fd7ab4cb601cf4b1f2708c66132b5e577c6772710b805e5044f5ffe0</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5907430/4ad8d644b2b96e410c1048a257cae8e11b8ed36d/ss_4ad8d644b2b96e410c1048a257cae8e11b8ed36d.1920x1080.jpg?t=1797900743" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5907430/4ad8d644b2b96e410c1048a257cae8e11b8ed36d/ss_4ad8d644b2b96e410c1048a257cae8e11b8ed36d.1920x1080.jpg?t=1797900743" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5907430/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5907430/4ad8d644b2b96e410c1048a257cae8e11b8ed36d/ss_4ad8d644b2b96e410c1048a257cae8e11b8ed36d.1920x1080.jpg?t=1797900743"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Roll the dice and buy cities across Russia in this turn-based board game. Bid at auctions, trade railways for the last city in a set and build hotels to raise the rent. Can you outlast up to seven computer rivals?&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
