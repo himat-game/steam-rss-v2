@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日決定】Yes Chef!</title>
+      <link>https://store.steampowered.com/app/5553890/</link>
+      <description>Coming soon → 4 Jan, 2027</description>
+      <pubDate>Fri, 25 Dec 2026 06:32:58 GMT</pubDate>
+      <guid isPermaLink="false">585eb395e1a60ee12a8ffab0f8e92594e80bd17ccac0a51ee191e4efbbb4b7ff</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553890/ce960d09e9b0371fa0e1ba24f4aa448e43250422/ss_ce960d09e9b0371fa0e1ba24f4aa448e43250422.1920x1080.jpg?t=1798179722" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553890/ce960d09e9b0371fa0e1ba24f4aa448e43250422/ss_ce960d09e9b0371fa0e1ba24f4aa448e43250422.1920x1080.jpg?t=1798179722" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5553890/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553890/ce960d09e9b0371fa0e1ba24f4aa448e43250422/ss_ce960d09e9b0371fa0e1ba24f4aa448e43250422.1920x1080.jpg?t=1798179722"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 4 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】One Last Grain</title>
+      <link>https://store.steampowered.com/app/5762840/</link>
+      <description>14 Jan, 2027 → 15 Jan, 2027</description>
+      <pubDate>Fri, 25 Dec 2026 06:32:58 GMT</pubDate>
+      <guid isPermaLink="false">a978ce3beacc4b1a0f4ed69a374bacbcecff0d46f988657dacdfcf8b2f1a1415</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762840/c12b2fc4587cce9154f2921bf178d4bc13d5cdd8/ss_c12b2fc4587cce9154f2921bf178d4bc13d5cdd8.1920x1080.jpg?t=1798179729" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762840/c12b2fc4587cce9154f2921bf178d4bc13d5cdd8/ss_c12b2fc4587cce9154f2921bf178d4bc13d5cdd8.1920x1080.jpg?t=1798179729" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5762840/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762840/c12b2fc4587cce9154f2921bf178d4bc13d5cdd8/ss_c12b2fc4587cce9154f2921bf178d4bc13d5cdd8.1920x1080.jpg?t=1798179729"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;14 Jan, 2027 → 15 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【早期アクセス開始】天尊传奇</title>
+      <link>https://store.steampowered.com/app/5673080/</link>
+      <description>早期アクセス開始</description>
+      <pubDate>Fri, 25 Dec 2026 06:32:58 GMT</pubDate>
+      <guid isPermaLink="false">37a0a77821aa9e119597a6aa932bec13b78d3cd59bfec2bdbbf76a467a80d122</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/4610225a5e701782273a0ffaf9835e8888c1495e/ss_4610225a5e701782273a0ffaf9835e8888c1495e.1920x1080.jpg?t=1798179950" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/4610225a5e701782273a0ffaf9835e8888c1495e/ss_4610225a5e701782273a0ffaf9835e8888c1495e.1920x1080.jpg?t=1798179950" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5673080/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/4610225a5e701782273a0ffaf9835e8888c1495e/ss_4610225a5e701782273a0ffaf9835e8888c1495e.1920x1080.jpg?t=1798179950"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;早期アクセス開始&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【日本語対応追加】WyrdHollow: Part 1</title>
       <link>https://store.steampowered.com/app/5841080/</link>
       <description>日本語対応が追加されました</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634670/5edfdb98ac83a7a0f5263fdcedc37aedffda8d7a/ss_5edfdb98ac83a7a0f5263fdcedc37aedffda8d7a.1920x1080.jpg?t=1798047592" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634670/5edfdb98ac83a7a0f5263fdcedc37aedffda8d7a/ss_5edfdb98ac83a7a0f5263fdcedc37aedffda8d7a.1920x1080.jpg?t=1798047592" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5634670/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634670/5edfdb98ac83a7a0f5263fdcedc37aedffda8d7a/ss_5edfdb98ac83a7a0f5263fdcedc37aedffda8d7a.1920x1080.jpg?t=1798047592"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 17 Jan, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Gamboozle</title>
-      <link>https://store.steampowered.com/app/5649570/</link>
-      <description>Q1 2027 → 2027</description>
-      <pubDate>Wed, 23 Dec 2026 18:07:38 GMT</pubDate>
-      <guid isPermaLink="false">689c5129c46b7783a2f91e1a2516203e493d588482ace089a50dbfa634d53461</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649570/ba0f9ec570e2ae3bd81a8d89f25b6112a6657489/ss_ba0f9ec570e2ae3bd81a8d89f25b6112a6657489.1920x1080.jpg?t=1798047878" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649570/ba0f9ec570e2ae3bd81a8d89f25b6112a6657489/ss_ba0f9ec570e2ae3bd81a8d89f25b6112a6657489.1920x1080.jpg?t=1798047878" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5649570/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649570/ba0f9ec570e2ae3bd81a8d89f25b6112a6657489/ss_ba0f9ec570e2ae3bd81a8d89f25b6112a6657489.1920x1080.jpg?t=1798047878"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Manga Shop: Tidy Up!</title>
-      <link>https://store.steampowered.com/app/5420820/</link>
-      <description>正式発売</description>
-      <pubDate>Wed, 23 Dec 2026 18:07:38 GMT</pubDate>
-      <guid isPermaLink="false">7f0832e7fa4c9352fd3b2e7f87d8057576a283f640502b988f7aa8155b1e7510</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420820/fb4491ccf561db56f6e76605d7bbaa2ef263be0d/ss_fb4491ccf561db56f6e76605d7bbaa2ef263be0d.1920x1080.jpg?t=1798049235" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420820/fb4491ccf561db56f6e76605d7bbaa2ef263be0d/ss_fb4491ccf561db56f6e76605d7bbaa2ef263be0d.1920x1080.jpg?t=1798049235" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5420820/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420820/fb4491ccf561db56f6e76605d7bbaa2ef263be0d/ss_fb4491ccf561db56f6e76605d7bbaa2ef263be0d.1920x1080.jpg?t=1798049235"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Fall of Booty: Waifu Warfare</title>
-      <link>https://store.steampowered.com/app/5448810/</link>
-      <description>Coming soon → 15 Jan, 2027</description>
-      <pubDate>Wed, 23 Dec 2026 18:07:38 GMT</pubDate>
-      <guid isPermaLink="false">7b4b866f4bb7c476f3eea9a1bbe35b173ed4c7339728ac4b04f78397b408cb5f</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448810/63c0c06bb140fdff00c322514790fede7e840dc7/ss_63c0c06bb140fdff00c322514790fede7e840dc7.1920x1080.jpg?t=1798048318" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448810/63c0c06bb140fdff00c322514790fede7e840dc7/ss_63c0c06bb140fdff00c322514790fede7e840dc7.1920x1080.jpg?t=1798048318" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5448810/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448810/63c0c06bb140fdff00c322514790fede7e840dc7/ss_63c0c06bb140fdff00c322514790fede7e840dc7.1920x1080.jpg?t=1798048318"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → 15 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
