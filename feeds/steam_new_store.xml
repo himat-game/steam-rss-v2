@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Forest Post</title>
+      <link>https://store.steampowered.com/app/5894440/</link>
+      <description>The fastest postie in the forest is stuck on her first delivery. Slide logs, bounce on mushrooms and ride lifts between floors in 100 untimed puzzles. Collect postmarks and look out for two letters addressed to you. Includes keyboard navigation, narration and screen reader support.</description>
+      <pubDate>Fri, 25 Dec 2026 09:16:46 GMT</pubDate>
+      <guid isPermaLink="false">7790b6dec4089d43eab472daec9c9a137e36bec61eeeaf4304f910382aca1dc0</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5894440/0ee459e52d71bde8b24b272b643040c8699b9ae1/ss_0ee459e52d71bde8b24b272b643040c8699b9ae1.1920x1080.jpg?t=1798189456" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5894440/0ee459e52d71bde8b24b272b643040c8699b9ae1/ss_0ee459e52d71bde8b24b272b643040c8699b9ae1.1920x1080.jpg?t=1798189456" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5894440/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5894440/0ee459e52d71bde8b24b272b643040c8699b9ae1/ss_0ee459e52d71bde8b24b272b643040c8699b9ae1.1920x1080.jpg?t=1798189456"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The fastest postie in the forest is stuck on her first delivery. Slide logs, bounce on mushrooms and ride lifts between floors in 100 untimed puzzles. Collect postmarks and look out for two letters addressed to you. Includes keyboard navigation, narration and screen reader support.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Inkshard Siege</title>
       <link>https://store.steampowered.com/app/5894720/</link>
       <description>Every pixel you tear from the castle flows back to fuel your next army. Draw tactical strokes in slow motion and topple towering fortresses in Inkshard Siege.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5861700/0a5d01528fc584e0daf375b26c4467d6505cceb7/ss_0a5d01528fc584e0daf375b26c4467d6505cceb7.1920x1080.jpg?t=1797883349" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5861700/0a5d01528fc584e0daf375b26c4467d6505cceb7/ss_0a5d01528fc584e0daf375b26c4467d6505cceb7.1920x1080.jpg?t=1797883349" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5861700/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5861700/0a5d01528fc584e0daf375b26c4467d6505cceb7/ss_0a5d01528fc584e0daf375b26c4467d6505cceb7.1920x1080.jpg?t=1797883349"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Cirno’s new Sword of Wisdom is bigger than she is! Join Gensokyo’s strongest fairy (just ask her) in a cozy, open-world Touhou fan adventure. Fish at Misty Lake, visit Hakurei Shrine, and take the long way up the mountain. The way down? Glide on your sword, dive, and split the sky with one slash!&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Your Roll, Demon King!</title>
-      <link>https://store.steampowered.com/app/5770270/</link>
-      <description>Four heroes face one Demon King in this turn-based fantasy board game for 1–5 players. Pool your gold and call nearby allies into battle, or take the throne and roll a twelve-sided die to lay traps for your friends. Play solo, take turns on one device, or play over LAN.</description>
-      <pubDate>Mon, 21 Dec 2026 20:17:40 GMT</pubDate>
-      <guid isPermaLink="false">75dd98ff558154890d3b79f51cf89704edd6c55e5e08f96530a579b3f9d36d50</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770270/3594b4f32a54475c2dcc84cb8c8d7dd14f9789ac/ss_3594b4f32a54475c2dcc84cb8c8d7dd14f9789ac.1920x1080.jpg?t=1797884236" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770270/3594b4f32a54475c2dcc84cb8c8d7dd14f9789ac/ss_3594b4f32a54475c2dcc84cb8c8d7dd14f9789ac.1920x1080.jpg?t=1797884236" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5770270/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770270/3594b4f32a54475c2dcc84cb8c8d7dd14f9789ac/ss_3594b4f32a54475c2dcc84cb8c8d7dd14f9789ac.1920x1080.jpg?t=1797884236"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Four heroes face one Demon King in this turn-based fantasy board game for 1–5 players. Pool your gold and call nearby allies into battle, or take the throne and roll a twelve-sided die to lay traps for your friends. Play solo, take turns on one device, or play over LAN.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
