@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】The Last Paper</title>
+      <link>https://store.steampowered.com/app/5878170/</link>
+      <description>The factory's important documents are lost in a giant heap of paper. Dig in with your bare hands, feed the junk to a hungry paper monster and earn money. Buy new tools, from a simple grabber to vacuums, conveyor belts and drones, and find every lost document!</description>
+      <pubDate>Fri, 25 Dec 2026 23:47:32 GMT</pubDate>
+      <guid isPermaLink="false">2fbbd9c15a7d851afbcc90b09c08e18f80e4b31b3fec2919bfcfdb6645b77335</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5878170/5edf99620f83d8fa8064b9f137b8ff94a67dddf7/ss_5edf99620f83d8fa8064b9f137b8ff94a67dddf7.1920x1080.jpg?t=1798242402" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5878170/5edf99620f83d8fa8064b9f137b8ff94a67dddf7/ss_5edf99620f83d8fa8064b9f137b8ff94a67dddf7.1920x1080.jpg?t=1798242402" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5878170/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5878170/5edf99620f83d8fa8064b9f137b8ff94a67dddf7/ss_5edf99620f83d8fa8064b9f137b8ff94a67dddf7.1920x1080.jpg?t=1798242402"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The factory&amp;#x27;s important documents are lost in a giant heap of paper. Dig in with your bare hands, feed the junk to a hungry paper monster and earn money. Buy new tools, from a simple grabber to vacuums, conveyor belts and drones, and find every lost document!&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】The Wirebound God</title>
       <link>https://store.steampowered.com/app/5892940/</link>
       <description>Stop time, catch a burst of gunfire in midair, and send it back. One hit can kill you in this tactical horror FPS featuring single-player, online co-op, and PvP. Use psychic powers and a biomechanical arm to reach LÁZARO, the god wired into Helix Tower.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877500/c82a087ce1513ccc3b21d25412f92a63f981dbe9/ss_c82a087ce1513ccc3b21d25412f92a63f981dbe9.1920x1080.jpg?t=1797907185" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877500/c82a087ce1513ccc3b21d25412f92a63f981dbe9/ss_c82a087ce1513ccc3b21d25412f92a63f981dbe9.1920x1080.jpg?t=1797907185" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5877500/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877500/c82a087ce1513ccc3b21d25412f92a63f981dbe9/ss_c82a087ce1513ccc3b21d25412f92a63f981dbe9.1920x1080.jpg?t=1797907185"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A stranded dolphin is calling from a tide pool. Punch through a wall of junk, pull the pieces in with a wrist magnet and upgrade your way from one rusty can to entire heaps. Open a channel home in this first-person incremental cleanup game with 360,000 pieces of debris.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Drive to Mars</title>
-      <link>https://store.steampowered.com/app/5823030/</link>
-      <description>Take your electric supercar and your robot from a city flyover all the way to Mars.</description>
-      <pubDate>Tue, 22 Dec 2026 02:52:25 GMT</pubDate>
-      <guid isPermaLink="false">f1f34efa73b0826de91a6850aed8318042d87d4db3cdd1403a93eb2acb96dab1</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823030/ef3414a4d072b639b634d3793b6d7a783880f2ae/ss_ef3414a4d072b639b634d3793b6d7a783880f2ae.1920x1080.jpg?t=1797907563" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823030/ef3414a4d072b639b634d3793b6d7a783880f2ae/ss_ef3414a4d072b639b634d3793b6d7a783880f2ae.1920x1080.jpg?t=1797907563" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5823030/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823030/ef3414a4d072b639b634d3793b6d7a783880f2ae/ss_ef3414a4d072b639b634d3793b6d7a783880f2ae.1920x1080.jpg?t=1797907563"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Take your electric supercar and your robot from a city flyover all the way to Mars.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
