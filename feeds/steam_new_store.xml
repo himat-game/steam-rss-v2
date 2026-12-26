@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】重回九零：我的小城生活</title>
+      <link>https://store.steampowered.com/app/5864210/</link>
+      <description>Return to a world without mobile phones or the internet. In a small town in 1990s China, work at the paper mill, learn bike repair or run a shop with a friend over LAN. Farm, open a diner, try a scratch card or fish at dusk. We’re also planning the option to run your own soda factory.</description>
+      <pubDate>Sat, 26 Dec 2026 08:02:35 GMT</pubDate>
+      <guid isPermaLink="false">812431598d773c9626786e2d606ff6050a79095e426e7dc889ef3a3d4ba5557d</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864210/a67dee33b2f8c2cff1c5850d781637b96818dc41/ss_a67dee33b2f8c2cff1c5850d781637b96818dc41.1920x1080.jpg?t=1798271293" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864210/a67dee33b2f8c2cff1c5850d781637b96818dc41/ss_a67dee33b2f8c2cff1c5850d781637b96818dc41.1920x1080.jpg?t=1798271293" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5864210/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864210/a67dee33b2f8c2cff1c5850d781637b96818dc41/ss_a67dee33b2f8c2cff1c5850d781637b96818dc41.1920x1080.jpg?t=1798271293"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Return to a world without mobile phones or the internet. In a small town in 1990s China, work at the paper mill, learn bike repair or run a shop with a friend over LAN. Farm, open a diner, try a scratch card or fish at dusk. We’re also planning the option to run your own soda factory.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Out of Service</title>
       <link>https://store.steampowered.com/app/4976720/</link>
       <description>Online co-op horror for 1-6 players. The hotel lift is out of service. Take it anyway. Every floor down is different, and something is waiting on every one of them. Stay quiet, stick together, and don't get left behind.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183720/aeefe41086566b5c58ce40ef349e265c8896827c/ss_aeefe41086566b5c58ce40ef349e265c8896827c.1920x1080.jpg?t=1797920033" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183720/aeefe41086566b5c58ce40ef349e265c8896827c/ss_aeefe41086566b5c58ce40ef349e265c8896827c.1920x1080.jpg?t=1797920033" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5183720/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183720/aeefe41086566b5c58ce40ef349e265c8896827c/ss_aeefe41086566b5c58ce40ef349e265c8896827c.1920x1080.jpg?t=1797920033"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Enter the arena as a court jester sentenced to death by his own king! Face formidable champions and turn every battle into a spectacle! Survive for as long as you can and chase the highest score in this Arcade experience inspired by classic arcade games!&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Interstellar Civilization Project</title>
-      <link>https://store.steampowered.com/app/5903990/</link>
-      <description>Land your mech on a new world. Run a belt from your first mine to a smelter, balance power across a growing factory and ship components between planets. Explore a cluster of 64 star systems and build a Dyson sphere in this single-player automation game.</description>
-      <pubDate>Tue, 22 Dec 2026 06:12:47 GMT</pubDate>
-      <guid isPermaLink="false">c6f888e20e4d77e4ae6ac4029f6160fa20531fa4e4b00645138bfe3191a6ea91</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5903990/bc82cc3f6eb2c9cd064462b0f0c33d803146052b/ss_bc82cc3f6eb2c9cd064462b0f0c33d803146052b.1920x1080.jpg?t=1797918323" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5903990/bc82cc3f6eb2c9cd064462b0f0c33d803146052b/ss_bc82cc3f6eb2c9cd064462b0f0c33d803146052b.1920x1080.jpg?t=1797918323" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5903990/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5903990/bc82cc3f6eb2c9cd064462b0f0c33d803146052b/ss_bc82cc3f6eb2c9cd064462b0f0c33d803146052b.1920x1080.jpg?t=1797918323"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Land your mech on a new world. Run a belt from your first mine to a smelter, balance power across a growing factory and ship components between planets. Explore a cluster of 64 star systems and build a Dyson sphere in this single-player automation game.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
