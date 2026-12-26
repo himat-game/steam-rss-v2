@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Fantasy Odyssey</title>
+      <link>https://store.steampowered.com/app/3910240/</link>
+      <description>Fantasy Odyssey is a top-down action roguelite inspired by Homer's Odyssey. Guide Odysseus and his crew across islands, timing boosts and skills to evade foes and traps. Buy supplies and relics, choose divine boons, and use Soul Cores between runs to unlock talents. Set sail again to face Poseidon.</description>
+      <pubDate>Sat, 26 Dec 2026 10:17:36 GMT</pubDate>
+      <guid isPermaLink="false">6e0630f8a65413bb026efbde16117a451510c6e3b031a66f5babfdf154517a7f</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910240/ac78c4d1c51b8393495469ee6833548d27064c67/ss_ac78c4d1c51b8393495469ee6833548d27064c67.1920x1080.jpg?t=1798278811" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910240/ac78c4d1c51b8393495469ee6833548d27064c67/ss_ac78c4d1c51b8393495469ee6833548d27064c67.1920x1080.jpg?t=1798278811" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3910240/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910240/ac78c4d1c51b8393495469ee6833548d27064c67/ss_ac78c4d1c51b8393495469ee6833548d27064c67.1920x1080.jpg?t=1798278811"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Fantasy Odyssey is a top-down action roguelite inspired by Homer&amp;#x27;s Odyssey. Guide Odysseus and his crew across islands, timing boosts and skills to evade foes and traps. Buy supplies and relics, choose divine boons, and use Soul Cores between runs to unlock talents. Set sail again to face Poseidon.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Undead Throne</title>
       <link>https://store.steampowered.com/app/5784280/</link>
       <description>Raise the dead and build an undead kingdom. Chain crypts and workshops into a bone factory, merge your soldiers, and crush humans and demons in a pixel-art strategy roguelite.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332950/f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1/ss_f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1.1920x1080.jpg?t=1797922652" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332950/f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1/ss_f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1.1920x1080.jpg?t=1797922652" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5332950/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332950/f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1/ss_f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1.1920x1080.jpg?t=1797922652"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Bid &amp;amp;amp; Bonk is an online party brawler for 2–8 players. Sit down to bid, stand up to smack a friend with the suitcase you just bought, and be the last guest standing. Out early? Come back as a ghost and spend someone else’s money.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】The Hollow Bell</title>
-      <link>https://store.steampowered.com/app/5880960/</link>
-      <description>An anonymous letter has brought you to Valdemora. Your car has broken down, and you have just heard a bell. Everyone in the village insists that is impossible. A mystery and horror point-and-click adventure with conversations, puzzles and an inventory worth checking twice.</description>
-      <pubDate>Tue, 22 Dec 2026 06:42:38 GMT</pubDate>
-      <guid isPermaLink="false">9929852b38f6357371b37e59079261f71ee3bc6ffc19c2b855d5405330959e4f</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5880960/abeed8e8becfaa92a0e497f4e070d2176f765906/ss_abeed8e8becfaa92a0e497f4e070d2176f765906.1920x1080.jpg?t=1797921220" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5880960/abeed8e8becfaa92a0e497f4e070d2176f765906/ss_abeed8e8becfaa92a0e497f4e070d2176f765906.1920x1080.jpg?t=1797921220" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5880960/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5880960/abeed8e8becfaa92a0e497f4e070d2176f765906/ss_abeed8e8becfaa92a0e497f4e070d2176f765906.1920x1080.jpg?t=1797921220"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;An anonymous letter has brought you to Valdemora. Your car has broken down, and you have just heard a bell. Everyone in the village insists that is impossible. A mystery and horror point-and-click adventure with conversations, puzzles and an inventory worth checking twice.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
