@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Chocoholics</title>
+      <link>https://store.steampowered.com/app/5934200/</link>
+      <description>Hand-craft chocolate, design your own brand and automate a whole factory. Build your chocolate empire solo or with 2 friends.</description>
+      <pubDate>Sat, 26 Dec 2026 10:47:34 GMT</pubDate>
+      <guid isPermaLink="false">8f2512e256eb1256cf33ceccb5ee7177c503098cea235307f5d9175673d68bbb</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5934200/fb22f23e34024d58e69cda84a5742a252d323d58/ss_fb22f23e34024d58e69cda84a5742a252d323d58.1920x1080.jpg?t=1798280654" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5934200/fb22f23e34024d58e69cda84a5742a252d323d58/ss_fb22f23e34024d58e69cda84a5742a252d323d58.1920x1080.jpg?t=1798280654" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5934200/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5934200/fb22f23e34024d58e69cda84a5742a252d323d58/ss_fb22f23e34024d58e69cda84a5742a252d323d58.1920x1080.jpg?t=1798280654"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Hand-craft chocolate, design your own brand and automate a whole factory. Build your chocolate empire solo or with 2 friends.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Fantasy Odyssey</title>
       <link>https://store.steampowered.com/app/3910240/</link>
       <description>Fantasy Odyssey is a top-down action roguelite inspired by Homer's Odyssey. Guide Odysseus and his crew across islands, timing boosts and skills to evade foes and traps. Buy supplies and relics, choose divine boons, and use Soul Cores between runs to unlock talents. Set sail again to face Poseidon.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569630/b8f0c701f456c69e7374be99bb14ef05c2ff0bce/ss_b8f0c701f456c69e7374be99bb14ef05c2ff0bce.1920x1080.jpg?t=1797922890" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569630/b8f0c701f456c69e7374be99bb14ef05c2ff0bce/ss_b8f0c701f456c69e7374be99bb14ef05c2ff0bce.1920x1080.jpg?t=1797922890" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5569630/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569630/b8f0c701f456c69e7374be99bb14ef05c2ff0bce/ss_b8f0c701f456c69e7374be99bb14ef05c2ff0bce.1920x1080.jpg?t=1797922890"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Match crystals, charge color-linked sea allies, and clear ocean zones — then chase high scores in timed Endless waves on the Steam leaderboard.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Bid &amp; Bonk</title>
-      <link>https://store.steampowered.com/app/5332950/</link>
-      <description>Bid &amp;amp; Bonk is an online party brawler for 2–8 players. Sit down to bid, stand up to smack a friend with the suitcase you just bought, and be the last guest standing. Out early? Come back as a ghost and spend someone else’s money.</description>
-      <pubDate>Tue, 22 Dec 2026 07:12:34 GMT</pubDate>
-      <guid isPermaLink="false">c1d2ee2f34e9164c28203c54c9a3e81ab71da7734022b9d94424011ae6996517</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332950/f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1/ss_f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1.1920x1080.jpg?t=1797922652" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332950/f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1/ss_f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1.1920x1080.jpg?t=1797922652" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5332950/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332950/f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1/ss_f408f0dd4bdb53bc44d001de0e9ddddd9524c8c1.1920x1080.jpg?t=1797922652"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Bid &amp;amp;amp; Bonk is an online party brawler for 2–8 players. Sit down to bid, stand up to smack a friend with the suitcase you just bought, and be the last guest standing. Out early? Come back as a ghost and spend someone else’s money.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
