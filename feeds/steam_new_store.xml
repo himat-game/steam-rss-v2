@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】The Night Ferry</title>
+      <link>https://store.steampowered.com/app/5936040/</link>
+      <description>A late-night ferry crossing takes a sinister turn when the captain vanishes. Explore the looping vessel, spot unsettling anomalies, and decide whether to ring the bell or turn back. Eight correct decisions stand between you and the shore.</description>
+      <pubDate>Sat, 26 Dec 2026 19:02:34 GMT</pubDate>
+      <guid isPermaLink="false">9e0fd7746d9df5566c5da5a49157e418137cf60f29acd96141a7bbf50663717c</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5936040/4a3c00e99bf7be6e4cadb1d79db1bf898368f307/ss_4a3c00e99bf7be6e4cadb1d79db1bf898368f307.1920x1080.jpg?t=1798310407" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5936040/4a3c00e99bf7be6e4cadb1d79db1bf898368f307/ss_4a3c00e99bf7be6e4cadb1d79db1bf898368f307.1920x1080.jpg?t=1798310407" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5936040/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5936040/4a3c00e99bf7be6e4cadb1d79db1bf898368f307/ss_4a3c00e99bf7be6e4cadb1d79db1bf898368f307.1920x1080.jpg?t=1798310407"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A late-night ferry crossing takes a sinister turn when the captain vanishes. Explore the looping vessel, spot unsettling anomalies, and decide whether to ring the bell or turn back. Eight correct decisions stand between you and the shore.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】NEOM Is Cancelled, Kiss Me Anyway</title>
       <link>https://store.steampowered.com/app/5940520/</link>
       <description>With forty days left and fourteen cranes coming down, love is the only thing nobody can schedule. Choose one route and fall in love while the city is dismantled around you in this adult romance visual novel featuring explicit sexual content.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665360/37cded1c4bd26e0116d6951d61e1334bd93428fa/ss_37cded1c4bd26e0116d6951d61e1334bd93428fa.1920x1080.jpg?t=1797940390" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665360/37cded1c4bd26e0116d6951d61e1334bd93428fa/ss_37cded1c4bd26e0116d6951d61e1334bd93428fa.1920x1080.jpg?t=1797940390" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5665360/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665360/37cded1c4bd26e0116d6951d61e1334bd93428fa/ss_37cded1c4bd26e0116d6951d61e1334bd93428fa.1920x1080.jpg?t=1797940390"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Kisaragi Station is a cinematic interactive horror mystery. Explore a station that should not exist, uncover clues, evade creatures through timed actions, and search for your missing online friend, Peach. Your choices shape your escape and the story&amp;#x27;s ending.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Kill Comedy</title>
-      <link>https://store.steampowered.com/app/4707280/</link>
-      <description>An online comedy club in 1975. Get on stage and do a few minutes of stand-up, or take a seat in the back row and make it harder for whoever is up there. Heckle, throw tomatoes, work the door or the bar, and kill it or die trying.</description>
-      <pubDate>Tue, 22 Dec 2026 12:22:33 GMT</pubDate>
-      <guid isPermaLink="false">2f271804b3b88cd520729117af21e3cd8cb14e9b6aa07f5f522ee474bd7d9b90</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707280/124bfd16d0138bb46d42e8bc7a2261fb0957f517/ss_124bfd16d0138bb46d42e8bc7a2261fb0957f517.1920x1080.jpg?t=1797940450" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707280/124bfd16d0138bb46d42e8bc7a2261fb0957f517/ss_124bfd16d0138bb46d42e8bc7a2261fb0957f517.1920x1080.jpg?t=1797940450" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4707280/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707280/124bfd16d0138bb46d42e8bc7a2261fb0957f517/ss_124bfd16d0138bb46d42e8bc7a2261fb0957f517.1920x1080.jpg?t=1797940450"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;An online comedy club in 1975. Get on stage and do a few minutes of stand-up, or take a seat in the back row and make it harder for whoever is up there. Heckle, throw tomatoes, work the door or the bar, and kill it or die trying.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
