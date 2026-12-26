@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】One More Basket</title>
+      <link>https://store.steampowered.com/app/3899200/</link>
+      <description>Hoops shift across a 3x3 grid in this first-person arcade basketball roguelite. Draft chips like Copy or Relay to send extra balls flying, shop for powerful items, and hit mystery targets for random events.</description>
+      <pubDate>Sat, 26 Dec 2026 18:02:41 GMT</pubDate>
+      <guid isPermaLink="false">ace739ddcf3ba1add2666211ff232501e7c0a25df68b24b8a328a5e423bacf00</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3899200/8554329ba02e6395d994e43a47a2cb09a0b9eea5/ss_8554329ba02e6395d994e43a47a2cb09a0b9eea5.1920x1080.jpg?t=1798306491" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3899200/8554329ba02e6395d994e43a47a2cb09a0b9eea5/ss_8554329ba02e6395d994e43a47a2cb09a0b9eea5.1920x1080.jpg?t=1798306491" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3899200/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3899200/8554329ba02e6395d994e43a47a2cb09a0b9eea5/ss_8554329ba02e6395d994e43a47a2cb09a0b9eea5.1920x1080.jpg?t=1798306491"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Hoops shift across a 3x3 grid in this first-person arcade basketball roguelite. Draft chips like Copy or Relay to send extra balls flying, shop for powerful items, and hit mystery targets for random events.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Epoch Frontier</title>
       <link>https://store.steampowered.com/app/5896470/</link>
       <description>Lead a settlement through nine ages in this real-time strategy game. Fortify river crossings, march armies in formation and destroy the last enemy Town Hall. Play solo or challenge friends in online or LAN battles for two or three players.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660210/8a8674c0823792c8d874a544df8342c092d02f35/ss_8a8674c0823792c8d874a544df8342c092d02f35.1920x1080.jpg?t=1797940191" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660210/8a8674c0823792c8d874a544df8342c092d02f35/ss_8a8674c0823792c8d874a544df8342c092d02f35.1920x1080.jpg?t=1797940191" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5660210/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660210/8a8674c0823792c8d874a544df8342c092d02f35/ss_8a8674c0823792c8d874a544df8342c092d02f35.1920x1080.jpg?t=1797940191"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Arcade helicopter combat in Mesa Basin, a desert arena of rock arches, tunnels and a cave behind a waterfall. Fly the nimble Scout against bots that fight back or online, ranked or with friends, in a helicopter that breaks part by part.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Every Block Ours</title>
-      <link>https://store.steampowered.com/app/5617560/</link>
-      <description>Lead a crime family in a single-player real-time strategy game. Assemble your crew, build influence over local businesses, and face rival bosses in skirmishes across Little Italy and Suburbs.</description>
-      <pubDate>Tue, 22 Dec 2026 11:52:37 GMT</pubDate>
-      <guid isPermaLink="false">0ca0f8a9c499df1fbe850a87aba2648987019e716f23f5c52f6701be59a5e571</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617560/eea7876ced213c8728c3acddbdba2b7ae88efcf3/ss_eea7876ced213c8728c3acddbdba2b7ae88efcf3.1920x1080.jpg?t=1797939728" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617560/eea7876ced213c8728c3acddbdba2b7ae88efcf3/ss_eea7876ced213c8728c3acddbdba2b7ae88efcf3.1920x1080.jpg?t=1797939728" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5617560/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617560/eea7876ced213c8728c3acddbdba2b7ae88efcf3/ss_eea7876ced213c8728c3acddbdba2b7ae88efcf3.1920x1080.jpg?t=1797939728"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Lead a crime family in a single-player real-time strategy game. Assemble your crew, build influence over local businesses, and face rival bosses in skirmishes across Little Italy and Suburbs.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
