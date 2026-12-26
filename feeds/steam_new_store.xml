@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Raccoon Shop</title>
+      <link>https://store.steampowered.com/app/5840030/</link>
+      <description>A cozy shop management and exploration game where you play as a raccoon! Scavenge forgotten treasures, clean and repair them, sell your finds, meet unique customers, and upgrade your very own shop.</description>
+      <pubDate>Sat, 26 Dec 2026 11:17:35 GMT</pubDate>
+      <guid isPermaLink="false">81a35d9fcc6487450d687c07393b51d15d189d3b641568c63298acb59d7fd6a1</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840030/75df10a727eb048dd30b020fdd13264a5e55c8fa/ss_75df10a727eb048dd30b020fdd13264a5e55c8fa.1920x1080.jpg?t=1798282710" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840030/75df10a727eb048dd30b020fdd13264a5e55c8fa/ss_75df10a727eb048dd30b020fdd13264a5e55c8fa.1920x1080.jpg?t=1798282710" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5840030/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840030/75df10a727eb048dd30b020fdd13264a5e55c8fa/ss_75df10a727eb048dd30b020fdd13264a5e55c8fa.1920x1080.jpg?t=1798282710"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A cozy shop management and exploration game where you play as a raccoon! Scavenge forgotten treasures, clean and repair them, sell your finds, meet unique customers, and upgrade your very own shop.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Chocoholics</title>
       <link>https://store.steampowered.com/app/5934200/</link>
       <description>Hand-craft chocolate, design your own brand and automate a whole factory. Build your chocolate empire solo or with 2 friends.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785210/6be06e8e9f9e4d4f9c64218f530a8f8c6aa145e0/ss_6be06e8e9f9e4d4f9c64218f530a8f8c6aa145e0.1920x1080.jpg?t=1797921860" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785210/6be06e8e9f9e4d4f9c64218f530a8f8c6aa145e0/ss_6be06e8e9f9e4d4f9c64218f530a8f8c6aa145e0.1920x1080.jpg?t=1797921860" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5785210/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785210/6be06e8e9f9e4d4f9c64218f530a8f8c6aa145e0/ss_6be06e8e9f9e4d4f9c64218f530a8f8c6aa145e0.1920x1080.jpg?t=1797921860"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;What if consciousness was humanity’s first punishment? Awaken as Adam, question your Creator and confront the voices inside your head. Explore 64 story branches across 10 routes in a psychological horror visual novel where your sins learn to speak.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Phoenix: Underwater Crystals</title>
-      <link>https://store.steampowered.com/app/5569630/</link>
-      <description>Match crystals, charge color-linked sea allies, and clear ocean zones — then chase high scores in timed Endless waves on the Steam leaderboard.</description>
-      <pubDate>Tue, 22 Dec 2026 07:12:34 GMT</pubDate>
-      <guid isPermaLink="false">9551b278fc20f78a435386e521650ecd1c67c0067e02b3019cdc850917ad010d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569630/b8f0c701f456c69e7374be99bb14ef05c2ff0bce/ss_b8f0c701f456c69e7374be99bb14ef05c2ff0bce.1920x1080.jpg?t=1797922890" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569630/b8f0c701f456c69e7374be99bb14ef05c2ff0bce/ss_b8f0c701f456c69e7374be99bb14ef05c2ff0bce.1920x1080.jpg?t=1797922890" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5569630/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569630/b8f0c701f456c69e7374be99bb14ef05c2ff0bce/ss_b8f0c701f456c69e7374be99bb14ef05c2ff0bce.1920x1080.jpg?t=1797922890"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Match crystals, charge color-linked sea allies, and clear ocean zones — then chase high scores in timed Endless waves on the Steam leaderboard.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
