@@ -6,6 +6,26 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Homing</title>
+      <link>https://store.steampowered.com/app/5804460/</link>
+      <description>A quiet open-world flying game about carrying letters. You are a post pigeon in a world much like the 1850s, finding doors from the addresses people write, until the telegraph makes the pigeon post a thing of the past.</description>
+      <pubDate>Sat, 26 Dec 2026 13:17:33 GMT</pubDate>
+      <guid isPermaLink="false">5667202ca0877b0b2e7a10be71009999fc2c0ceb3de5352fa59cf993ff74d1c9</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804460/8aa5f60e21cc314e0566b677b6c9f18b4b6aa8da/ss_8aa5f60e21cc314e0566b677b6c9f18b4b6aa8da.1920x1080.jpg?t=1798290323" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804460/8aa5f60e21cc314e0566b677b6c9f18b4b6aa8da/ss_8aa5f60e21cc314e0566b677b6c9f18b4b6aa8da.1920x1080.jpg?t=1798290323" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5804460/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804460/8aa5f60e21cc314e0566b677b6c9f18b4b6aa8da/ss_8aa5f60e21cc314e0566b677b6c9f18b4b6aa8da.1920x1080.jpg?t=1798290323"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A quiet open-world flying game about carrying letters. You are a post pigeon in a world much like the 1850s, finding doors from the addresses people write, until the telegraph makes the pigeon post a thing of the past.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Special Ops</title>
+      <link>https://store.steampowered.com/app/5535190/</link>
+      <description>Special Ops is a 5v5 competitive tactical shooter built on a custom engine. A Vulkan client and a dedicated 128-tick server share one simulation, so the fight is decided where it is played: on the server.</description>
+      <pubDate>Sat, 26 Dec 2026 13:17:33 GMT</pubDate>
+      <guid isPermaLink="false">dba15618d0a08f3aaa8504e822e5cc78b04e3e9b2ea4d95bb6ea9d8ab5a81ab1</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535190/d82edb27628f63582626f337f71906768c3dcce9/ss_d82edb27628f63582626f337f71906768c3dcce9.1920x1080.jpg?t=1798290569" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535190/d82edb27628f63582626f337f71906768c3dcce9/ss_d82edb27628f63582626f337f71906768c3dcce9.1920x1080.jpg?t=1798290569" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5535190/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535190/d82edb27628f63582626f337f71906768c3dcce9/ss_d82edb27628f63582626f337f71906768c3dcce9.1920x1080.jpg?t=1798290569"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Special Ops is a 5v5 competitive tactical shooter built on a custom engine. A Vulkan client and a dedicated 128-tick server share one simulation, so the fight is decided where it is played: on the server.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Ashbound Tactics</title>
       <link>https://store.steampowered.com/app/5854060/</link>
       <description>A turn-based tactical RPG where every attack cuts to a side-view battle. Set your formation on the grid, and persuade marked foes to join you instead of cutting them down. Kaen, a retired mercenary captain farming the border, takes up the sword again in a story that splits three ways.</description>
@@ -9984,26 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257430/46b377b200e5b424274fbde4370f0d7d3c5af36a/ss_46b377b200e5b424274fbde4370f0d7d3c5af36a.1920x1080.jpg?t=1797927572" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257430/46b377b200e5b424274fbde4370f0d7d3c5af36a/ss_46b377b200e5b424274fbde4370f0d7d3c5af36a.1920x1080.jpg?t=1797927572" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4257430/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257430/46b377b200e5b424274fbde4370f0d7d3c5af36a/ss_46b377b200e5b424274fbde4370f0d7d3c5af36a.1920x1080.jpg?t=1797927572"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;High-end PCVR. Surreal humorous VR experience. Meet a duck in cathedral ruins. Outsmart Cthulhu on a tropical beach. Hunt clowns. Wield a mythic sword. Win fabulous prizes! Immersive realistic VR environments. Feel the sun and feathers.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Core Gambit</title>
-      <link>https://store.steampowered.com/app/5877580/</link>
-      <description>Blast through enemy fleets, take down the boss and punch through the armor of a mechanical planet. Combine weapons to devastating effect, mine resources deep inside the Core and come back stronger with every run.</description>
-      <pubDate>Tue, 22 Dec 2026 08:12:37 GMT</pubDate>
-      <guid isPermaLink="false">7876eb77b240b9d59e5fb989b2a754761c96bdfba96c54f8c2f967fb2b1d55ce</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877580/f2076b4a4c092a1af3f54c3e8fee16e67fe41683/ss_f2076b4a4c092a1af3f54c3e8fee16e67fe41683.1920x1080.jpg?t=1797926594" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877580/f2076b4a4c092a1af3f54c3e8fee16e67fe41683/ss_f2076b4a4c092a1af3f54c3e8fee16e67fe41683.1920x1080.jpg?t=1797926594" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5877580/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877580/f2076b4a4c092a1af3f54c3e8fee16e67fe41683/ss_f2076b4a4c092a1af3f54c3e8fee16e67fe41683.1920x1080.jpg?t=1797926594"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Blast through enemy fleets, take down the boss and punch through the armor of a mechanical planet. Combine weapons to devastating effect, mine resources deep inside the Core and come back stronger with every run.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Corona de Plomo</title>
-      <link>https://store.steampowered.com/app/5843660/</link>
-      <description>Build a cartel from a single neighborhood into a power that rivals the state. A real-time-with-pause grand strategy set in modern Mexico — fight for influence block by block, run businesses and supply chains, bribe, spy and wage war on rival cartels and the government.</description>
-      <pubDate>Tue, 22 Dec 2026 08:12:37 GMT</pubDate>
-      <guid isPermaLink="false">f1cc8fc010d3942e22030f5227e58b1e874965f8dc2d2423283ca059edcba23d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843660/2473209c6a028eef4b57b9b5a5f300ddb3980c75/ss_2473209c6a028eef4b57b9b5a5f300ddb3980c75.1920x1080.jpg?t=1797925982" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843660/2473209c6a028eef4b57b9b5a5f300ddb3980c75/ss_2473209c6a028eef4b57b9b5a5f300ddb3980c75.1920x1080.jpg?t=1797925982" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5843660/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843660/2473209c6a028eef4b57b9b5a5f300ddb3980c75/ss_2473209c6a028eef4b57b9b5a5f300ddb3980c75.1920x1080.jpg?t=1797925982"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Build a cartel from a single neighborhood into a power that rivals the state. A real-time-with-pause grand strategy set in modern Mexico — fight for influence block by block, run businesses and supply chains, bribe, spy and wage war on rival cartels and the government.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
