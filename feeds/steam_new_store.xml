@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Nobody Builds Here</title>
+      <link>https://store.steampowered.com/app/5854870/</link>
+      <description>A fast, chunky voxel shooter where every block can be shot, dug out or blown up. Build cover, tunnel under the enemy and bring their tower down with a single grenade. Team Deathmatch, Capture the Flag and Domination for up to 32 players on 10 destructible maps.</description>
+      <pubDate>Sat, 26 Dec 2026 02:09:07 GMT</pubDate>
+      <guid isPermaLink="false">8c652a85bdd02d814547dc5d305b900475d129a129e92bb45fa8a65333e5d71f</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5854870/ef9c757081a88a64966643a372edb6be67946de2/ss_ef9c757081a88a64966643a372edb6be67946de2.1920x1080.jpg?t=1798249958" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5854870/ef9c757081a88a64966643a372edb6be67946de2/ss_ef9c757081a88a64966643a372edb6be67946de2.1920x1080.jpg?t=1798249958" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5854870/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5854870/ef9c757081a88a64966643a372edb6be67946de2/ss_ef9c757081a88a64966643a372edb6be67946de2.1920x1080.jpg?t=1798249958"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A fast, chunky voxel shooter where every block can be shot, dug out or blown up. Build cover, tunnel under the enemy and bring their tower down with a single grenade. Team Deathmatch, Capture the Flag and Domination for up to 32 players on 10 destructible maps.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】From Einstein with Love - Complete Edition</title>
       <link>https://store.steampowered.com/app/5599160/</link>
       <description>At the start of summer, Hokumaki Academy's top student Aiuchi Shuuta is bumped to second place by Arimura Romi, the mysterious author of provocative scientific articles online. Seeking her advice, he founds the Scientific Investigations Club—marking the start of a scientific summer love story.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849460/f35936a1b2108cad51833bdf1d4984ffe0388233/ss_f35936a1b2108cad51833bdf1d4984ffe0388233.1920x1080.jpg?t=1797911080" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849460/f35936a1b2108cad51833bdf1d4984ffe0388233/ss_f35936a1b2108cad51833bdf1d4984ffe0388233.1920x1080.jpg?t=1797911080" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5849460/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849460/f35936a1b2108cad51833bdf1d4984ffe0388233/ss_f35936a1b2108cad51833bdf1d4984ffe0388233.1920x1080.jpg?t=1797911080"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Grab your friends, load up the company truck, and flatten an entire destructible voxel city block by block. Start with a hammer, sell rubble to buy bigger explosives, wrecking balls, roof turrets, and orbital lasers, and try not to drop a skyscraper on your teammates.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Wuwa Tappo</title>
-      <link>https://store.steampowered.com/app/5665370/</link>
-      <description>Wuwa Tappo is a Wuthering Waves-themed desktop pet software, officially licensed by Irox Games, the creators behind Bongo Cat. Each time you tap your keyboard, the Resonators spring to life with cheerful table pats, filling your day with energy and warmth.</description>
-      <pubDate>Tue, 22 Dec 2026 03:47:34 GMT</pubDate>
-      <guid isPermaLink="false">41914c4774374fd0ac7f14e47db29e4e5f90e1bc695cf456589e31ec31486f5d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665370/2c62f268cd1832b3f4644a6b103a7e396095d027/ss_2c62f268cd1832b3f4644a6b103a7e396095d027.1920x1080.jpg?t=1797910152" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665370/2c62f268cd1832b3f4644a6b103a7e396095d027/ss_2c62f268cd1832b3f4644a6b103a7e396095d027.1920x1080.jpg?t=1797910152" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5665370/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665370/2c62f268cd1832b3f4644a6b103a7e396095d027/ss_2c62f268cd1832b3f4644a6b103a7e396095d027.1920x1080.jpg?t=1797910152"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Wuwa Tappo is a Wuthering Waves-themed desktop pet software, officially licensed by Irox Games, the creators behind Bongo Cat. Each time you tap your keyboard, the Resonators spring to life with cheerful table pats, filling your day with energy and warmth.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>

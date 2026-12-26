@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【正式発売】The Pyroxene Ages</title>
+      <link>https://store.steampowered.com/app/4598920/</link>
+      <description>正式発売</description>
+      <pubDate>Sat, 26 Dec 2026 02:09:07 GMT</pubDate>
+      <guid isPermaLink="false">6cf8832d21db2ca5a79866b83eabceac14634a4b824cde191e1ec8bf98173f68</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598920/3c6801590444b3dbd0f1de19edf40bf12546634f/ss_3c6801590444b3dbd0f1de19edf40bf12546634f.1920x1080.jpg?t=1798250015" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598920/3c6801590444b3dbd0f1de19edf40bf12546634f/ss_3c6801590444b3dbd0f1de19edf40bf12546634f.1920x1080.jpg?t=1798250015" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4598920/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598920/3c6801590444b3dbd0f1de19edf40bf12546634f/ss_3c6801590444b3dbd0f1de19edf40bf12546634f.1920x1080.jpg?t=1798250015"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【正式発売】Montamon</title>
       <link>https://store.steampowered.com/app/5633730/</link>
       <description>正式発売</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699710/04199e7fa59fbc87b0d67e261b77e7f04ebc5cfb/ss_04199e7fa59fbc87b0d67e261b77e7f04ebc5cfb.1920x1080.jpg?t=1798119872" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699710/04199e7fa59fbc87b0d67e261b77e7f04ebc5cfb/ss_04199e7fa59fbc87b0d67e261b77e7f04ebc5cfb.1920x1080.jpg?t=1798119872" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5699710/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699710/04199e7fa59fbc87b0d67e261b77e7f04ebc5cfb/ss_04199e7fa59fbc87b0d67e261b77e7f04ebc5cfb.1920x1080.jpg?t=1798119872"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Destroy The City</title>
-      <link>https://store.steampowered.com/app/5834240/</link>
-      <description>8 Jan, 2027 → 15 Jan, 2027</description>
-      <pubDate>Thu, 24 Dec 2026 14:12:34 GMT</pubDate>
-      <guid isPermaLink="false">eca440bbe69c1e17fa31a70c9c7d38e4519cfd31ce307ec3b1113d45140cbb4b</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5834240/0eff3ff2cbabe88c206ea2c8fe3f9edbd8386721/ss_0eff3ff2cbabe88c206ea2c8fe3f9edbd8386721.1920x1080.jpg?t=1798120041" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5834240/0eff3ff2cbabe88c206ea2c8fe3f9edbd8386721/ss_0eff3ff2cbabe88c206ea2c8fe3f9edbd8386721.1920x1080.jpg?t=1798120041" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5834240/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5834240/0eff3ff2cbabe88c206ea2c8fe3f9edbd8386721/ss_0eff3ff2cbabe88c206ea2c8fe3f9edbd8386721.1920x1080.jpg?t=1798120041"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;8 Jan, 2027 → 15 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
