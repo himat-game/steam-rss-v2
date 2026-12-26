@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Remove 3,000,000 Strawberry Seeds</title>
+      <link>https://store.steampowered.com/app/5302030/</link>
+      <description>A first-person sim about removing 3,000,000 strawberry seeds. Start with tweezers, one seed at a time. Sell the seeds to upgrade your tools. Link machines with conveyor belts to speed things up. Before you know it, your warehouse is a giant factory built just to remove strawberry seeds.</description>
+      <pubDate>Sat, 26 Dec 2026 15:17:34 GMT</pubDate>
+      <guid isPermaLink="false">b6bc25c4611c80762dc9398f20b9b40907408464b1881ccbbdf8d513fff5dbd5</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302030/57e24c5fbf8e0118cf62a3e8bc6febc10467d1a4/ss_57e24c5fbf8e0118cf62a3e8bc6febc10467d1a4.1920x1080.jpg?t=1798297092" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302030/57e24c5fbf8e0118cf62a3e8bc6febc10467d1a4/ss_57e24c5fbf8e0118cf62a3e8bc6febc10467d1a4.1920x1080.jpg?t=1798297092" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5302030/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302030/57e24c5fbf8e0118cf62a3e8bc6febc10467d1a4/ss_57e24c5fbf8e0118cf62a3e8bc6febc10467d1a4.1920x1080.jpg?t=1798297092"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A first-person sim about removing 3,000,000 strawberry seeds. Start with tweezers, one seed at a time. Sell the seeds to upgrade your tools. Link machines with conveyor belts to speed things up. Before you know it, your warehouse is a giant factory built just to remove strawberry seeds.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】TOO MUCH POPCORN</title>
       <link>https://store.steampowered.com/app/5870130/</link>
       <description>A first-person incremental game about cleaning up a whole street buried in popcorn. Start with one spoon, sell every load, upgrade your tools and automate the work with drones and air tubes. Play solo or with up to 3 friends. Only 300 million pieces left to go!</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667030/08aef41fd97aea44f998a82b9f7d0e3fe6fde6c7/ss_08aef41fd97aea44f998a82b9f7d0e3fe6fde6c7.1920x1080.jpg?t=1797933026" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667030/08aef41fd97aea44f998a82b9f7d0e3fe6fde6c7/ss_08aef41fd97aea44f998a82b9f7d0e3fe6fde6c7.1920x1080.jpg?t=1797933026" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5667030/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667030/08aef41fd97aea44f998a82b9f7d0e3fe6fde6c7/ss_08aef41fd97aea44f998a82b9f7d0e3fe6fde6c7.1920x1080.jpg?t=1797933026"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Build the course by placing obstacles and gimmicks, then race through the chaos with up to 5 players. Jump, dodge, collide, and outplay your friends in a casual multiplayer party platformer where every round unfolds differently depending on what everyone builds.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】OFF-AXIS</title>
-      <link>https://store.steampowered.com/app/5908190/</link>
-      <description>OFF-AXIS is a one-on-one 3D fighting game on a 2D screen. Androids from rival makers fight for the MACHINA award, the industry's highest honour. Sidestep, launch, juggle and break through walls, against a friend, the CPU, or online with rollback netcode.</description>
-      <pubDate>Tue, 22 Dec 2026 09:42:36 GMT</pubDate>
-      <guid isPermaLink="false">185f304dbd387d570097496948759690a923075fe5bcba950174dd399d0eb10c</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5908190/c67432b635c5627923bdd7f58c2b5bb305e70e88/ss_c67432b635c5627923bdd7f58c2b5bb305e70e88.1920x1080.jpg?t=1797931370" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5908190/c67432b635c5627923bdd7f58c2b5bb305e70e88/ss_c67432b635c5627923bdd7f58c2b5bb305e70e88.1920x1080.jpg?t=1797931370" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5908190/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5908190/c67432b635c5627923bdd7f58c2b5bb305e70e88/ss_c67432b635c5627923bdd7f58c2b5bb305e70e88.1920x1080.jpg?t=1797931370"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;OFF-AXIS is a one-on-one 3D fighting game on a 2D screen. Androids from rival makers fight for the MACHINA award, the industry&amp;#x27;s highest honour. Sidestep, launch, juggle and break through walls, against a friend, the CPU, or online with rollback netcode.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
