@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Deliver IT</title>
+      <link>https://store.steampowered.com/app/5622630/</link>
+      <description>January 2027 → 26 Jan, 2027</description>
+      <pubDate>Sat, 26 Dec 2026 09:47:44 GMT</pubDate>
+      <guid isPermaLink="false">22866d37880c28304b3826c518ae3ed9896ebde4d6c1d40fc6817d70be59be4b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1798276536" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1798276536" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5622630/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1798276536"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;January 2027 → 26 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】BLIND BOUT</title>
+      <link>https://store.steampowered.com/app/5684520/</link>
+      <description>20 Jan, 2027 → To be announced</description>
+      <pubDate>Sat, 26 Dec 2026 09:47:44 GMT</pubDate>
+      <guid isPermaLink="false">5051f1a7f85f6e0bdcf3de0de02cd9ae306a8cec9969f65645df6117314860b7</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684520/5ed831b20462d2ad3de61c325128974e819d4a77/ss_5ed831b20462d2ad3de61c325128974e819d4a77.1920x1080.jpg?t=1798277186" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684520/5ed831b20462d2ad3de61c325128974e819d4a77/ss_5ed831b20462d2ad3de61c325128974e819d4a77.1920x1080.jpg?t=1798277186" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5684520/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684520/5ed831b20462d2ad3de61c325128974e819d4a77/ss_5ed831b20462d2ad3de61c325128974e819d4a77.1920x1080.jpg?t=1798277186"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;20 Jan, 2027 → To be announced&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Bus Fever Party: The Original</title>
+      <link>https://store.steampowered.com/app/5612400/</link>
+      <description>24 Dec, 2026 → Coming soon</description>
+      <pubDate>Sat, 26 Dec 2026 09:47:44 GMT</pubDate>
+      <guid isPermaLink="false">e3e0916fde8083bcd7ed52d9809ac5289c0fdf5f27805c463d25de825796ffc5</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612400/98152db4c9c7d2902f96285adaeb302ab36dacc2/ss_98152db4c9c7d2902f96285adaeb302ab36dacc2.1920x1080.jpg?t=1798277573" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612400/98152db4c9c7d2902f96285adaeb302ab36dacc2/ss_98152db4c9c7d2902f96285adaeb302ab36dacc2.1920x1080.jpg?t=1798277573" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5612400/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612400/98152db4c9c7d2902f96285adaeb302ab36dacc2/ss_98152db4c9c7d2902f96285adaeb302ab36dacc2.1920x1080.jpg?t=1798277573"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;24 Dec, 2026 → Coming soon&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】The Galactic Game</title>
       <link>https://store.steampowered.com/app/5799240/</link>
       <description>Q3 2027 → June 2027</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/2cc574bfea5ca20db53aab1a26bfe7341c775b6f/ss_2cc574bfea5ca20db53aab1a26bfe7341c775b6f.1920x1080.jpg?t=1798131479" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/2cc574bfea5ca20db53aab1a26bfe7341c775b6f/ss_2cc574bfea5ca20db53aab1a26bfe7341c775b6f.1920x1080.jpg?t=1798131479" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5685340/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/2cc574bfea5ca20db53aab1a26bfe7341c775b6f/ss_2cc574bfea5ca20db53aab1a26bfe7341c775b6f.1920x1080.jpg?t=1798131479"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Doodles Quiz Game</title>
-      <link>https://store.steampowered.com/app/5499710/</link>
-      <description>正式発売</description>
-      <pubDate>Thu, 24 Dec 2026 17:17:34 GMT</pubDate>
-      <guid isPermaLink="false">db0f578583bcdcd54f93b436538a20a75e7a61ba7179246139285b1e541ac2e9</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499710/daacb19faff0cb9a9cc1905210b11290c8e24bb7/ss_daacb19faff0cb9a9cc1905210b11290c8e24bb7.1920x1080.jpg?t=1798131611" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499710/daacb19faff0cb9a9cc1905210b11290c8e24bb7/ss_daacb19faff0cb9a9cc1905210b11290c8e24bb7.1920x1080.jpg?t=1798131611" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5499710/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499710/daacb19faff0cb9a9cc1905210b11290c8e24bb7/ss_daacb19faff0cb9a9cc1905210b11290c8e24bb7.1920x1080.jpg?t=1798131611"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【早期アクセス開始】Crashborn</title>
-      <link>https://store.steampowered.com/app/4931980/</link>
-      <description>早期アクセス開始</description>
-      <pubDate>Thu, 24 Dec 2026 17:17:34 GMT</pubDate>
-      <guid isPermaLink="false">1754538d5e40bcfcc9d818def3aba5fd8d98f74df433de9d31287116a217f9b8</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4931980/1c781b9ec92497d33a5527be5f8573b387d3d9e0/ss_1c781b9ec92497d33a5527be5f8573b387d3d9e0.1920x1080.jpg?t=1798131640" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4931980/1c781b9ec92497d33a5527be5f8573b387d3d9e0/ss_1c781b9ec92497d33a5527be5f8573b387d3d9e0.1920x1080.jpg?t=1798131640" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4931980/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4931980/1c781b9ec92497d33a5527be5f8573b387d3d9e0/ss_1c781b9ec92497d33a5527be5f8573b387d3d9e0.1920x1080.jpg?t=1798131640"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;早期アクセス開始&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】SCRAPSODY</title>
-      <link>https://store.steampowered.com/app/5562400/</link>
-      <description>正式発売</description>
-      <pubDate>Thu, 24 Dec 2026 17:17:34 GMT</pubDate>
-      <guid isPermaLink="false">c1dc73aae573d0db2d0d218a278a4f1175127f93aa5fa9e4b4610f8d8a6e73ac</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562400/460fedfa1f4c7fff0c997763086df97ec34a59ff/ss_460fedfa1f4c7fff0c997763086df97ec34a59ff.1920x1080.jpg?t=1798131743" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562400/460fedfa1f4c7fff0c997763086df97ec34a59ff/ss_460fedfa1f4c7fff0c997763086df97ec34a59ff.1920x1080.jpg?t=1798131743" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5562400/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562400/460fedfa1f4c7fff0c997763086df97ec34a59ff/ss_460fedfa1f4c7fff0c997763086df97ec34a59ff.1920x1080.jpg?t=1798131743"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
