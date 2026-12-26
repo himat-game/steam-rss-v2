@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Black Hat</title>
+      <link>https://store.steampowered.com/app/3114770/</link>
+      <description>Black Hat is an arcade-style hacking simulator where you'll discover the basics of computing through an immersive story. This is our studio's very first game, and we hope you'll enjoy it!</description>
+      <pubDate>Sat, 26 Dec 2026 23:29:18 GMT</pubDate>
+      <guid isPermaLink="false">7cb6fe878fff41a345f0a1c8d28d163c6ea80e4495589ec3d6d7368501e5cf11</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114770/911604a1b71c157570ce5581a6e57fbe6b4d0dc2/ss_911604a1b71c157570ce5581a6e57fbe6b4d0dc2.1920x1080.jpg?t=1798326830" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114770/911604a1b71c157570ce5581a6e57fbe6b4d0dc2/ss_911604a1b71c157570ce5581a6e57fbe6b4d0dc2.1920x1080.jpg?t=1798326830" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3114770/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114770/911604a1b71c157570ce5581a6e57fbe6b4d0dc2/ss_911604a1b71c157570ce5581a6e57fbe6b4d0dc2.1920x1080.jpg?t=1798326830"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Black Hat is an arcade-style hacking simulator where you&amp;#x27;ll discover the basics of computing through an immersive story. This is our studio&amp;#x27;s very first game, and we hope you&amp;#x27;ll enjoy it!&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Into the Bear's Cage</title>
       <link>https://store.steampowered.com/app/5883270/</link>
       <description>Chase real-physics supercells across 18 states of Tornado Alley. Read the forecast, pick your target and drive into storms that form, split, merge and drop tornadoes. No dice, no scripts. Just weather. Build a storm-chasing career one season at a time.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851480/7cdfe32691d3d779d690cca49767dfa475c997e0/ss_7cdfe32691d3d779d690cca49767dfa475c997e0.1920x1080.jpg?t=1797948538" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851480/7cdfe32691d3d779d690cca49767dfa475c997e0/ss_7cdfe32691d3d779d690cca49767dfa475c997e0.1920x1080.jpg?t=1797948538" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5851480/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851480/7cdfe32691d3d779d690cca49767dfa475c997e0/ss_7cdfe32691d3d779d690cca49767dfa475c997e0.1920x1080.jpg?t=1797948538"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Use limited resources to try to acquire more equipment, and then continuously explore the scene to survive.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】National Collegiate Wrestling Championships</title>
-      <link>https://store.steampowered.com/app/5745820/</link>
-      <description>Step onto the mat. Every shot, tie-up, turn and pin is real wrestling. National Collegiate Wrestling Championships is a wrestling simulation built around one idea: the technique must be right. Over four hundred paired techniques, Men's and women's divisions. Folkstyle, freestyle and Greco-Roman.</description>
-      <pubDate>Tue, 22 Dec 2026 14:22:53 GMT</pubDate>
-      <guid isPermaLink="false">1b7388b47d79c4e1102f5ba490034b8208975ce3918b3b14bd92b3166150dbc1</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745820/fd6ea95eb8c847a10d0a7c819e112fa9fb647d28/ss_fd6ea95eb8c847a10d0a7c819e112fa9fb647d28.1920x1080.jpg?t=1797947477" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745820/fd6ea95eb8c847a10d0a7c819e112fa9fb647d28/ss_fd6ea95eb8c847a10d0a7c819e112fa9fb647d28.1920x1080.jpg?t=1797947477" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5745820/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745820/fd6ea95eb8c847a10d0a7c819e112fa9fb647d28/ss_fd6ea95eb8c847a10d0a7c819e112fa9fb647d28.1920x1080.jpg?t=1797947477"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Step onto the mat. Every shot, tie-up, turn and pin is real wrestling. National Collegiate Wrestling Championships is a wrestling simulation built around one idea: the technique must be right. Over four hundred paired techniques, Men&amp;#x27;s and women&amp;#x27;s divisions. Folkstyle, freestyle and Greco-Roman.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
