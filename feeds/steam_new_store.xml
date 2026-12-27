@@ -6,6 +6,26 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Z-Runner</title>
+      <link>https://store.steampowered.com/app/5938710/</link>
+      <description>Z-Runner is a fast side-scrolling action platformer set high above a neon city. Fight through swarms of enemies, stock up at rest areas, and take down the boss to reach the next level. Every level is longer than the last. How far can you get?</description>
+      <pubDate>Sun, 27 Dec 2026 15:17:36 GMT</pubDate>
+      <guid isPermaLink="false">7071276b2190de9cbea5d2a99cfd3bd054d0686dda4a824110e9a23501440274</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5938710/82b5df17636f60139ac3217e647edd60e7522ea8/ss_82b5df17636f60139ac3217e647edd60e7522ea8.1920x1080.jpg?t=1798384346" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5938710/82b5df17636f60139ac3217e647edd60e7522ea8/ss_82b5df17636f60139ac3217e647edd60e7522ea8.1920x1080.jpg?t=1798384346" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5938710/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5938710/82b5df17636f60139ac3217e647edd60e7522ea8/ss_82b5df17636f60139ac3217e647edd60e7522ea8.1920x1080.jpg?t=1798384346"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Z-Runner is a fast side-scrolling action platformer set high above a neon city. Fight through swarms of enemies, stock up at rest areas, and take down the boss to reach the next level. Every level is longer than the last. How far can you get?&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【新規公開】Receipt Reconciliation</title>
+      <link>https://store.steampowered.com/app/5732110/</link>
+      <description>In the back booth of a small diner on the highway, post half a year of receipts one by one into the books, in a game of about an hour. Pick the account from the choices and paste each slip in the binder. If you keep putting off your real receipts, why not start with a game? (Japanese only.)</description>
+      <pubDate>Sun, 27 Dec 2026 15:17:36 GMT</pubDate>
+      <guid isPermaLink="false">320f51c439e06b6d4352e91ef47778c3e05ef6d2e3b862e5f68f850407eab788</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732110/a15638f4d756e72b843ac2697d12ce96ea74235d/ss_a15638f4d756e72b843ac2697d12ce96ea74235d.1920x1080.jpg?t=1798383616" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732110/a15638f4d756e72b843ac2697d12ce96ea74235d/ss_a15638f4d756e72b843ac2697d12ce96ea74235d.1920x1080.jpg?t=1798383616" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5732110/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732110/a15638f4d756e72b843ac2697d12ce96ea74235d/ss_a15638f4d756e72b843ac2697d12ce96ea74235d.1920x1080.jpg?t=1798383616"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;In the back booth of a small diner on the highway, post half a year of receipts one by one into the books, in a game of about an hour. Pick the account from the choices and paste each slip in the binder. If you keep putting off your real receipts, why not start with a game? (Japanese only.)&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】A Thousand Dungeons</title>
       <link>https://store.steampowered.com/app/5891490/</link>
       <description>Run a guild of adventurers. Hire them, equip them, send them on quests and hope they make it back with the loot. An incremental game that starts with one little dungeon and ends with a whole screen full.</description>
@@ -9984,26 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870410/0ee4efc7452a56fbc5b0318ed6ba907a555f12f4/ss_0ee4efc7452a56fbc5b0318ed6ba907a555f12f4.1920x1080.jpg?t=1797974646" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870410/0ee4efc7452a56fbc5b0318ed6ba907a555f12f4/ss_0ee4efc7452a56fbc5b0318ed6ba907a555f12f4.1920x1080.jpg?t=1797974646" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5870410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870410/0ee4efc7452a56fbc5b0318ed6ba907a555f12f4/ss_0ee4efc7452a56fbc5b0318ed6ba907a555f12f4.1920x1080.jpg?t=1797974646"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Rebuild Athens in a city-building strategy game set in ancient Greece. Train citizens in 29 professions, manage supply chains and trade with rival city-states. Restore the Acropolis and lead your hoplites into battle to defend your city.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Octomancy</title>
-      <link>https://store.steampowered.com/app/5864340/</link>
-      <description>A third-person arena roguelite of eight mages and eight elements. Weave fire, ice, void, lightning and more into 28 spell fusions, survive endless waves, topple colossal bosses, and grow stronger with every run.</description>
-      <pubDate>Tue, 22 Dec 2026 21:27:48 GMT</pubDate>
-      <guid isPermaLink="false">91c19bc52eab34fca62e36e894a3209f4934fc9d4fd90a14f30c6c78aafd6cc7</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864340/fbcf465536e3d47ce5f52117568fc8d241deff85/ss_fbcf465536e3d47ce5f52117568fc8d241deff85.1920x1080.jpg?t=1797974154" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864340/fbcf465536e3d47ce5f52117568fc8d241deff85/ss_fbcf465536e3d47ce5f52117568fc8d241deff85.1920x1080.jpg?t=1797974154" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5864340/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864340/fbcf465536e3d47ce5f52117568fc8d241deff85/ss_fbcf465536e3d47ce5f52117568fc8d241deff85.1920x1080.jpg?t=1797974154"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A third-person arena roguelite of eight mages and eight elements. Weave fire, ice, void, lightning and more into 28 spell fusions, survive endless waves, topple colossal bosses, and grow stronger with every run.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】My Cozy Animal Camp</title>
-      <link>https://store.steampowered.com/app/5856740/</link>
-      <description>Turn a little corner of your desktop into a cozy animal campsite. Watch your furry friends nap, fish, and gather by the fire while you work or relax. Share treats, decorate camp, unlock new friends, and collect little memories of your time together.</description>
-      <pubDate>Tue, 22 Dec 2026 21:27:48 GMT</pubDate>
-      <guid isPermaLink="false">c765a7bb2ae61cdfe5b5081268074142568ce5b1ef7037de701bb3349cf07061</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5856740/95ae369acdbdca552605925a258e6d07489bcb93/ss_95ae369acdbdca552605925a258e6d07489bcb93.1920x1080.jpg?t=1797973596" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5856740/95ae369acdbdca552605925a258e6d07489bcb93/ss_95ae369acdbdca552605925a258e6d07489bcb93.1920x1080.jpg?t=1797973596" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5856740/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5856740/95ae369acdbdca552605925a258e6d07489bcb93/ss_95ae369acdbdca552605925a258e6d07489bcb93.1920x1080.jpg?t=1797973596"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Turn a little corner of your desktop into a cozy animal campsite. Watch your furry friends nap, fish, and gather by the fire while you work or relax. Share treats, decorate camp, unlock new friends, and collect little memories of your time together.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
