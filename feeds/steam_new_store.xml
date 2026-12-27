@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Anime Pixel Legends</title>
+      <link>https://store.steampowered.com/app/5854670/</link>
+      <description>Summon a squad of pixel anime heroes and watch them clash with endless enemy waves. Build your dream team, forge legendary gear and push deeper into Infinite Mode in this relaxing auto-battler RPG.</description>
+      <pubDate>Sun, 27 Dec 2026 16:54:59 GMT</pubDate>
+      <guid isPermaLink="false">82f52b2e6c08a23c5911fda72b16efba5168bffb4929d2cc583ea71349a6e307</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5854670/aec3ea383623cc8bc1072abaea4a50065a274bb7/ss_aec3ea383623cc8bc1072abaea4a50065a274bb7.1920x1080.jpg?t=1798390465" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5854670/aec3ea383623cc8bc1072abaea4a50065a274bb7/ss_aec3ea383623cc8bc1072abaea4a50065a274bb7.1920x1080.jpg?t=1798390465" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5854670/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5854670/aec3ea383623cc8bc1072abaea4a50065a274bb7/ss_aec3ea383623cc8bc1072abaea4a50065a274bb7.1920x1080.jpg?t=1798390465"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Summon a squad of pixel anime heroes and watch them clash with endless enemy waves. Build your dream team, forge legendary gear and push deeper into Infinite Mode in this relaxing auto-battler RPG.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Panzer Polka</title>
       <link>https://store.steampowered.com/app/5873670/</link>
       <description>Fast, lighthearted arcade tank combat for up to 16 players or bots. Pick Light, Heavy, or Siege, upgrade between rounds, and battle across 5 procedural terrain types, from snowstorms to low-gravity moon craters in 4 game modes, online, on LAN, or solo.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294930/6c864b73ed4db3fdb063b5e310328c02aba4e670/ss_6c864b73ed4db3fdb063b5e310328c02aba4e670.1920x1080.jpg?t=1797979737" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294930/6c864b73ed4db3fdb063b5e310328c02aba4e670/ss_6c864b73ed4db3fdb063b5e310328c02aba4e670.1920x1080.jpg?t=1797979737" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5294930/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294930/6c864b73ed4db3fdb063b5e310328c02aba4e670/ss_6c864b73ed4db3fdb063b5e310328c02aba4e670.1920x1080.jpg?t=1797979737"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Check-in is easy. Reaching your room is not. Race down a hotel corridor toward Room 647 and spot every anomaly along the way. Miss a single one and you&amp;#x27;re back at the start. Spot what&amp;#x27;s not right, or stay the night.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Text Bob</title>
-      <link>https://store.steampowered.com/app/4858360/</link>
-      <description>A first-person psychological horror game where you chat with an AI named Bob, make choices that shape his behavior, and fight for your life... because Bob does not understand boundaries.</description>
-      <pubDate>Tue, 22 Dec 2026 22:52:34 GMT</pubDate>
-      <guid isPermaLink="false">617d10a1fecd125d98d148e18c4184b055780fed0b86a19ac7f48b4bd95628ad</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858360/edb89987779c874b32dd922ed69785f735d7242f/ss_edb89987779c874b32dd922ed69785f735d7242f.1920x1080.jpg?t=1797979105" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858360/edb89987779c874b32dd922ed69785f735d7242f/ss_edb89987779c874b32dd922ed69785f735d7242f.1920x1080.jpg?t=1797979105" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4858360/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858360/edb89987779c874b32dd922ed69785f735d7242f/ss_edb89987779c874b32dd922ed69785f735d7242f.1920x1080.jpg?t=1797979105"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A first-person psychological horror game where you chat with an AI named Bob, make choices that shape his behavior, and fight for your life... because Bob does not understand boundaries.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
