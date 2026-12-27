@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Pianomania</title>
+      <link>https://store.steampowered.com/app/5151270/</link>
+      <description>Pianomania is a competitive piano rhythm game. You play on a real piano, and get scored on pitch, timing and dynamics. Race another player's recorded performance side by side to climb the global leaderboards, or leisurely enjoy a world-class practice mode. BYOP (Bring Your Own Piano) :)</description>
+      <pubDate>Sun, 27 Dec 2026 22:12:54 GMT</pubDate>
+      <guid isPermaLink="false">2e7640c5484bc53ce5e266a319fbefeaeffaea13ecc3a38d35949558bc07d33f</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151270/ce2e196c6a074baf34f97f92e3a5d3fa7828707d/ss_ce2e196c6a074baf34f97f92e3a5d3fa7828707d.1920x1080.jpg?t=1798408818" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151270/ce2e196c6a074baf34f97f92e3a5d3fa7828707d/ss_ce2e196c6a074baf34f97f92e3a5d3fa7828707d.1920x1080.jpg?t=1798408818" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5151270/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151270/ce2e196c6a074baf34f97f92e3a5d3fa7828707d/ss_ce2e196c6a074baf34f97f92e3a5d3fa7828707d.1920x1080.jpg?t=1798408818"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Pianomania is a competitive piano rhythm game. You play on a real piano, and get scored on pitch, timing and dynamics. Race another player&amp;#x27;s recorded performance side by side to climb the global leaderboards, or leisurely enjoy a world-class practice mode. BYOP (Bring Your Own Piano) :)&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】You will be ERAZED</title>
       <link>https://store.steampowered.com/app/5873740/</link>
       <description>Your drawing. Your powers. Your chaos. A massive tank or a lightning-fast stick figure? More ink means more HP but less speed. Combine weapons, abilities, and elemental powers in explosive 2D arena battles with up to eight players. Every brushstroke counts!</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1006200/ada586e2291a02bf2b90fc78fb920e87a69d550a/ss_ada586e2291a02bf2b90fc78fb920e87a69d550a.1920x1080.jpg?t=1797992107" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1006200/ada586e2291a02bf2b90fc78fb920e87a69d550a/ss_ada586e2291a02bf2b90fc78fb920e87a69d550a.1920x1080.jpg?t=1797992107" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/1006200/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1006200/ada586e2291a02bf2b90fc78fb920e87a69d550a/ss_ada586e2291a02bf2b90fc78fb920e87a69d550a.1920x1080.jpg?t=1797992107"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The Foundation gave you a freight yard full of crates of anomalies nobody has even named yet. Dig down. Learn what they need. Keep the local county quiet. How you keep the lights on is your business, until O5 makes it theirs.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Capitalists 'n' Commies - Tower Defense</title>
-      <link>https://store.steampowered.com/app/5880410/</link>
-      <description>Hold the line against a century of communist armies, from Lenin's armoured car to Kim's missile parades. A satirical tower defense with 100 missions, 35 giant dictator bosses, era-hopping turrets and gloriously over-the-top destruction.</description>
-      <pubDate>Wed, 23 Dec 2026 01:47:52 GMT</pubDate>
-      <guid isPermaLink="false">df3689e08ba1efa88e9f6eb62cd161c138f2e33c8b74394bd6c31c9b75b43e05</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5880410/043651f1a13f13594c76e9b3e1f5e666571737dd/ss_043651f1a13f13594c76e9b3e1f5e666571737dd.1920x1080.jpg?t=1797989993" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5880410/043651f1a13f13594c76e9b3e1f5e666571737dd/ss_043651f1a13f13594c76e9b3e1f5e666571737dd.1920x1080.jpg?t=1797989993" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5880410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5880410/043651f1a13f13594c76e9b3e1f5e666571737dd/ss_043651f1a13f13594c76e9b3e1f5e666571737dd.1920x1080.jpg?t=1797989993"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Hold the line against a century of communist armies, from Lenin&amp;#x27;s armoured car to Kim&amp;#x27;s missile parades. A satirical tower defense with 100 missions, 35 giant dictator bosses, era-hopping turrets and gloriously over-the-top destruction.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
