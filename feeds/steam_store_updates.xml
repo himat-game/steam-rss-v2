@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Blind Arcana</title>
+      <link>https://store.steampowered.com/app/5781800/</link>
+      <description>Q1 2027 → 26 Jan, 2027</description>
+      <pubDate>Sun, 27 Dec 2026 04:17:32 GMT</pubDate>
+      <guid isPermaLink="false">a9ff97d64472fefa3b23cd04292e5172e414b3cbed88615b9669f753f1a800b0</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781800/bfed477a07b24be91c3fae1965c59d088254dde5/ss_bfed477a07b24be91c3fae1965c59d088254dde5.1920x1080.jpg?t=1798344678" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781800/bfed477a07b24be91c3fae1965c59d088254dde5/ss_bfed477a07b24be91c3fae1965c59d088254dde5.1920x1080.jpg?t=1798344678" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5781800/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781800/bfed477a07b24be91c3fae1965c59d088254dde5/ss_bfed477a07b24be91c3fae1965c59d088254dde5.1920x1080.jpg?t=1798344678"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q1 2027 → 26 Jan, 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Lunarift</title>
       <link>https://store.steampowered.com/app/3669980/</link>
       <description>2027 → Coming soon</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488390/2ed985fb7583c34b65d6b01725bf239cc4147d7f/ss_2ed985fb7583c34b65d6b01725bf239cc4147d7f.1920x1080.jpg?t=1797858025" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488390/2ed985fb7583c34b65d6b01725bf239cc4147d7f/ss_2ed985fb7583c34b65d6b01725bf239cc4147d7f.1920x1080.jpg?t=1797858025" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3488390/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488390/2ed985fb7583c34b65d6b01725bf239cc4147d7f/ss_2ed985fb7583c34b65d6b01725bf239cc4147d7f.1920x1080.jpg?t=1797858025"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Handjob Simulator</title>
-      <link>https://store.steampowered.com/app/5774520/</link>
-      <description>正式発売</description>
-      <pubDate>Fri, 25 Dec 2026 09:16:46 GMT</pubDate>
-      <guid isPermaLink="false">149405e8f88298f0f2c10cf0bdd58d6e4e1af32117b55018be73022b262d7bf9</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774520/ca5ecaa4a0393011644d9944b52824bb474f924c/ss_ca5ecaa4a0393011644d9944b52824bb474f924c.1920x1080.jpg?t=1798189160" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774520/ca5ecaa4a0393011644d9944b52824bb474f924c/ss_ca5ecaa4a0393011644d9944b52824bb474f924c.1920x1080.jpg?t=1798189160" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5774520/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774520/ca5ecaa4a0393011644d9944b52824bb474f924c/ss_ca5ecaa4a0393011644d9944b52824bb474f924c.1920x1080.jpg?t=1798189160"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
