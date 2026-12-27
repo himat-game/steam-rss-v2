@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Warehouse Sorter</title>
+      <link>https://store.steampowered.com/app/5887300/</link>
+      <description>Pull the lever and parcels rain from the ceiling. Grab, throw, and sort them into the matching inlets in this first-person 3D warehouse game. No time limits, no fines, no quotas. Earn money, upgrade your gear, and aim for the premium gloves. Co-op for up to 4 players.</description>
+      <pubDate>Sun, 27 Dec 2026 00:52:33 GMT</pubDate>
+      <guid isPermaLink="false">73b17d119a67057857af18679b41aac9654f7e0d159468d5bd2826b901a666cd</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5887300/80b69274f10e3f421d9f8ba65c7dcae84b4658ea/ss_80b69274f10e3f421d9f8ba65c7dcae84b4658ea.1920x1080.jpg?t=1798332739" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5887300/80b69274f10e3f421d9f8ba65c7dcae84b4658ea/ss_80b69274f10e3f421d9f8ba65c7dcae84b4658ea.1920x1080.jpg?t=1798332739" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5887300/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5887300/80b69274f10e3f421d9f8ba65c7dcae84b4658ea/ss_80b69274f10e3f421d9f8ba65c7dcae84b4658ea.1920x1080.jpg?t=1798332739"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Pull the lever and parcels rain from the ceiling. Grab, throw, and sort them into the matching inlets in this first-person 3D warehouse game. No time limits, no fines, no quotas. Earn money, upgrade your gear, and aim for the premium gloves. Co-op for up to 4 players.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Black Hat</title>
       <link>https://store.steampowered.com/app/3114770/</link>
       <description>Black Hat is an arcade-style hacking simulator where you'll discover the basics of computing through an immersive story. This is our studio's very first game, and we hope you'll enjoy it!</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5878520/148236f311769fd2624bff613db354e95a9255e7/ss_148236f311769fd2624bff613db354e95a9255e7.1920x1080.jpg?t=1797948400" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5878520/148236f311769fd2624bff613db354e95a9255e7/ss_148236f311769fd2624bff613db354e95a9255e7.1920x1080.jpg?t=1797948400" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5878520/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5878520/148236f311769fd2624bff613db354e95a9255e7/ss_148236f311769fd2624bff613db354e95a9255e7.1920x1080.jpg?t=1797948400"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Turn a run-down island airstrip into a bustling regional airport in this first-person simulator. Renovate the terminal, stamp boarding passes, and refuel planes yourself. Hire a crew as you grow, and keep an eye out for crabs on the runway.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Escape from Sandkov</title>
-      <link>https://store.steampowered.com/app/5851480/</link>
-      <description>Use limited resources to try to acquire more equipment, and then continuously explore the scene to survive.</description>
-      <pubDate>Tue, 22 Dec 2026 14:22:53 GMT</pubDate>
-      <guid isPermaLink="false">b697c89373f811044efb7d9495be1d21929c846280096caef1f37a4badd48399</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851480/7cdfe32691d3d779d690cca49767dfa475c997e0/ss_7cdfe32691d3d779d690cca49767dfa475c997e0.1920x1080.jpg?t=1797948538" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851480/7cdfe32691d3d779d690cca49767dfa475c997e0/ss_7cdfe32691d3d779d690cca49767dfa475c997e0.1920x1080.jpg?t=1797948538" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5851480/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851480/7cdfe32691d3d779d690cca49767dfa475c997e0/ss_7cdfe32691d3d779d690cca49767dfa475c997e0.1920x1080.jpg?t=1797948538"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Use limited resources to try to acquire more equipment, and then continuously explore the scene to survive.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
