@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Tidewright</title>
+      <link>https://store.steampowered.com/app/4841800/</link>
+      <description>Sail a tiny lantern boat across a drowned archipelago and relight its lighthouses one by one. A cozy, combat-free exploration RPG about helping lonely islanders, building a floating workshop, and starting over.</description>
+      <pubDate>Sun, 27 Dec 2026 21:17:31 GMT</pubDate>
+      <guid isPermaLink="false">62e1466550612ddcb4666cce1ddda304ff47d42bffbd8727cc092805f1bfd547</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841800/8fc0c363699fd0fde7f26a42e5c9bdcd08b733c4/ss_8fc0c363699fd0fde7f26a42e5c9bdcd08b733c4.1920x1080.jpg?t=1798406154" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841800/8fc0c363699fd0fde7f26a42e5c9bdcd08b733c4/ss_8fc0c363699fd0fde7f26a42e5c9bdcd08b733c4.1920x1080.jpg?t=1798406154" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4841800/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841800/8fc0c363699fd0fde7f26a42e5c9bdcd08b733c4/ss_8fc0c363699fd0fde7f26a42e5c9bdcd08b733c4.1920x1080.jpg?t=1798406154"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sail a tiny lantern boat across a drowned archipelago and relight its lighthouses one by one. A cozy, combat-free exploration RPG about helping lonely islanders, building a floating workshop, and starting over.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】CHECKMATE</title>
       <link>https://store.steampowered.com/app/5910910/</link>
       <description>Checkmate is a first-person chess duel where the loser gets shot. Even stalemate is a death sentence. Shackle your opponent’s queen, steal time from their clock, or turn a pawn into a trap. Play solo or challenge a friend online.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843750/f0fb159e97be21b1930b01ada561d8180f58143e/ss_f0fb159e97be21b1930b01ada561d8180f58143e.1920x1080.jpg?t=1797986287" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843750/f0fb159e97be21b1930b01ada561d8180f58143e/ss_f0fb159e97be21b1930b01ada561d8180f58143e.1920x1080.jpg?t=1797986287" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5843750/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843750/f0fb159e97be21b1930b01ada561d8180f58143e/ss_f0fb159e97be21b1930b01ada561d8180f58143e.1920x1080.jpg?t=1797986287"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Speak into your microphone and serve customers on the night shift at a Japanese convenience store. The customers and Ran, your senior at the next register, hear your voice and answer on the spot. A first-person customer-service game you play with your own voice, in Japanese.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】WHERE IZ IT?!</title>
-      <link>https://store.steampowered.com/app/5451270/</link>
-      <description>A 1-4 player co-op physics dumpster fire. The company's warehouse floor is all over the place but orders won't stop coming and zombies roam everywhere. Search for the right item among the mess and simply load it into the shipping box to get paid. Just be careful to stay alive.</description>
-      <pubDate>Wed, 23 Dec 2026 00:47:37 GMT</pubDate>
-      <guid isPermaLink="false">fa0d6e1d562121c2db1cd3e3d695e0d3729965279e8cbb272559d4671cb63de6</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451270/7cef04dbc95907bc462a68174f26d06d54fa1874/ss_7cef04dbc95907bc462a68174f26d06d54fa1874.1920x1080.jpg?t=1797985233" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451270/7cef04dbc95907bc462a68174f26d06d54fa1874/ss_7cef04dbc95907bc462a68174f26d06d54fa1874.1920x1080.jpg?t=1797985233" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5451270/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451270/7cef04dbc95907bc462a68174f26d06d54fa1874/ss_7cef04dbc95907bc462a68174f26d06d54fa1874.1920x1080.jpg?t=1797985233"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A 1-4 player co-op physics dumpster fire. The company&amp;#x27;s warehouse floor is all over the place but orders won&amp;#x27;t stop coming and zombies roam everywhere. Search for the right item among the mess and simply load it into the shipping box to get paid. Just be careful to stay alive.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
