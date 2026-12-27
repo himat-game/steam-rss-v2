@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Panzer Polka</title>
+      <link>https://store.steampowered.com/app/5873670/</link>
+      <description>Fast, lighthearted arcade tank combat for up to 16 players or bots. Pick Light, Heavy, or Siege, upgrade between rounds, and battle across 5 procedural terrain types, from snowstorms to low-gravity moon craters in 4 game modes, online, on LAN, or solo.</description>
+      <pubDate>Sun, 27 Dec 2026 16:47:34 GMT</pubDate>
+      <guid isPermaLink="false">90b9b221e3c1b83eedbae766ffb5b9ca36a9d281240b8dea77d65980605dd117</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5873670/0c7e83803f2f435f2d77f620e9709dd2b52cbaea/ss_0c7e83803f2f435f2d77f620e9709dd2b52cbaea.1920x1080.jpg?t=1798389489" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5873670/0c7e83803f2f435f2d77f620e9709dd2b52cbaea/ss_0c7e83803f2f435f2d77f620e9709dd2b52cbaea.1920x1080.jpg?t=1798389489" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5873670/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5873670/0c7e83803f2f435f2d77f620e9709dd2b52cbaea/ss_0c7e83803f2f435f2d77f620e9709dd2b52cbaea.1920x1080.jpg?t=1798389489"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Fast, lighthearted arcade tank combat for up to 16 players or bots. Pick Light, Heavy, or Siege, upgrade between rounds, and battle across 5 procedural terrain types, from snowstorms to low-gravity moon craters in 4 game modes, online, on LAN, or solo.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Voxelon</title>
       <link>https://store.steampowered.com/app/5907850/</link>
       <description>Voxelon is an open-world voxel sandbox RPG where you can choose from 69 playable races, build a town, craft spells and hunt dragons. Play solo or team up online to explore other dimensions full of monsters, bosses, artifacts, and surprises!</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858360/edb89987779c874b32dd922ed69785f735d7242f/ss_edb89987779c874b32dd922ed69785f735d7242f.1920x1080.jpg?t=1797979105" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858360/edb89987779c874b32dd922ed69785f735d7242f/ss_edb89987779c874b32dd922ed69785f735d7242f.1920x1080.jpg?t=1797979105" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4858360/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858360/edb89987779c874b32dd922ed69785f735d7242f/ss_edb89987779c874b32dd922ed69785f735d7242f.1920x1080.jpg?t=1797979105"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A first-person psychological horror game where you chat with an AI named Bob, make choices that shape his behavior, and fight for your life... because Bob does not understand boundaries.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Wuxia Civilization: The Jianghu</title>
-      <link>https://store.steampowered.com/app/5860940/</link>
-      <description>One turn, one year. Rebuild a fallen sect, lead a martial clan or take charge of a merchant guild in this single-player, turn-based strategy game. Train disciples, fight for mountain passes and decide who will inherit everything you built.</description>
-      <pubDate>Tue, 22 Dec 2026 22:26:49 GMT</pubDate>
-      <guid isPermaLink="false">06490b2fa4aa886bd290c248473c2b7b86c12fafa35684aed0de85208e3e954c</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860940/2a4196f5a6cd91bcd5950c22c26ec9333ba19628/ss_2a4196f5a6cd91bcd5950c22c26ec9333ba19628.1920x1080.jpg?t=1797978028" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860940/2a4196f5a6cd91bcd5950c22c26ec9333ba19628/ss_2a4196f5a6cd91bcd5950c22c26ec9333ba19628.1920x1080.jpg?t=1797978028" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5860940/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860940/2a4196f5a6cd91bcd5950c22c26ec9333ba19628/ss_2a4196f5a6cd91bcd5950c22c26ec9333ba19628.1920x1080.jpg?t=1797978028"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;One turn, one year. Rebuild a fallen sect, lead a martial clan or take charge of a merchant guild in this single-player, turn-based strategy game. Train disciples, fight for mountain passes and decide who will inherit everything you built.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
