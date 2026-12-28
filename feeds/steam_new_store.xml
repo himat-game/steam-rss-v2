@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】DeminingRobot</title>
+      <link>https://store.steampowered.com/app/5765520/</link>
+      <description>DeminingRobot blends minesweeper deduction and survival building. Reveal tiles from the safe area's edge, dodge mines by logic, clock in before time runs out. Gather, build, survive 9 regions.</description>
+      <pubDate>Mon, 28 Dec 2026 12:42:38 GMT</pubDate>
+      <guid isPermaLink="false">159028256f7990b70f728d768a260b1bb4495b2cb1d0bc6705342af704de188b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765520/eb4965cb9154618cac4f49637e85905949fd14cb/ss_eb4965cb9154618cac4f49637e85905949fd14cb.1920x1080.jpg?t=1798461130" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765520/eb4965cb9154618cac4f49637e85905949fd14cb/ss_eb4965cb9154618cac4f49637e85905949fd14cb.1920x1080.jpg?t=1798461130" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5765520/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765520/eb4965cb9154618cac4f49637e85905949fd14cb/ss_eb4965cb9154618cac4f49637e85905949fd14cb.1920x1080.jpg?t=1798461130"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;DeminingRobot blends minesweeper deduction and survival building. Reveal tiles from the safe area&amp;#x27;s edge, dodge mines by logic, clock in before time runs out. Gather, build, survive 9 regions.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Type for your waifu</title>
       <link>https://store.steampowered.com/app/5624020/</link>
       <description>An animated waifu settles on your screen and never leaves your side. She types along with you in every app, lives her life next to you, and more girls await in a lootbox every hour.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3944710/6f645633ec42aaf0c26f424c09bb5c8913bf6a6a/ss_6f645633ec42aaf0c26f424c09bb5c8913bf6a6a.1920x1080.jpg?t=1798020735" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3944710/6f645633ec42aaf0c26f424c09bb5c8913bf6a6a/ss_6f645633ec42aaf0c26f424c09bb5c8913bf6a6a.1920x1080.jpg?t=1798020735" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3944710/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3944710/6f645633ec42aaf0c26f424c09bb5c8913bf6a6a/ss_6f645633ec42aaf0c26f424c09bb5c8913bf6a6a.1920x1080.jpg?t=1798020735"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Words of the Manor is a 3D roguelike scrabble and crossword inspired dungeon crawler word search, turn-based game. A 3D RPG spin to the classic game Bookworm Adventures where you create words from a set of letters.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Football Tower Defense</title>
-      <link>https://store.steampowered.com/app/5818730/</link>
-      <description>Craft a maze of towers to stop waves of football players from scoring in your goal. Over 60 unique enemies take the field and try to dribble the ball past your towers. If one falls, another one takes the ball. Features a full, handcrafted campaign, an Endless mode, Battle mode and more!</description>
-      <pubDate>Wed, 23 Dec 2026 09:46:15 GMT</pubDate>
-      <guid isPermaLink="false">23004c08132c800eb8e4b85743a16dbb645591b109fb3627aa7ed5c347178d28</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818730/04983a299a777aa7bd8a0546dac948a89aa81b95/ss_04983a299a777aa7bd8a0546dac948a89aa81b95.1920x1080.jpg?t=1798018383" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818730/04983a299a777aa7bd8a0546dac948a89aa81b95/ss_04983a299a777aa7bd8a0546dac948a89aa81b95.1920x1080.jpg?t=1798018383" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5818730/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818730/04983a299a777aa7bd8a0546dac948a89aa81b95/ss_04983a299a777aa7bd8a0546dac948a89aa81b95.1920x1080.jpg?t=1798018383"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Craft a maze of towers to stop waves of football players from scoring in your goal. Over 60 unique enemies take the field and try to dribble the ball past your towers. If one falls, another one takes the ball. Features a full, handcrafted campaign, an Endless mode, Battle mode and more!&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
