@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Race Wars</title>
+      <link>https://store.steampowered.com/app/5838500/</link>
+      <description>An infinitely replayable multiplayer and single player tug-of-war. Defend against waves of enemy troops, upgrade your army and destroy the enemy's core before they destroy yours. Race Wars is a game of tactics, cowork, and prediction. Play as 1-4 players.</description>
+      <pubDate>Mon, 28 Dec 2026 01:27:07 GMT</pubDate>
+      <guid isPermaLink="false">b58edad726b46e00c752d9f2a910e007d6f9a6a794c67fd35a28653bc8941064</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838500/ea48d408d2896593c961221fce70579febf9172e/ss_ea48d408d2896593c961221fce70579febf9172e.1920x1080.jpg?t=1798420520" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838500/ea48d408d2896593c961221fce70579febf9172e/ss_ea48d408d2896593c961221fce70579febf9172e.1920x1080.jpg?t=1798420520" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5838500/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838500/ea48d408d2896593c961221fce70579febf9172e/ss_ea48d408d2896593c961221fce70579febf9172e.1920x1080.jpg?t=1798420520"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;An infinitely replayable multiplayer and single player tug-of-war. Defend against waves of enemy troops, upgrade your army and destroy the enemy&amp;#x27;s core before they destroy yours. Race Wars is a game of tactics, cowork, and prediction. Play as 1-4 players.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Shotcaller: MOBA Manager</title>
       <link>https://store.steampowered.com/app/5864660/</link>
       <description>Manage a pro MOBA team to the world title. Every hero has abilities and items, and every match plays out as a real fight on the map. Your players make their own calls, from ganks to teamfight engages. Shape your win condition through the draft and game plan, and win matches that follow no script.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110390/6809197b354e432fd1b07caafd181bfbfbe95aa2/ss_6809197b354e432fd1b07caafd181bfbfbe95aa2.1920x1080.jpg?t=1797997736" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110390/6809197b354e432fd1b07caafd181bfbfbe95aa2/ss_6809197b354e432fd1b07caafd181bfbfbe95aa2.1920x1080.jpg?t=1797997736" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5110390/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110390/6809197b354e432fd1b07caafd181bfbfbe95aa2/ss_6809197b354e432fd1b07caafd181bfbfbe95aa2.1920x1080.jpg?t=1797997736"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;CBRNEPI is a top-down tactical action-horror shooter where you face known and unknown threats in intense procedurally generated CQB operations. Deploy alone or assemble an online team of up to 5 players.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Flavor on The Wind</title>
-      <link>https://store.steampowered.com/app/4449940/</link>
-      <description>Explore Flavor on the Wind, a realm of legends and beasts. Play as a chef blessed by a Dragon God, turning dishes into strength. Traverse the Nine Provinces, mastering Chinese cooking and battling spirits in an epic quest for the &amp;quot;wind of food.&amp;quot;</description>
-      <pubDate>Wed, 23 Dec 2026 04:17:40 GMT</pubDate>
-      <guid isPermaLink="false">62adf51d38d22567ef795279eace1389b6cfe4175d345496990afc69335cc182</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4449940/7dc73c02e26304eca5621f72f44073c5f7d46e10/ss_7dc73c02e26304eca5621f72f44073c5f7d46e10.1920x1080.jpg?t=1797998146" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4449940/7dc73c02e26304eca5621f72f44073c5f7d46e10/ss_7dc73c02e26304eca5621f72f44073c5f7d46e10.1920x1080.jpg?t=1797998146" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4449940/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4449940/7dc73c02e26304eca5621f72f44073c5f7d46e10/ss_7dc73c02e26304eca5621f72f44073c5f7d46e10.1920x1080.jpg?t=1797998146"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Explore Flavor on the Wind, a realm of legends and beasts. Play as a chef blessed by a Dragon God, turning dishes into strength. Traverse the Nine Provinces, mastering Chinese cooking and battling spirits in an epic quest for the &amp;amp;quot;wind of food.&amp;amp;quot;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>

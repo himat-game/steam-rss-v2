@@ -6,6 +6,36 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【日本語対応追加】One More Tank</title>
+      <link>https://store.steampowered.com/app/5560790/</link>
+      <description>日本語対応が追加されました</description>
+      <pubDate>Mon, 28 Dec 2026 01:27:07 GMT</pubDate>
+      <guid isPermaLink="false">f1ee88c924d5ecfaeca34ef97f15934d74f2ae9a55d0267e7d8a2d5650cf93a9</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560790/380f4179b07d9b1e7208b1c477c3b1a3ba9045f1/ss_380f4179b07d9b1e7208b1c477c3b1a3ba9045f1.1920x1080.jpg?t=1798420398" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560790/380f4179b07d9b1e7208b1c477c3b1a3ba9045f1/ss_380f4179b07d9b1e7208b1c477c3b1a3ba9045f1.1920x1080.jpg?t=1798420398" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5560790/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560790/380f4179b07d9b1e7208b1c477c3b1a3ba9045f1/ss_380f4179b07d9b1e7208b1c477c3b1a3ba9045f1.1920x1080.jpg?t=1798420398"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日変更】Twisty Infinity</title>
+      <link>https://store.steampowered.com/app/5884960/</link>
+      <description>2027 → Coming soon</description>
+      <pubDate>Mon, 28 Dec 2026 01:27:07 GMT</pubDate>
+      <guid isPermaLink="false">8f62039a9b43741d87288b4096b87c52996e5a068169f7909714e7af55101b6b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5884960/20760ce7a97e82c636071e6771522d95dd416be1/ss_20760ce7a97e82c636071e6771522d95dd416be1.1920x1080.jpg?t=1798420672" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5884960/20760ce7a97e82c636071e6771522d95dd416be1/ss_20760ce7a97e82c636071e6771522d95dd416be1.1920x1080.jpg?t=1798420672" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5884960/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5884960/20760ce7a97e82c636071e6771522d95dd416be1/ss_20760ce7a97e82c636071e6771522d95dd416be1.1920x1080.jpg?t=1798420672"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;2027 → Coming soon&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【発売日決定】BRAVE CALL</title>
+      <link>https://store.steampowered.com/app/5553380/</link>
+      <description>Coming soon → January 2027</description>
+      <pubDate>Mon, 28 Dec 2026 01:27:07 GMT</pubDate>
+      <guid isPermaLink="false">58332ef0dfe9134e60ade35b2c6c0b83de693ff62e41c005b15d173dfc0b8be3</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553380/1c73dd2363f522c9d25db87d7236a8d21492bfb6/ss_1c73dd2363f522c9d25db87d7236a8d21492bfb6.1920x1080.jpg?t=1798420793" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553380/1c73dd2363f522c9d25db87d7236a8d21492bfb6/ss_1c73dd2363f522c9d25db87d7236a8d21492bfb6.1920x1080.jpg?t=1798420793" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5553380/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553380/1c73dd2363f522c9d25db87d7236a8d21492bfb6/ss_1c73dd2363f522c9d25db87d7236a8d21492bfb6.1920x1080.jpg?t=1798420793"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Coming soon → January 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Stickman Wars</title>
       <link>https://store.steampowered.com/app/5835400/</link>
       <description>30 Dec, 2026 → Coming soon</description>
@@ -4974,36 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598920/3c6801590444b3dbd0f1de19edf40bf12546634f/ss_3c6801590444b3dbd0f1de19edf40bf12546634f.1920x1080.jpg?t=1798250015" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598920/3c6801590444b3dbd0f1de19edf40bf12546634f/ss_3c6801590444b3dbd0f1de19edf40bf12546634f.1920x1080.jpg?t=1798250015" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4598920/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598920/3c6801590444b3dbd0f1de19edf40bf12546634f/ss_3c6801590444b3dbd0f1de19edf40bf12546634f.1920x1080.jpg?t=1798250015"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】Montamon</title>
-      <link>https://store.steampowered.com/app/5633730/</link>
-      <description>正式発売</description>
-      <pubDate>Sat, 26 Dec 2026 01:47:41 GMT</pubDate>
-      <guid isPermaLink="false">9f200f8da1773282f83c3147aee96a03bff707fcd0f659a26eebe043997757c9</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633730/e4c877c28198b45ac16ecea67a1959451b5b364a/ss_e4c877c28198b45ac16ecea67a1959451b5b364a.1920x1080.jpg?t=1798249005" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633730/e4c877c28198b45ac16ecea67a1959451b5b364a/ss_e4c877c28198b45ac16ecea67a1959451b5b364a.1920x1080.jpg?t=1798249005" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5633730/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633730/e4c877c28198b45ac16ecea67a1959451b5b364a/ss_e4c877c28198b45ac16ecea67a1959451b5b364a.1920x1080.jpg?t=1798249005"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本語対応追加】Project Kepler: Delivery Included!</title>
-      <link>https://store.steampowered.com/app/3603680/</link>
-      <description>日本語対応が追加されました</description>
-      <pubDate>Sat, 26 Dec 2026 01:47:41 GMT</pubDate>
-      <guid isPermaLink="false">f6e86f0cdf10061fc872f8145a513214d493274dd3e1b2fba0163cc8dd8557b4</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3603680/9eed096042af96e9f8a5bb116297a6b97de4a5d3/ss_9eed096042af96e9f8a5bb116297a6b97de4a5d3.1920x1080.jpg?t=1798249219" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3603680/9eed096042af96e9f8a5bb116297a6b97de4a5d3/ss_9eed096042af96e9f8a5bb116297a6b97de4a5d3.1920x1080.jpg?t=1798249219" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3603680/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3603680/9eed096042af96e9f8a5bb116297a6b97de4a5d3/ss_9eed096042af96e9f8a5bb116297a6b97de4a5d3.1920x1080.jpg?t=1798249219"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日決定】Forest Post</title>
-      <link>https://store.steampowered.com/app/5894440/</link>
-      <description> → 12 Jan, 2027</description>
-      <pubDate>Sat, 26 Dec 2026 01:47:41 GMT</pubDate>
-      <guid isPermaLink="false">d0da7a4a0cdc2b2f54dc2e074f13fbfd7b085141a8bd351a48aa98027204948d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5894440/0ee459e52d71bde8b24b272b643040c8699b9ae1/ss_0ee459e52d71bde8b24b272b643040c8699b9ae1.1920x1080.jpg?t=1798249246" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5894440/0ee459e52d71bde8b24b272b643040c8699b9ae1/ss_0ee459e52d71bde8b24b272b643040c8699b9ae1.1920x1080.jpg?t=1798249246" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5894440/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5894440/0ee459e52d71bde8b24b272b643040c8699b9ae1/ss_0ee459e52d71bde8b24b272b643040c8699b9ae1.1920x1080.jpg?t=1798249246"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt; → 12 Jan, 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
