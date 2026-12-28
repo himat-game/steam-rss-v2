@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【正式発売】RETROPULSE Lunar</title>
+      <link>https://store.steampowered.com/app/5837260/</link>
+      <description>正式発売</description>
+      <pubDate>Mon, 28 Dec 2026 08:51:36 GMT</pubDate>
+      <guid isPermaLink="false">1fef5edc6c90cec0585446e3d348491c20f13449ded49d83c224b848d9f43248</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837260/7dce1e31f30f8b318981e7a158f079cfc37f9ea8/ss_7dce1e31f30f8b318981e7a158f079cfc37f9ea8.1920x1080.jpg?t=1798447365" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837260/7dce1e31f30f8b318981e7a158f079cfc37f9ea8/ss_7dce1e31f30f8b318981e7a158f079cfc37f9ea8.1920x1080.jpg?t=1798447365" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5837260/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837260/7dce1e31f30f8b318981e7a158f079cfc37f9ea8/ss_7dce1e31f30f8b318981e7a158f079cfc37f9ea8.1920x1080.jpg?t=1798447365"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Wooden Tower</title>
       <link>https://store.steampowered.com/app/5569480/</link>
       <description>January 2027 → March 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623400/cdd6c32b5846f2603541d4d2ead30f6ae7433641/ss_cdd6c32b5846f2603541d4d2ead30f6ae7433641.1920x1080.jpg?t=1798286859" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623400/cdd6c32b5846f2603541d4d2ead30f6ae7433641/ss_cdd6c32b5846f2603541d4d2ead30f6ae7433641.1920x1080.jpg?t=1798286859" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5623400/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623400/cdd6c32b5846f2603541d4d2ead30f6ae7433641/ss_cdd6c32b5846f2603541d4d2ead30f6ae7433641.1920x1080.jpg?t=1798286859"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本語対応追加】Theseus' Cycle</title>
-      <link>https://store.steampowered.com/app/4825220/</link>
-      <description>日本語対応が追加されました</description>
-      <pubDate>Sat, 26 Dec 2026 12:17:43 GMT</pubDate>
-      <guid isPermaLink="false">fd5ce2b904b5247a23f08c279a2f77fc2289604b6f486fc3775c6f48bfa6eb86</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/f1139d765eab0b49c234ba0aea630c4aace3d541/ss_f1139d765eab0b49c234ba0aea630c4aace3d541.1920x1080.jpg?t=1798287052" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/f1139d765eab0b49c234ba0aea630c4aace3d541/ss_f1139d765eab0b49c234ba0aea630c4aace3d541.1920x1080.jpg?t=1798287052" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4825220/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/f1139d765eab0b49c234ba0aea630c4aace3d541/ss_f1139d765eab0b49c234ba0aea630c4aace3d541.1920x1080.jpg?t=1798287052"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;日本語対応が追加されました&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
