@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Tidewell &amp; The Veil</title>
+      <link>https://store.steampowered.com/app/5716440/</link>
+      <description>Wash up in Tidewell, a cozy fishing town with a curse beneath it. Reel in 100 fish to the beat, out-fish eight rival anglers and face what rules the Veil below, alone or in online co-op.</description>
+      <pubDate>Mon, 28 Dec 2026 06:47:36 GMT</pubDate>
+      <guid isPermaLink="false">1d91455e2ecab6e531ce917e5c74ac76bb0ce1ca518b454ae25ea29b070dc892</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716440/dfc6afc6ca23da6f629fcad5bf75c30222ea50b6/ss_dfc6afc6ca23da6f629fcad5bf75c30222ea50b6.1920x1080.jpg?t=1798440424" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716440/dfc6afc6ca23da6f629fcad5bf75c30222ea50b6/ss_dfc6afc6ca23da6f629fcad5bf75c30222ea50b6.1920x1080.jpg?t=1798440424" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5716440/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716440/dfc6afc6ca23da6f629fcad5bf75c30222ea50b6/ss_dfc6afc6ca23da6f629fcad5bf75c30222ea50b6.1920x1080.jpg?t=1798440424"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Wash up in Tidewell, a cozy fishing town with a curse beneath it. Reel in 100 fish to the beat, out-fish eight rival anglers and face what rules the Veil below, alone or in online co-op.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Wizardos</title>
       <link>https://store.steampowered.com/app/5877620/</link>
       <description>Throw fireballs, summon tornadoes, and set those tornadoes on fire! Wizardos is a fast-paced multiplayer wizard brawler where you combine elemental spells, battle other wizards, and occasionally forget you can fly.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5861840/d7a88f0ef82fff2d203888f36aa6d5321c23d22c/ss_d7a88f0ef82fff2d203888f36aa6d5321c23d22c.1920x1080.jpg?t=1798009310" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5861840/d7a88f0ef82fff2d203888f36aa6d5321c23d22c/ss_d7a88f0ef82fff2d203888f36aa6d5321c23d22c.1920x1080.jpg?t=1798009310" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5861840/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5861840/d7a88f0ef82fff2d203888f36aa6d5321c23d22c/ss_d7a88f0ef82fff2d203888f36aa6d5321c23d22c.1920x1080.jpg?t=1798009310"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Five runaway dogs, five wild days, one very unlucky paperboy. Make harmless mischief to fill your score bar, dodge traffic and the dog catcher, turn into Super Doggy and catch him with a slapstick Dogality. Short arcade runs, made to be replayed.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Ticket 0217</title>
-      <link>https://store.steampowered.com/app/5857900/</link>
-      <description>A first-person horror game about one night shift at a Korean town office in 2008. Counter 3 opens at 2:17 a.m. Accepted visitors get their names back, and desks in this office go empty. Rejected visitors do not leave. If the display shows 0000, do not stay in your seat. Those are all the rules.</description>
-      <pubDate>Wed, 23 Dec 2026 07:17:36 GMT</pubDate>
-      <guid isPermaLink="false">e68137d83dcfe4340ab1818e2f2313ac2bd6731a77922450df40c586c3c19f0c</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857900/bf6af47b3920c199ae7a058c182b65a57bce6a1c/ss_bf6af47b3920c199ae7a058c182b65a57bce6a1c.1920x1080.jpg?t=1798008830" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857900/bf6af47b3920c199ae7a058c182b65a57bce6a1c/ss_bf6af47b3920c199ae7a058c182b65a57bce6a1c.1920x1080.jpg?t=1798008830" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5857900/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857900/bf6af47b3920c199ae7a058c182b65a57bce6a1c/ss_bf6af47b3920c199ae7a058c182b65a57bce6a1c.1920x1080.jpg?t=1798008830"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A first-person horror game about one night shift at a Korean town office in 2008. Counter 3 opens at 2:17 a.m. Accepted visitors get their names back, and desks in this office go empty. Rejected visitors do not leave. If the display shows 0000, do not stay in your seat. Those are all the rules.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
