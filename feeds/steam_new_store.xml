@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】The Pointy End</title>
+      <link>https://store.steampowered.com/app/5793050/</link>
+      <description>Pick your fighters, pick their kit, level them up. Choose their skills, when they use them, and who to target. Create team builds that focus on a big synchronized spike of damage, or layering lots of DoTs, or the classic dps-tank-heal, or even interrupts and debuffs to counter other strategies.</description>
+      <pubDate>Mon, 28 Dec 2026 05:17:37 GMT</pubDate>
+      <guid isPermaLink="false">15346673c0137b01e2c521916f4c450246757e33ca3f32aea1591218b1cab0ba</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793050/a08d48d5753c9fa13f0eda069800bf7894b0efee/ss_a08d48d5753c9fa13f0eda069800bf7894b0efee.1920x1080.jpg?t=1798434652" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793050/a08d48d5753c9fa13f0eda069800bf7894b0efee/ss_a08d48d5753c9fa13f0eda069800bf7894b0efee.1920x1080.jpg?t=1798434652" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5793050/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793050/a08d48d5753c9fa13f0eda069800bf7894b0efee/ss_a08d48d5753c9fa13f0eda069800bf7894b0efee.1920x1080.jpg?t=1798434652"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Pick your fighters, pick their kit, level them up. Choose their skills, when they use them, and who to target. Create team builds that focus on a big synchronized spike of damage, or layering lots of DoTs, or the classic dps-tank-heal, or even interrupts and debuffs to counter other strategies.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Isles of the Eight Online</title>
       <link>https://store.steampowered.com/app/5940380/</link>
       <description>Ride a sun eagle as a Hunter or become one as a Druid. In this open-world action RPG, master nine classes, mix their skills and turn a rainstorm into a lightning trap. Explore eight homelands solo or in private LAN co-op.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672110/1192d769ef165935b81173a9377087d30d4a91e6/ss_1192d769ef165935b81173a9377087d30d4a91e6.1920x1080.jpg?t=1798008909" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672110/1192d769ef165935b81173a9377087d30d4a91e6/ss_1192d769ef165935b81173a9377087d30d4a91e6.1920x1080.jpg?t=1798008909" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5672110/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672110/1192d769ef165935b81173a9377087d30d4a91e6/ss_1192d769ef165935b81173a9377087d30d4a91e6.1920x1080.jpg?t=1798008909"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Fly inside seven living fractals that fold and breathe to the music. Gather shapes, draft relics and ride the ring gates, then lash out with your tentacles at the shadow festering at each world&amp;#x27;s heart. Or switch off the threats and let it play as a live music visualizer.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Rude Tower Defence</title>
-      <link>https://store.steampowered.com/app/2900810/</link>
-      <description>Monstrous Holdings is repossessing the kingdom. King Reginald's response? Hide behind a turnip farmer. Hire grumpy peasants, upgrade them into chaos and survive goblin interns, crypto bros and a dragon from middle management in a gloriously rude tower defence.</description>
-      <pubDate>Wed, 23 Dec 2026 07:17:36 GMT</pubDate>
-      <guid isPermaLink="false">042819f02c22a1e363a12d52c79935d33681bccaf25719eab820dc1e687c987c</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900810/44a1751dbc7334524b640bfa2c730e9eaeefd424/ss_44a1751dbc7334524b640bfa2c730e9eaeefd424.1920x1080.jpg?t=1798009473" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900810/44a1751dbc7334524b640bfa2c730e9eaeefd424/ss_44a1751dbc7334524b640bfa2c730e9eaeefd424.1920x1080.jpg?t=1798009473" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2900810/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900810/44a1751dbc7334524b640bfa2c730e9eaeefd424/ss_44a1751dbc7334524b640bfa2c730e9eaeefd424.1920x1080.jpg?t=1798009473"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Monstrous Holdings is repossessing the kingdom. King Reginald&amp;#x27;s response? Hide behind a turnip farmer. Hire grumpy peasants, upgrade them into chaos and survive goblin interns, crypto bros and a dragon from middle management in a gloriously rude tower defence.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
