@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Get the Code</title>
+      <link>https://store.steampowered.com/app/4937500/</link>
+      <description>Get the Code is a short logic puzzle game where you find hidden number clues, understand each stage’s gimmick, and enter the correct 4-digit code before time runs out.</description>
+      <pubDate>Mon, 28 Dec 2026 04:17:33 GMT</pubDate>
+      <guid isPermaLink="false">36ff2e063daf59d120ce481ec7e60a96fe9b5f1dc57c677904e6b127781cc066</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937500/632360f3d1f6c7808f48bd7702747286f9ec1a95/ss_632360f3d1f6c7808f48bd7702747286f9ec1a95.1920x1080.jpg?t=1798430739" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937500/632360f3d1f6c7808f48bd7702747286f9ec1a95/ss_632360f3d1f6c7808f48bd7702747286f9ec1a95.1920x1080.jpg?t=1798430739" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4937500/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937500/632360f3d1f6c7808f48bd7702747286f9ec1a95/ss_632360f3d1f6c7808f48bd7702747286f9ec1a95.1920x1080.jpg?t=1798430739"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Get the Code is a short logic puzzle game where you find hidden number clues, understand each stage’s gimmick, and enter the correct 4-digit code before time runs out.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Prelude Remaster</title>
       <link>https://store.steampowered.com/app/5830430/</link>
       <description>PRELUDE is a 2004 Korean indie SRPG remastered by its creator 20+ years later. Amnesiac Lude roams the kingdom with colorful companions to uncover his past and a pendant's secret. A rich story and classic turn-based tactics meet new art, music, side-view ultimates, and full Japanese voice acting.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5882470/0644aa147d682c2e9e857b2497d32cabd203aa93/ss_0644aa147d682c2e9e857b2497d32cabd203aa93.1920x1080.jpg?t=1798005979" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5882470/0644aa147d682c2e9e857b2497d32cabd203aa93/ss_0644aa147d682c2e9e857b2497d32cabd203aa93.1920x1080.jpg?t=1798005979" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5882470/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5882470/0644aa147d682c2e9e857b2497d32cabd203aa93/ss_0644aa147d682c2e9e857b2497d32cabd203aa93.1920x1080.jpg?t=1798005979"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;1950, a small town in New York State. All that is left of your inheritance is a tiny local paper. Send out your reporters, pick the front page story and print a new edition every evening. Bit by bit, your little paper grows into a media dynasty.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Prince: Seasons of Power</title>
-      <link>https://store.steampowered.com/app/5244560/</link>
-      <description>Every dynasty begins small. Found a settlement, clear the land, raise the terraces, and build the roads. Then hold it all together through war, trade, rebellion, and the changing seasons, from the Ancient Era to the Future, as rivals rise against you.</description>
-      <pubDate>Wed, 23 Dec 2026 06:17:36 GMT</pubDate>
-      <guid isPermaLink="false">429a56ee45de9909edd937f85cda7215680666f84b4b8d1c08808b98be76e815</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244560/7c5e484a3ffe72fd285a8bcce9407dc4476d1fdb/ss_7c5e484a3ffe72fd285a8bcce9407dc4476d1fdb.1920x1080.jpg?t=1798005857" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244560/7c5e484a3ffe72fd285a8bcce9407dc4476d1fdb/ss_7c5e484a3ffe72fd285a8bcce9407dc4476d1fdb.1920x1080.jpg?t=1798005857" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5244560/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244560/7c5e484a3ffe72fd285a8bcce9407dc4476d1fdb/ss_7c5e484a3ffe72fd285a8bcce9407dc4476d1fdb.1920x1080.jpg?t=1798005857"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Every dynasty begins small. Found a settlement, clear the land, raise the terraces, and build the roads. Then hold it all together through war, trade, rebellion, and the changing seasons, from the Ancient Era to the Future, as rivals rise against you.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
