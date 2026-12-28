@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Type for your waifu</title>
+      <link>https://store.steampowered.com/app/5624020/</link>
+      <description>An animated waifu settles on your screen and never leaves your side. She types along with you in every app, lives her life next to you, and more girls await in a lootbox every hour.</description>
+      <pubDate>Mon, 28 Dec 2026 12:17:36 GMT</pubDate>
+      <guid isPermaLink="false">72481cca62776f08df14a504b9dee7793df639b51ab00807c96b3b6417f5a0b6</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624020/342223082946a5a58964137a9f64934e606abc2f/ss_342223082946a5a58964137a9f64934e606abc2f.1920x1080.jpg?t=1798459008" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624020/342223082946a5a58964137a9f64934e606abc2f/ss_342223082946a5a58964137a9f64934e606abc2f.1920x1080.jpg?t=1798459008" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5624020/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624020/342223082946a5a58964137a9f64934e606abc2f/ss_342223082946a5a58964137a9f64934e606abc2f.1920x1080.jpg?t=1798459008"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;An animated waifu settles on your screen and never leaves your side. She types along with you in every app, lives her life next to you, and more girls await in a lootbox every hour.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Hold the Horde</title>
       <link>https://store.steampowered.com/app/5934360/</link>
       <description>Hold the wall against thousands of zombies. Place your units by day, throw fireballs as a wizard by night, and when the wall falls, turn back time and try again. A pixel-art incremental about holding a wall.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818730/04983a299a777aa7bd8a0546dac948a89aa81b95/ss_04983a299a777aa7bd8a0546dac948a89aa81b95.1920x1080.jpg?t=1798018383" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818730/04983a299a777aa7bd8a0546dac948a89aa81b95/ss_04983a299a777aa7bd8a0546dac948a89aa81b95.1920x1080.jpg?t=1798018383" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5818730/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818730/04983a299a777aa7bd8a0546dac948a89aa81b95/ss_04983a299a777aa7bd8a0546dac948a89aa81b95.1920x1080.jpg?t=1798018383"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Craft a maze of towers to stop waves of football players from scoring in your goal. Over 60 unique enemies take the field and try to dribble the ball past your towers. If one falls, another one takes the ball. Features a full, handcrafted campaign, an Endless mode, Battle mode and more!&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Wickwright</title>
-      <link>https://store.steampowered.com/app/5668230/</link>
-      <description>Your spells fire on their own. You dodge or parry through a minute of chaos, floor after floor, while the orbs in your staff chain your magic together. Past nine dungeons, the abyss is waiting. A dark fantasy action roguelite.</description>
-      <pubDate>Wed, 23 Dec 2026 09:46:15 GMT</pubDate>
-      <guid isPermaLink="false">83eab8f86b34979314fc9e6c4c67a53aa6c28071a03afd2e2df3459ac078a2cb</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668230/8a3c58c4a9f20247efad4fe23f89dde2ccd759fc/ss_8a3c58c4a9f20247efad4fe23f89dde2ccd759fc.1920x1080.jpg?t=1798017965" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668230/8a3c58c4a9f20247efad4fe23f89dde2ccd759fc/ss_8a3c58c4a9f20247efad4fe23f89dde2ccd759fc.1920x1080.jpg?t=1798017965" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5668230/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668230/8a3c58c4a9f20247efad4fe23f89dde2ccd759fc/ss_8a3c58c4a9f20247efad4fe23f89dde2ccd759fc.1920x1080.jpg?t=1798017965"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Your spells fire on their own. You dodge or parry through a minute of chaos, floor after floor, while the orbs in your staff chain your magic together. Past nine dungeons, the abyss is waiting. A dark fantasy action roguelite.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
