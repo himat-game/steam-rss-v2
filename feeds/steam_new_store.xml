@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Farrapista</title>
+      <link>https://store.steampowered.com/app/5896940/</link>
+      <description>Farrapista is a free-to-play competitive kart racing game featuring evolving circuits, unique racers with gameplay perks, and extensive kart customization. Master precision drifting, outsmart your rivals, and climb the ranked ladder.</description>
+      <pubDate>Tue, 29 Dec 2026 06:42:33 GMT</pubDate>
+      <guid isPermaLink="false">f197bc3fdef63ba28155b02779fec4a58e5beb5aaf5c4c50c85a3a83ad931250</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5896940/7d9eca8aaba577f5d6d29190f68e8070040462c2/ss_7d9eca8aaba577f5d6d29190f68e8070040462c2.1920x1080.jpg?t=1798525861" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5896940/7d9eca8aaba577f5d6d29190f68e8070040462c2/ss_7d9eca8aaba577f5d6d29190f68e8070040462c2.1920x1080.jpg?t=1798525861" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5896940/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5896940/7d9eca8aaba577f5d6d29190f68e8070040462c2/ss_7d9eca8aaba577f5d6d29190f68e8070040462c2.1920x1080.jpg?t=1798525861"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Farrapista is a free-to-play competitive kart racing game featuring evolving circuits, unique racers with gameplay perks, and extensive kart customization. Master precision drifting, outsmart your rivals, and climb the ranked ladder.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】励ます戸渡 ―三行の供述―</title>
       <link>https://store.steampowered.com/app/5735840/</link>
       <description>Three statements. One is a lie. Interrogate Towatari, a man who says he planted bombs, by typing to him in your own words. Encourage him or press him: his mood changes with what you say. Find the bombs and the lie before time runs out. Japanese language only.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883920/4f636fc19073a01a2ddec41794df9ddee819145b/ss_4f636fc19073a01a2ddec41794df9ddee819145b.1920x1080.jpg?t=1798066486" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883920/4f636fc19073a01a2ddec41794df9ddee819145b/ss_4f636fc19073a01a2ddec41794df9ddee819145b.1920x1080.jpg?t=1798066486" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5883920/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883920/4f636fc19073a01a2ddec41794df9ddee819145b/ss_4f636fc19073a01a2ddec41794df9ddee819145b.1920x1080.jpg?t=1798066486"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Climb curious towers and untangle connected mechanisms in a whimsical puzzle adventure. Pull levers, move crates, ride lifts and discover useful equipment as you explore a world of woodland paths, ancient ruins and treasure.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】BREAKSTATE 2036</title>
-      <link>https://store.steampowered.com/app/5883820/</link>
-      <description>Take contracts from private armies carving up a war-torn Middle East. BREAKSTATE 2036 is a three-faction multiplayer shooter where you fight in first or third person, capture territory and spend your earnings on drones, armor and air support.</description>
-      <pubDate>Wed, 23 Dec 2026 22:57:35 GMT</pubDate>
-      <guid isPermaLink="false">6b2f6199fd48a2026b29b3654f52d95dae0ef0538516e3884ff45ca85f7a1e31</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883820/7a5ec47a88ed87a82c3031d4c154146bb582e7d2/ss_7a5ec47a88ed87a82c3031d4c154146bb582e7d2.1920x1080.jpg?t=1798065221" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883820/7a5ec47a88ed87a82c3031d4c154146bb582e7d2/ss_7a5ec47a88ed87a82c3031d4c154146bb582e7d2.1920x1080.jpg?t=1798065221" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5883820/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883820/7a5ec47a88ed87a82c3031d4c154146bb582e7d2/ss_7a5ec47a88ed87a82c3031d4c154146bb582e7d2.1920x1080.jpg?t=1798065221"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Take contracts from private armies carving up a war-torn Middle East. BREAKSTATE 2036 is a three-faction multiplayer shooter where you fight in first or third person, capture territory and spend your earnings on drones, armor and air support.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
