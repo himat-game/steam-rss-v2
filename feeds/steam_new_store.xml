@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】励ます戸渡 ―三行の供述―</title>
+      <link>https://store.steampowered.com/app/5735840/</link>
+      <description>Three statements. One is a lie. Interrogate Towatari, a man who says he planted bombs, by typing to him in your own words. Encourage him or press him: his mood changes with what you say. Find the bombs and the lie before time runs out. Japanese language only.</description>
+      <pubDate>Tue, 29 Dec 2026 06:12:37 GMT</pubDate>
+      <guid isPermaLink="false">d8181e1d8b8db6008b01d534ec4e9f3d99c2a991412c84971db586cfc2bf43b0</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735840/fba5546f5571d76e05c849d1664f25b5efee3022/ss_fba5546f5571d76e05c849d1664f25b5efee3022.1920x1080.jpg?t=1798523082" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735840/fba5546f5571d76e05c849d1664f25b5efee3022/ss_fba5546f5571d76e05c849d1664f25b5efee3022.1920x1080.jpg?t=1798523082" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5735840/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735840/fba5546f5571d76e05c849d1664f25b5efee3022/ss_fba5546f5571d76e05c849d1664f25b5efee3022.1920x1080.jpg?t=1798523082"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Three statements. One is a lie. Interrogate Towatari, a man who says he planted bombs, by typing to him in your own words. Encourage him or press him: his mood changes with what you say. Find the bombs and the lie before time runs out. Japanese language only.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Standard Werewolf: 3D Party Game - Hidden Role Social Deduction</title>
       <link>https://store.steampowered.com/app/5916410/</link>
       <description>Standard Werewolf is a hilarious 3D party game for friends. Sit in first person at a round table with cute big-headed dolls, find the werewolf by candlelight, speak and vote by day, act by night. Solo demo and online play included. Flip your role card.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883820/7a5ec47a88ed87a82c3031d4c154146bb582e7d2/ss_7a5ec47a88ed87a82c3031d4c154146bb582e7d2.1920x1080.jpg?t=1798065221" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883820/7a5ec47a88ed87a82c3031d4c154146bb582e7d2/ss_7a5ec47a88ed87a82c3031d4c154146bb582e7d2.1920x1080.jpg?t=1798065221" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5883820/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883820/7a5ec47a88ed87a82c3031d4c154146bb582e7d2/ss_7a5ec47a88ed87a82c3031d4c154146bb582e7d2.1920x1080.jpg?t=1798065221"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Take contracts from private armies carving up a war-torn Middle East. BREAKSTATE 2036 is a three-faction multiplayer shooter where you fight in first or third person, capture territory and spend your earnings on drones, armor and air support.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Too Many Batteries!</title>
-      <link>https://store.steampowered.com/app/5871780/</link>
-      <description>Collect and sell one billion batteries in this first-person incremental game. Upgrade your tools, build conveyor lines and uncover buried machines as you automate the warehouse. Play solo or in online co-op for up to 8 players.</description>
-      <pubDate>Wed, 23 Dec 2026 22:57:35 GMT</pubDate>
-      <guid isPermaLink="false">3f72aab10d7bac3c0264bc5bca3f4e0b53f395215e71de3bb5733bc65179a4aa</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5871780/5522b40061b03f9365561e6a0c8fd43fabd920b1/ss_5522b40061b03f9365561e6a0c8fd43fabd920b1.1920x1080.jpg?t=1798066536" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5871780/5522b40061b03f9365561e6a0c8fd43fabd920b1/ss_5522b40061b03f9365561e6a0c8fd43fabd920b1.1920x1080.jpg?t=1798066536" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5871780/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5871780/5522b40061b03f9365561e6a0c8fd43fabd920b1/ss_5522b40061b03f9365561e6a0c8fd43fabd920b1.1920x1080.jpg?t=1798066536"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Collect and sell one billion batteries in this first-person incremental game. Upgrade your tools, build conveyor lines and uncover buried machines as you automate the warehouse. Play solo or in online co-op for up to 8 players.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
