@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】House of Whispers</title>
+      <link>https://store.steampowered.com/app/5187530/</link>
+      <description>Find the ghost’s belongings and use them to complete the banishment ritual. In this first-person horror game, investigate haunted locations, gather evidence to identify the ghost, and hide when a hunt begins. Play solo or in online co-op with up to four players.</description>
+      <pubDate>Tue, 29 Dec 2026 10:12:35 GMT</pubDate>
+      <guid isPermaLink="false">a176ee39b40e53267a6891aadfe1a6bf1819d6de5c5434a72ae4d0365c59d94e</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187530/65c5d1796e19a026d8c45c69cd2e87a76b09145e/ss_65c5d1796e19a026d8c45c69cd2e87a76b09145e.1920x1080.jpg?t=1798538883" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187530/65c5d1796e19a026d8c45c69cd2e87a76b09145e/ss_65c5d1796e19a026d8c45c69cd2e87a76b09145e.1920x1080.jpg?t=1798538883" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5187530/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187530/65c5d1796e19a026d8c45c69cd2e87a76b09145e/ss_65c5d1796e19a026d8c45c69cd2e87a76b09145e.1920x1080.jpg?t=1798538883"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Find the ghost’s belongings and use them to complete the banishment ritual. In this first-person horror game, investigate haunted locations, gather evidence to identify the ghost, and hide when a hunt begins. Play solo or in online co-op with up to four players.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】My New Kinky Phone</title>
       <link>https://store.steampowered.com/app/5944450/</link>
       <description>An adult visual novel and dating sim, told through phone chats and real-life dates. Text, flirt and sext with four women with very different kinks: every choice decides who you win over and what relationship you'll have, from monogamy to NTR. Chat. Meet. Misbehave.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830220/3f239ff22aeb69df02e919af96bcfc7ac324ca19/ss_3f239ff22aeb69df02e919af96bcfc7ac324ca19.1920x1080.jpg?t=1798070406" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830220/3f239ff22aeb69df02e919af96bcfc7ac324ca19/ss_3f239ff22aeb69df02e919af96bcfc7ac324ca19.1920x1080.jpg?t=1798070406" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5830220/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830220/3f239ff22aeb69df02e919af96bcfc7ac324ca19/ss_3f239ff22aeb69df02e919af96bcfc7ac324ca19.1920x1080.jpg?t=1798070406"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Escape an underground cyberware lab in a single-player cyberpunk roguelike. Explore in real time, fight in dice-driven turn-based battles, and salvage cyberware to rebuild your loadout. Each attempt teaches you more about the facility and how to get out.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Tales of Taskbar</title>
-      <link>https://store.steampowered.com/app/5820720/</link>
-      <description>Hunt rare loot while you work in this dark fantasy idle ARPG. Your champion auto-quests through dungeons above your Windows taskbar. Discover 160-node skill tree and link runes to craft your own skill chains, from exploding corpses to life-stealing counterattacks.</description>
-      <pubDate>Thu, 24 Dec 2026 00:27:35 GMT</pubDate>
-      <guid isPermaLink="false">5de2b6cfe9ed74d1dd327b2144ad0583b6d433d680b6f113ee5fc13310a0d918</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820720/9f060d8f87d30046043ad02695384f737993d282/ss_9f060d8f87d30046043ad02695384f737993d282.1920x1080.jpg?t=1798071683" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820720/9f060d8f87d30046043ad02695384f737993d282/ss_9f060d8f87d30046043ad02695384f737993d282.1920x1080.jpg?t=1798071683" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5820720/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820720/9f060d8f87d30046043ad02695384f737993d282/ss_9f060d8f87d30046043ad02695384f737993d282.1920x1080.jpg?t=1798071683"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Hunt rare loot while you work in this dark fantasy idle ARPG. Your champion auto-quests through dungeons above your Windows taskbar. Discover 160-node skill tree and link runes to craft your own skill chains, from exploding corpses to life-stealing counterattacks.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
