@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】In Rent We Trust</title>
+      <link>https://store.steampowered.com/app/3795840/</link>
+      <description>Starting in 2008 New York, take cash as your lifeline in a 3D roguelike board-strategy empire builder across 52 U.S. state boards. Roll physical dice, stack uncapped landmarks, draft 312 building &amp;amp; augment cards, and outlast rival moguls across Story, Challenge, and Endless modes!</description>
+      <pubDate>Tue, 29 Dec 2026 04:47:36 GMT</pubDate>
+      <guid isPermaLink="false">a51184c2982073655f6b895a12583500861a33a003221149f744a6ec8945c35e</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3795840/f3b0f71a62b046895d633d0d93dea3c3b6058143/ss_f3b0f71a62b046895d633d0d93dea3c3b6058143.1920x1080.jpg?t=1798518778" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3795840/f3b0f71a62b046895d633d0d93dea3c3b6058143/ss_f3b0f71a62b046895d633d0d93dea3c3b6058143.1920x1080.jpg?t=1798518778" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3795840/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3795840/f3b0f71a62b046895d633d0d93dea3c3b6058143/ss_f3b0f71a62b046895d633d0d93dea3c3b6058143.1920x1080.jpg?t=1798518778"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Starting in 2008 New York, take cash as your lifeline in a 3D roguelike board-strategy empire builder across 52 U.S. state boards. Roll physical dice, stack uncapped landmarks, draft 312 building &amp;amp;amp; augment cards, and outlast rival moguls across Story, Challenge, and Endless modes!&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Adventure Log</title>
       <link>https://store.steampowered.com/app/5817330/</link>
       <description>Turn your work hours into a pixel-art JRPG. Track time on your projects while your heroes level up, battle monsters, and rest by the campfire. Spend your loot on gear, tougher enemies, and more party members, all in a tiny window that floats beside your work.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565430/03b2259c20ac784537b59c781dcc733d6fbcfe9f/ss_03b2259c20ac784537b59c781dcc733d6fbcfe9f.1920x1080.jpg?t=1798065284" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565430/03b2259c20ac784537b59c781dcc733d6fbcfe9f/ss_03b2259c20ac784537b59c781dcc733d6fbcfe9f.1920x1080.jpg?t=1798065284" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5565430/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565430/03b2259c20ac784537b59c781dcc733d6fbcfe9f/ss_03b2259c20ac784537b59c781dcc733d6fbcfe9f.1920x1080.jpg?t=1798065284"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;An idle game that lives in your system tray. Click the coin to flip it for copper, silver or a rare gold. Then build huts, sell what they gather and unlock new farms, from campfires to wizard towers. Close the menu, get on with your day, and let the numbers climb.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Missing Time: Uninvited Guests</title>
-      <link>https://store.steampowered.com/app/5884460/</link>
-      <description>A first-person alien abduction horror game for 1–4 players. Search the woods, keep in touch by radio and get the truck running before time runs out. One friend hates jump scares? They can switch on Birthday Mode while the rest of you play in Horror.</description>
-      <pubDate>Wed, 23 Dec 2026 22:27:33 GMT</pubDate>
-      <guid isPermaLink="false">1ea0d09ecf5a3b91d6eadb7d9aa326d5b8315266023d4ffd8cae5afdae8156e9</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5884460/06377c8c4dca6980f72f4c39828e45471dd91c23/ss_06377c8c4dca6980f72f4c39828e45471dd91c23.1920x1080.jpg?t=1798063452" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5884460/06377c8c4dca6980f72f4c39828e45471dd91c23/ss_06377c8c4dca6980f72f4c39828e45471dd91c23.1920x1080.jpg?t=1798063452" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5884460/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5884460/06377c8c4dca6980f72f4c39828e45471dd91c23/ss_06377c8c4dca6980f72f4c39828e45471dd91c23.1920x1080.jpg?t=1798063452"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A first-person alien abduction horror game for 1–4 players. Search the woods, keep in touch by radio and get the truck running before time runs out. One friend hates jump scares? They can switch on Birthday Mode while the rest of you play in Horror.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
