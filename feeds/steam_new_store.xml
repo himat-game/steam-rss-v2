@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Buddy!</title>
+      <link>https://store.steampowered.com/app/5853750/</link>
+      <description>Meet Buddy, your little artist desktop companion! Build healthier habits with desk-friendly exercises, hydration reminders, and more, while Buddy (and maybe you too) practices art. Decorate their room, customize their look, and grow together!</description>
+      <pubDate>Tue, 29 Dec 2026 11:07:36 GMT</pubDate>
+      <guid isPermaLink="false">725d3abf177d1abc928fdec98b306f7a5693b07ef44e87bc10015f7c37a26017</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5853750/cb40ff77542fe49d7c454bd946020b3eff44a95d/ss_cb40ff77542fe49d7c454bd946020b3eff44a95d.1920x1080.jpg?t=1798541901" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5853750/cb40ff77542fe49d7c454bd946020b3eff44a95d/ss_cb40ff77542fe49d7c454bd946020b3eff44a95d.1920x1080.jpg?t=1798541901" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5853750/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5853750/cb40ff77542fe49d7c454bd946020b3eff44a95d/ss_cb40ff77542fe49d7c454bd946020b3eff44a95d.1920x1080.jpg?t=1798541901"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Meet Buddy, your little artist desktop companion! Build healthier habits with desk-friendly exercises, hydration reminders, and more, while Buddy (and maybe you too) practices art. Decorate their room, customize their look, and grow together!&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】House of Whispers</title>
       <link>https://store.steampowered.com/app/5187530/</link>
       <description>Find the ghost’s belongings and use them to complete the banishment ritual. In this first-person horror game, investigate haunted locations, gather evidence to identify the ghost, and hide when a hunt begins. Play solo or in online co-op with up to four players.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5841880/25550f42f882794c3054f4b8f5d96ec968f89e2b/ss_25550f42f882794c3054f4b8f5d96ec968f89e2b.1920x1080.jpg?t=1798071004" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5841880/25550f42f882794c3054f4b8f5d96ec968f89e2b/ss_25550f42f882794c3054f4b8f5d96ec968f89e2b.1920x1080.jpg?t=1798071004" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5841880/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5841880/25550f42f882794c3054f4b8f5d96ec968f89e2b/ss_25550f42f882794c3054f4b8f5d96ec968f89e2b.1920x1080.jpg?t=1798071004"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A turn-based cultivation roguelike. 12 floors, 8 Tribulations, 120 demons, 36 demon kings. Demons telegraph their strikes; a misstep means death. Thunder at every breakthrough; only a shield can stop it. 58 sect legacies carry over. 106 spells, 154 techniques, 90 talismans. Runs: about 45 minutes.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】PATCHFRAME</title>
-      <link>https://store.steampowered.com/app/5830220/</link>
-      <description>Escape an underground cyberware lab in a single-player cyberpunk roguelike. Explore in real time, fight in dice-driven turn-based battles, and salvage cyberware to rebuild your loadout. Each attempt teaches you more about the facility and how to get out.</description>
-      <pubDate>Thu, 24 Dec 2026 00:27:35 GMT</pubDate>
-      <guid isPermaLink="false">0110f6900f77a68f08281dec1806e3449cb34a36bdaee5710dcbff1e3aa20596</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830220/3f239ff22aeb69df02e919af96bcfc7ac324ca19/ss_3f239ff22aeb69df02e919af96bcfc7ac324ca19.1920x1080.jpg?t=1798070406" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830220/3f239ff22aeb69df02e919af96bcfc7ac324ca19/ss_3f239ff22aeb69df02e919af96bcfc7ac324ca19.1920x1080.jpg?t=1798070406" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5830220/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830220/3f239ff22aeb69df02e919af96bcfc7ac324ca19/ss_3f239ff22aeb69df02e919af96bcfc7ac324ca19.1920x1080.jpg?t=1798070406"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Escape an underground cyberware lab in a single-player cyberpunk roguelike. Explore in real time, fight in dice-driven turn-based battles, and salvage cyberware to rebuild your loadout. Each attempt teaches you more about the facility and how to get out.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
