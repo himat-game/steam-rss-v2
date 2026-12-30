@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Marrack</title>
+      <link>https://store.steampowered.com/app/5902030/</link>
+      <description>A first-person open world RPG set in a dark fantasy kingdom. Work for a living, trade, steal, fight, learn magic or knock somebody's house down. People have lives of their own, and they remember what you do.</description>
+      <pubDate>Wed, 30 Dec 2026 00:19:06 GMT</pubDate>
+      <guid isPermaLink="false">6a864459fc13b341da64a78f796945156640cee25e3a0b1bccba3c034cd0a10b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5902030/77806ab6c25f46b8d1265966dffe4dc41f65b276/ss_77806ab6c25f46b8d1265966dffe4dc41f65b276.1920x1080.jpg?t=1798589851" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5902030/77806ab6c25f46b8d1265966dffe4dc41f65b276/ss_77806ab6c25f46b8d1265966dffe4dc41f65b276.1920x1080.jpg?t=1798589851" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5902030/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5902030/77806ab6c25f46b8d1265966dffe4dc41f65b276/ss_77806ab6c25f46b8d1265966dffe4dc41f65b276.1920x1080.jpg?t=1798589851"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A first-person open world RPG set in a dark fantasy kingdom. Work for a living, trade, steal, fight, learn magic or knock somebody&amp;#x27;s house down. People have lives of their own, and they remember what you do.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Fish, Forge, Fight!</title>
       <link>https://store.steampowered.com/app/5903240/</link>
       <description>A single-player first-person adventure combining fishing, forging, and dungeon combat. Every fish, relic, and oddity you pull from the lake has a use—bait your hook, forge stronger gear, or fight armored foes across a 30-day run to beat your high score.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5919950/ca2f13ea824b5b18d63f898baa7931aecd269ce9/ss_ca2f13ea824b5b18d63f898baa7931aecd269ce9.1920x1080.jpg?t=1798123941" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5919950/ca2f13ea824b5b18d63f898baa7931aecd269ce9/ss_ca2f13ea824b5b18d63f898baa7931aecd269ce9.1920x1080.jpg?t=1798123941" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5919950/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5919950/ca2f13ea824b5b18d63f898baa7931aecd269ce9/ss_ca2f13ea824b5b18d63f898baa7931aecd269ce9.1920x1080.jpg?t=1798123941"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;CHIEF SNUFF WANTS BLOOD! One day you went down to your victims in the basement; someone slammed the door behind you. Let’s see how you squeal now, PIG! Immerse yourself in an ULTRA-VIOLENT roguelite, where life costs nothing, but screams and pain are priceless.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】TinyBrave</title>
-      <link>https://store.steampowered.com/app/5873410/</link>
-      <description>Tiny hero. Huge horde. Pick a hero, stack wild skills and survive as long as you can across five storybook worlds. Play solo or online with up to 3 players. How long can you last?</description>
-      <pubDate>Thu, 24 Dec 2026 15:07:34 GMT</pubDate>
-      <guid isPermaLink="false">bad2c6378bad10b500e37dd245177fdce24269f48ba8a454f105a990ded10852</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5873410/446241455d3fdc265adb72277b458383d68fe0f8/ss_446241455d3fdc265adb72277b458383d68fe0f8.1920x1080.jpg?t=1798123904" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5873410/446241455d3fdc265adb72277b458383d68fe0f8/ss_446241455d3fdc265adb72277b458383d68fe0f8.1920x1080.jpg?t=1798123904" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5873410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5873410/446241455d3fdc265adb72277b458383d68fe0f8/ss_446241455d3fdc265adb72277b458383d68fe0f8.1920x1080.jpg?t=1798123904"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Tiny hero. Huge horde. Pick a hero, stack wild skills and survive as long as you can across five storybook worlds. Play solo or online with up to 3 players. How long can you last?&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
