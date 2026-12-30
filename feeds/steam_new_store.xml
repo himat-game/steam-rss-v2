@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Your Him</title>
+      <link>https://store.steampowered.com/app/5490240/</link>
+      <description>《YOUR HIM》 is an otome visual novel featuring an unconventional take on “dual personalities”. Through daily moments, hospital check‑ups, searching for old belongings and nightly dreams, you will figure out who “he” is in the present. With every choice, you decide which love you draw closer to.</description>
+      <pubDate>Wed, 30 Dec 2026 13:47:36 GMT</pubDate>
+      <guid isPermaLink="false">1c99e2603b6688ff436e48413cdd8cefd776237df753a2ba1a9175fe12b693ce</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490240/dbf2f3f2cfee180fa963d50549a71773f76ed892/ss_dbf2f3f2cfee180fa963d50549a71773f76ed892.1920x1080.jpg?t=1798638042" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490240/dbf2f3f2cfee180fa963d50549a71773f76ed892/ss_dbf2f3f2cfee180fa963d50549a71773f76ed892.1920x1080.jpg?t=1798638042" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5490240/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490240/dbf2f3f2cfee180fa963d50549a71773f76ed892/ss_dbf2f3f2cfee180fa963d50549a71773f76ed892.1920x1080.jpg?t=1798638042"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;《YOUR HIM》 is an otome visual novel featuring an unconventional take on “dual personalities”. Through daily moments, hospital check‑ups, searching for old belongings and nightly dreams, you will figure out who “he” is in the present. With every choice, you decide which love you draw closer to.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Another Day on the Ranch</title>
       <link>https://store.steampowered.com/app/5821250/</link>
       <description>Build and run a ranch solo or with up to seven friends. Raise livestock, harvest sunflowers, and round up the herd with your dog. When you're done chorin', saddle up or grab a fishing rod.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828510/bb5a9d3e54d45c90cf1fb657ec331dadfabf1755/ss_bb5a9d3e54d45c90cf1fb657ec331dadfabf1755.1920x1080.jpg?t=1798162562" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828510/bb5a9d3e54d45c90cf1fb657ec331dadfabf1755/ss_bb5a9d3e54d45c90cf1fb657ec331dadfabf1755.1920x1080.jpg?t=1798162562" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5828510/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828510/bb5a9d3e54d45c90cf1fb657ec331dadfabf1755/ss_bb5a9d3e54d45c90cf1fb657ec331dadfabf1755.1920x1080.jpg?t=1798162562"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sea Saga 2 is a 3D chibi MMORPG set in the Age of Discovery. Play as a shipwrecked sailor rising to become a hero. Experience four classic classes, free character customization, cool mounts, and capturable world boss pets. Join territorial wars and arenas. Set sail and write your epic saga!&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】TMTDS: Totally Moddable Top Down Shooter</title>
-      <link>https://store.steampowered.com/app/5732410/</link>
-      <description>A top-down multiplayer shooter where the players make everything: the weapons, characters, vehicles, maps and the rules of the match. Build something ridiculous, and everyone in your lobby gets it the moment they join.</description>
-      <pubDate>Fri, 25 Dec 2026 01:47:44 GMT</pubDate>
-      <guid isPermaLink="false">bee8ccf010c910f800b45c26a17f3465ae45573490de584ba68b3bda828825c8</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732410/7eac5cffccf3db08e6169db08bcacbad1454d78b/ss_7eac5cffccf3db08e6169db08bcacbad1454d78b.1920x1080.jpg?t=1798162421" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732410/7eac5cffccf3db08e6169db08bcacbad1454d78b/ss_7eac5cffccf3db08e6169db08bcacbad1454d78b.1920x1080.jpg?t=1798162421" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5732410/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732410/7eac5cffccf3db08e6169db08bcacbad1454d78b/ss_7eac5cffccf3db08e6169db08bcacbad1454d78b.1920x1080.jpg?t=1798162421"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A top-down multiplayer shooter where the players make everything: the weapons, characters, vehicles, maps and the rules of the match. Build something ridiculous, and everyone in your lobby gets it the moment they join.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
