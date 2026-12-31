@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【発売日変更】Silent Hunt</title>
+      <link>https://store.steampowered.com/app/3607330/</link>
+      <description>Q2 2027 → Q3 2027</description>
+      <pubDate>Thu, 31 Dec 2026 22:50:56 GMT</pubDate>
+      <guid isPermaLink="false">579b3f8f5ab128339a3efc03af800a236e6f018083800515469897ce4d6af674</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3607330/604a446f9d0470d8df414f531348a683885280a8/ss_604a446f9d0470d8df414f531348a683885280a8.1920x1080.jpg?t=1798756681" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3607330/604a446f9d0470d8df414f531348a683885280a8/ss_604a446f9d0470d8df414f531348a683885280a8.1920x1080.jpg?t=1798756681" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3607330/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3607330/604a446f9d0470d8df414f531348a683885280a8/ss_604a446f9d0470d8df414f531348a683885280a8.1920x1080.jpg?t=1798756681"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q2 2027 → Q3 2027&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日決定】STAR FACTORY TYCOON</title>
       <link>https://store.steampowered.com/app/5672760/</link>
       <description>Coming soon → 30 Mar, 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953550/b0ca4ed74ffa9ab1f5f98a7a6625f3c086de733a/ss_b0ca4ed74ffa9ab1f5f98a7a6625f3c086de733a.1920x1080.jpg?t=1798650567" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953550/b0ca4ed74ffa9ab1f5f98a7a6625f3c086de733a/ss_b0ca4ed74ffa9ab1f5f98a7a6625f3c086de733a.1920x1080.jpg?t=1798650567" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/4953550/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953550/b0ca4ed74ffa9ab1f5f98a7a6625f3c086de733a/ss_b0ca4ed74ffa9ab1f5f98a7a6625f3c086de733a.1920x1080.jpg?t=1798650567"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To be announced → 12 Mar, 2027&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【正式発売】An Incremental Game About Poo</title>
-      <link>https://store.steampowered.com/app/5602790/</link>
-      <description>正式発売</description>
-      <pubDate>Wed, 30 Dec 2026 17:27:34 GMT</pubDate>
-      <guid isPermaLink="false">aaf6c093839805da8f1d126864a0f9ccc5f00f9426a32f85fedbe660d851b46d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/756698769cc8b4dd3671dafa95f915dd49cab759/ss_756698769cc8b4dd3671dafa95f915dd49cab759.1920x1080.jpg?t=1798650670" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/756698769cc8b4dd3671dafa95f915dd49cab759/ss_756698769cc8b4dd3671dafa95f915dd49cab759.1920x1080.jpg?t=1798650670" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5602790/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/756698769cc8b4dd3671dafa95f915dd49cab759/ss_756698769cc8b4dd3671dafa95f915dd49cab759.1920x1080.jpg?t=1798650670"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
