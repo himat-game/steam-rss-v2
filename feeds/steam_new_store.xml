@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】GIANT AQUA</title>
+      <link>https://store.steampowered.com/app/5881330/</link>
+      <description>Hang a shark's liver from the crane. Lower it past the light. Hold on. Tow what bites home alive, and sell tickets.</description>
+      <pubDate>Thu, 31 Dec 2026 07:07:32 GMT</pubDate>
+      <guid isPermaLink="false">6ddf9792ae577e37a92caf548d7293cab38071cb9d27b021545cf4546c6c6114</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5881330/6b72bedb18fdc7e900e0e31b50384c54a3d3cf94/ss_6b72bedb18fdc7e900e0e31b50384c54a3d3cf94.1920x1080.jpg?t=1798700807" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5881330/6b72bedb18fdc7e900e0e31b50384c54a3d3cf94/ss_6b72bedb18fdc7e900e0e31b50384c54a3d3cf94.1920x1080.jpg?t=1798700807" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5881330/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5881330/6b72bedb18fdc7e900e0e31b50384c54a3d3cf94/ss_6b72bedb18fdc7e900e0e31b50384c54a3d3cf94.1920x1080.jpg?t=1798700807"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Hang a shark&amp;#x27;s liver from the crane. Lower it past the light. Hold on. Tow what bites home alive, and sell tickets.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】No Red Cards</title>
       <link>https://store.steampowered.com/app/5914380/</link>
       <description>Football with friends. No rules. Team up or play against each other. Take a swing with a boot, a baseball bat or a bazooka. You can even aim for the ball.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879830/80abec104a766ad750b941b2db8615fda0cc2844/ss_80abec104a766ad750b941b2db8615fda0cc2844.1920x1080.jpg?t=1798317252" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879830/80abec104a766ad750b941b2db8615fda0cc2844/ss_80abec104a766ad750b941b2db8615fda0cc2844.1920x1080.jpg?t=1798317252" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5879830/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879830/80abec104a766ad750b941b2db8615fda0cc2844/ss_80abec104a766ad750b941b2db8615fda0cc2844.1920x1080.jpg?t=1798317252"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Putt through 72 holes in four walkable parks. Time a drawbridge, bank a shot off a pinball bumper or ride a gondola up a snowy mountain. Play solo or take a golf cart out to scout your next shot.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Tidy Up Together: The Plushie Store</title>
-      <link>https://store.steampowered.com/app/5625230/</link>
-      <description>A cozy plushie-sorting game. Pick up, toss and shelve thousands of soft toys in your own little shop, upgrade your cute helpers, fill trucks in a relaxing depot and tidy everything up together with friends in online co-op.</description>
-      <pubDate>Sat, 26 Dec 2026 20:42:31 GMT</pubDate>
-      <guid isPermaLink="false">09ef9af5b3e27133d4bda99468e8904a08933287a4d7ba9124bc1e5cf5905721</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625230/4c0b5bbedd69f77d3ca9f665397b190eaaa907bb/ss_4c0b5bbedd69f77d3ca9f665397b190eaaa907bb.1920x1080.jpg?t=1798316182" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625230/4c0b5bbedd69f77d3ca9f665397b190eaaa907bb/ss_4c0b5bbedd69f77d3ca9f665397b190eaaa907bb.1920x1080.jpg?t=1798316182" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5625230/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625230/4c0b5bbedd69f77d3ca9f665397b190eaaa907bb/ss_4c0b5bbedd69f77d3ca9f665397b190eaaa907bb.1920x1080.jpg?t=1798316182"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A cozy plushie-sorting game. Pick up, toss and shelve thousands of soft toys in your own little shop, upgrade your cute helpers, fill trucks in a relaxing depot and tidy everything up together with friends in online co-op.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
