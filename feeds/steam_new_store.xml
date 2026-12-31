@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】No Red Cards</title>
+      <link>https://store.steampowered.com/app/5914380/</link>
+      <description>Football with friends. No rules. Team up or play against each other. Take a swing with a boot, a baseball bat or a bazooka. You can even aim for the ball.</description>
+      <pubDate>Thu, 31 Dec 2026 06:37:35 GMT</pubDate>
+      <guid isPermaLink="false">097b393b445d2211c502dd82e5b07edfd84a63fbd59516622e188795be12ef82</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5914380/3eea95e87b2cf654e2e5e57efd670547fd5076ea/ss_3eea95e87b2cf654e2e5e57efd670547fd5076ea.1920x1080.jpg?t=1798698708" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5914380/3eea95e87b2cf654e2e5e57efd670547fd5076ea/ss_3eea95e87b2cf654e2e5e57efd670547fd5076ea.1920x1080.jpg?t=1798698708" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5914380/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5914380/3eea95e87b2cf654e2e5e57efd670547fd5076ea/ss_3eea95e87b2cf654e2e5e57efd670547fd5076ea.1920x1080.jpg?t=1798698708"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Football with friends. No rules. Team up or play against each other. Take a swing with a boot, a baseball bat or a bazooka. You can even aim for the ball.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Mush Pit</title>
       <link>https://store.steampowered.com/app/5881290/</link>
       <description>A roguelike 4 player co-op zombie hero shooter. Collect DNA-altering tokens and gamble on tool-altering upgrades to become the ultimate weapon and save your country.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625230/4c0b5bbedd69f77d3ca9f665397b190eaaa907bb/ss_4c0b5bbedd69f77d3ca9f665397b190eaaa907bb.1920x1080.jpg?t=1798316182" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625230/4c0b5bbedd69f77d3ca9f665397b190eaaa907bb/ss_4c0b5bbedd69f77d3ca9f665397b190eaaa907bb.1920x1080.jpg?t=1798316182" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5625230/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625230/4c0b5bbedd69f77d3ca9f665397b190eaaa907bb/ss_4c0b5bbedd69f77d3ca9f665397b190eaaa907bb.1920x1080.jpg?t=1798316182"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A cozy plushie-sorting game. Pick up, toss and shelve thousands of soft toys in your own little shop, upgrade your cute helpers, fill trucks in a relaxing depot and tidy everything up together with friends in online co-op.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Retro Squad: Castle</title>
-      <link>https://store.steampowered.com/app/5544930/</link>
-      <description>Switch it up! In this 2D Metroidvania parody of video game generations, you'll have to switch from one generation to another to make your way through the levels and defeat the terrible Evilhardcoregamer.</description>
-      <pubDate>Sat, 26 Dec 2026 20:42:31 GMT</pubDate>
-      <guid isPermaLink="false">ea162a8639efd008dc6cc8d697e853a1b7c51b7169413163de45d2540a644c19</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544930/b89fb3b311ce5dff2191ff478886672ee30c273d/ss_b89fb3b311ce5dff2191ff478886672ee30c273d.1920x1080.jpg?t=1798316056" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544930/b89fb3b311ce5dff2191ff478886672ee30c273d/ss_b89fb3b311ce5dff2191ff478886672ee30c273d.1920x1080.jpg?t=1798316056" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5544930/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544930/b89fb3b311ce5dff2191ff478886672ee30c273d/ss_b89fb3b311ce5dff2191ff478886672ee30c273d.1920x1080.jpg?t=1798316056"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Switch it up! In this 2D Metroidvania parody of video game generations, you&amp;#x27;ll have to switch from one generation to another to make your way through the levels and defeat the terrible Evilhardcoregamer.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
