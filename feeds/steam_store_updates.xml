@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【正式発売】Sgt. Smiles</title>
+      <link>https://store.steampowered.com/app/2754460/</link>
+      <description>正式発売</description>
+      <pubDate>Fri, 01 Jan 2027 07:02:29 GMT</pubDate>
+      <guid isPermaLink="false">abe1d339b2c8454afa3b46f9a100425ba4cdb1329beabed5e08e7ba9fe49175b</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754460/2c71cf8fcbe1bfe491d33ef61404fdc9184f12a9/ss_2c71cf8fcbe1bfe491d33ef61404fdc9184f12a9.1920x1080.jpg?t=1798786772" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754460/2c71cf8fcbe1bfe491d33ef61404fdc9184f12a9/ss_2c71cf8fcbe1bfe491d33ef61404fdc9184f12a9.1920x1080.jpg?t=1798786772" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2754460/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754460/2c71cf8fcbe1bfe491d33ef61404fdc9184f12a9/ss_2c71cf8fcbe1bfe491d33ef61404fdc9184f12a9.1920x1080.jpg?t=1798786772"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【正式発売】The Glass of Vaeldimorr</title>
       <link>https://store.steampowered.com/app/5651350/</link>
       <description>正式発売</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823530/811ac4d7ae561e860a3fc90b9f4e34c6f41ed655/ss_811ac4d7ae561e860a3fc90b9f4e34c6f41ed655.1920x1080.jpg?t=1798675513" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823530/811ac4d7ae561e860a3fc90b9f4e34c6f41ed655/ss_811ac4d7ae561e860a3fc90b9f4e34c6f41ed655.1920x1080.jpg?t=1798675513" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5823530/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823530/811ac4d7ae561e860a3fc90b9f4e34c6f41ed655/ss_811ac4d7ae561e860a3fc90b9f4e34c6f41ed655.1920x1080.jpg?t=1798675513"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;早期アクセス開始&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】逍遥游</title>
-      <link>https://store.steampowered.com/app/5417890/</link>
-      <description>31 Dec, 2026 → Coming soon</description>
-      <pubDate>Thu, 31 Dec 2026 00:12:31 GMT</pubDate>
-      <guid isPermaLink="false">83c8a655cf53e6f619b9beb676d50689f1626ef6609f89eefa24a92106a99592</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417890/19d6d4b940ecc822d1b791caeb69ca2393d43d2b/ss_19d6d4b940ecc822d1b791caeb69ca2393d43d2b.1920x1080.jpg?t=1798675548" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417890/19d6d4b940ecc822d1b791caeb69ca2393d43d2b/ss_19d6d4b940ecc822d1b791caeb69ca2393d43d2b.1920x1080.jpg?t=1798675548" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5417890/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417890/19d6d4b940ecc822d1b791caeb69ca2393d43d2b/ss_19d6d4b940ecc822d1b791caeb69ca2393d43d2b.1920x1080.jpg?t=1798675548"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;31 Dec, 2026 → Coming soon&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>

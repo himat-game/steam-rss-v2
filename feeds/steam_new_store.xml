@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】Dear Crew</title>
+      <link>https://store.steampowered.com/app/5901100/</link>
+      <description>Who’s flying the plane, and why is the captain on the wing? Fly solo or team up with up to five friends online. Dodge meteors, fix engines in a thunderstorm, and fight cabin fires as you try to get all 20 passengers home in one piece.</description>
+      <pubDate>Fri, 01 Jan 2027 07:02:29 GMT</pubDate>
+      <guid isPermaLink="false">1ab3203658e5d2c15eed8d84a58f5571773324f87413fd25e516e248393efce5</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5901100/fc1d3286eb3c19999ed73bd24caa54857740e14f/ss_fc1d3286eb3c19999ed73bd24caa54857740e14f.1920x1080.jpg?t=1798786645" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5901100/fc1d3286eb3c19999ed73bd24caa54857740e14f/ss_fc1d3286eb3c19999ed73bd24caa54857740e14f.1920x1080.jpg?t=1798786645" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5901100/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5901100/fc1d3286eb3c19999ed73bd24caa54857740e14f/ss_fc1d3286eb3c19999ed73bd24caa54857740e14f.1920x1080.jpg?t=1798786645"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Who’s flying the plane, and why is the captain on the wing? Fly solo or team up with up to five friends online. Dodge meteors, fix engines in a thunderstorm, and fight cabin fires as you try to get all 20 passengers home in one piece.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】The Quantum Groove: Lions Gate, Cosmic Funk Portal</title>
       <link>https://store.steampowered.com/app/5980850/</link>
       <description>Music is your weapon in this cosmic funk action RPG. Assemble your band, battle enemies with real musical recordings, solve dungeon puzzles, perform rhythm-based gigs, and explore Southern Colorado on a psychedelic adventure across dimensions.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556390/54cc35811882dbd5078d7977943c437c757c7de4/ss_54cc35811882dbd5078d7977943c437c757c7de4.1920x1080.jpg?t=1798484787" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556390/54cc35811882dbd5078d7977943c437c757c7de4/ss_54cc35811882dbd5078d7977943c437c757c7de4.1920x1080.jpg?t=1798484787" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5556390/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556390/54cc35811882dbd5078d7977943c437c757c7de4/ss_54cc35811882dbd5078d7977943c437c757c7de4.1920x1080.jpg?t=1798484787"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A sci-fi idle game for the corner of your desktop. The Company assigns you a planet of your own. Your mining drones survey it while you get on with your day. Check in to see what they’ve found. Having something else to do is the mechanic.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Adrift</title>
-      <link>https://store.steampowered.com/app/5353750/</link>
-      <description>Explore islands of various shapes and sizes, solving puzzles both on land and on water. The game focuses on how simple mechanics interact to create spatial puzzles. As you explore, you'll become familiar with the rules of this world and learn to use them in increasingly complex situations.</description>
-      <pubDate>Mon, 28 Dec 2026 19:12:35 GMT</pubDate>
-      <guid isPermaLink="false">0dd58eca82eb15d89a614c6f7d49525afb7106e33ebaf38225807a2e600de42d</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353750/a02e143fd7cbf5b1f7dc95abb528aa0e80fcc6c2/ss_a02e143fd7cbf5b1f7dc95abb528aa0e80fcc6c2.1920x1080.jpg?t=1798483358" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353750/a02e143fd7cbf5b1f7dc95abb528aa0e80fcc6c2/ss_a02e143fd7cbf5b1f7dc95abb528aa0e80fcc6c2.1920x1080.jpg?t=1798483358" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5353750/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353750/a02e143fd7cbf5b1f7dc95abb528aa0e80fcc6c2/ss_a02e143fd7cbf5b1f7dc95abb528aa0e80fcc6c2.1920x1080.jpg?t=1798483358"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Explore islands of various shapes and sizes, solving puzzles both on land and on water. The game focuses on how simple mechanics interact to create spatial puzzles. As you explore, you&amp;#x27;ll become familiar with the rules of this world and learn to use them in increasingly complex situations.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
