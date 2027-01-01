@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】BANANDO</title>
+      <link>https://store.steampowered.com/app/5672990/</link>
+      <description>Your a banana on a mission to get your dog back. Kick exploding jalapeños into crowds, pin enemies to walls with toothpicks, and chain skillshots for points in BANANDO, a fast-paced single-player FPS. Fight through nine levels to rescue your dog.</description>
+      <pubDate>Fri, 01 Jan 2027 04:32:31 GMT</pubDate>
+      <guid isPermaLink="false">e94266b230dcb61e58afa1c2346080b5ec04cbe6315b5eda015737abc08706c2</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672990/41c0b53c1e89434b4b3dbf8e4280aeb197507f04/ss_41c0b53c1e89434b4b3dbf8e4280aeb197507f04.1920x1080.jpg?t=1798776815" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672990/41c0b53c1e89434b4b3dbf8e4280aeb197507f04/ss_41c0b53c1e89434b4b3dbf8e4280aeb197507f04.1920x1080.jpg?t=1798776815" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5672990/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672990/41c0b53c1e89434b4b3dbf8e4280aeb197507f04/ss_41c0b53c1e89434b4b3dbf8e4280aeb197507f04.1920x1080.jpg?t=1798776815"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Your a banana on a mission to get your dog back. Kick exploding jalapeños into crowds, pin enemies to walls with toothpicks, and chain skillshots for points in BANANDO, a fast-paced single-player FPS. Fight through nine levels to rescue your dog.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Spore Cellar</title>
       <link>https://store.steampowered.com/app/5918370/</link>
       <description>Grow a fungus farm in the dark, where placement is everything. Bury truffles, link mycelium threads and wait for nightfall to wake the Glowcaps. Ripen your fungi, hunt for rare mutations, then release the bloom and start again in a bigger cellar.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063120/b2023d6db5a1175fec4dde1bf76202172073f2b7/ss_b2023d6db5a1175fec4dde1bf76202172073f2b7.1920x1080.jpg?t=1798480493" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063120/b2023d6db5a1175fec4dde1bf76202172073f2b7/ss_b2023d6db5a1175fec4dde1bf76202172073f2b7.1920x1080.jpg?t=1798480493" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5063120/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063120/b2023d6db5a1175fec4dde1bf76202172073f2b7/ss_b2023d6db5a1175fec4dde1bf76202172073f2b7.1920x1080.jpg?t=1798480493"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;A hardcore multiplayer tactical game blending extraction with massive siege warfare. Scavenge in the Chaos Void, trade in a player-driven economy, and build siege engines to breach fortress gates. Every battle dictates your faction&amp;#x27;s fate. Join the endless war.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Appliance Repair Simulator</title>
-      <link>https://store.steampowered.com/app/5957390/</link>
-      <description>Run your own repair shop. Take washing machines, toasters, vacuum cleaners and other everyday appliances apart, find the fault yourself, fix it by hand and watch them run again. Earn money, buy better tools and make the shop yours.</description>
-      <pubDate>Mon, 28 Dec 2026 17:42:34 GMT</pubDate>
-      <guid isPermaLink="false">b17fed01b06e9982fdcadc81388fb23df7876ee512c18658418cb2a1def856b7</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5957390/0c8dd5385d909d095cf43d6bfa9f29cc0765d3dc/ss_0c8dd5385d909d095cf43d6bfa9f29cc0765d3dc.1920x1080.jpg?t=1798479601" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5957390/0c8dd5385d909d095cf43d6bfa9f29cc0765d3dc/ss_0c8dd5385d909d095cf43d6bfa9f29cc0765d3dc.1920x1080.jpg?t=1798479601" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5957390/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5957390/0c8dd5385d909d095cf43d6bfa9f29cc0765d3dc/ss_0c8dd5385d909d095cf43d6bfa9f29cc0765d3dc.1920x1080.jpg?t=1798479601"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Run your own repair shop. Take washing machines, toasters, vacuum cleaners and other everyday appliances apart, find the fault yourself, fix it by hand and watch them run again. Earn money, buy better tools and make the shop yours.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
