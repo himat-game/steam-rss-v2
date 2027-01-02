@@ -6,6 +6,16 @@
     <description>steam_store_updates</description>
     <language>ja</language>
     <item>
+      <title>【正式発売】小小冒险村</title>
+      <link>https://store.steampowered.com/app/5801800/</link>
+      <description>正式発売</description>
+      <pubDate>Sat, 02 Jan 2027 04:37:28 GMT</pubDate>
+      <guid isPermaLink="false">c4ae98d8d65ada7243138fc61d536c2dc740fc7be618758f0d416a6a0bb458bc</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801800/26f78584bbb77eb897412cc03ca7c4359fdebda6/ss_26f78584bbb77eb897412cc03ca7c4359fdebda6.1920x1080.jpg?t=1798863592" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801800/26f78584bbb77eb897412cc03ca7c4359fdebda6/ss_26f78584bbb77eb897412cc03ca7c4359fdebda6.1920x1080.jpg?t=1798863592" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5801800/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801800/26f78584bbb77eb897412cc03ca7c4359fdebda6/ss_26f78584bbb77eb897412cc03ca7c4359fdebda6.1920x1080.jpg?t=1798863592"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;正式発売&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【発売日変更】Peel the Earth</title>
       <link>https://store.steampowered.com/app/5818620/</link>
       <description>2 Mar, 2027 → 25 Jan, 2027</description>
@@ -4994,16 +5004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887970/1616153e2e08ffc867d0dadd8d410dcba68d1900/ss_1616153e2e08ffc867d0dadd8d410dcba68d1900.1920x1080.jpg?t=1796971505" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887970/1616153e2e08ffc867d0dadd8d410dcba68d1900/ss_1616153e2e08ffc867d0dadd8d410dcba68d1900.1920x1080.jpg?t=1796971505" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/2887970/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887970/1616153e2e08ffc867d0dadd8d410dcba68d1900/ss_1616153e2e08ffc867d0dadd8d410dcba68d1900.1920x1080.jpg?t=1796971505"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Q4 2026 → Coming soon&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【発売日変更】Fix the Bugs</title>
-      <link>https://store.steampowered.com/app/3647500/</link>
-      <description>February 2027 → January 2027</description>
-      <pubDate>Fri, 01 Jan 2027 00:17:41 GMT</pubDate>
-      <guid isPermaLink="false">f14ddd15d009c9ccc7115cf289d7f5b5f01b8991132f67cc03fe04fb5f40ca3b</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3647500/76818100c131560c789d295ae1ab71949ba29c98/ss_76818100c131560c789d295ae1ab71949ba29c98.1920x1080.jpg?t=1798761294" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3647500/76818100c131560c789d295ae1ab71949ba29c98/ss_76818100c131560c789d295ae1ab71949ba29c98.1920x1080.jpg?t=1798761294" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/3647500/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3647500/76818100c131560c789d295ae1ab71949ba29c98/ss_76818100c131560c789d295ae1ab71949ba29c98.1920x1080.jpg?t=1798761294"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;February 2027 → January 2027&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
