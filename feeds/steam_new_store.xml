@@ -6,6 +6,16 @@
     <description>steam_new_store</description>
     <language>ja</language>
     <item>
+      <title>【新規公開】The Last Truck</title>
+      <link>https://store.steampowered.com/app/5916830/</link>
+      <description>Drive the last working truck 500 km north through a dead world. A 1–6 player online co-op road survival game: loot towns on foot, build your trailer into a rolling home, fight raiders, and outrun the Blackwave every night.</description>
+      <pubDate>Sat, 02 Jan 2027 02:37:29 GMT</pubDate>
+      <guid isPermaLink="false">ec0efa90d44a5b06925c5f1e873bc0a4bd57062c230782ce747f41df5f425aff</guid>
+      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5916830/25c9dfed91d847e113b0dc454f13f0b26a2b507a/ss_25c9dfed91d847e113b0dc454f13f0b26a2b507a.1920x1080.jpg?t=1798856576" />
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5916830/25c9dfed91d847e113b0dc454f13f0b26a2b507a/ss_25c9dfed91d847e113b0dc454f13f0b26a2b507a.1920x1080.jpg?t=1798856576" medium="image" />
+      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5916830/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5916830/25c9dfed91d847e113b0dc454f13f0b26a2b507a/ss_25c9dfed91d847e113b0dc454f13f0b26a2b507a.1920x1080.jpg?t=1798856576"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Drive the last working truck 500 km north through a dead world. A 1–6 player online co-op road survival game: loot towns on foot, build your trailer into a rolling home, fight raiders, and outrun the Blackwave every night.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>【新規公開】Coin Shop Simulator</title>
       <link>https://store.steampowered.com/app/6004100/</link>
       <description>Run your own coin shop. Crack open rolls, hunt for rare finds, grade your best coins and fill your albums. Serve customers and grow a tiny storefront into a numismatic empire with staff, coin shows, vaults and your own apartment upstairs.</description>
@@ -9994,16 +10004,6 @@
       <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874050/047ba973d1b250408f70fe3d5a54d9cd6e38520b/ss_047ba973d1b250408f70fe3d5a54d9cd6e38520b.1920x1080.jpg?t=1798566998" />
       <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874050/047ba973d1b250408f70fe3d5a54d9cd6e38520b/ss_047ba973d1b250408f70fe3d5a54d9cd6e38520b.1920x1080.jpg?t=1798566998" medium="image" />
       <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5874050/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874050/047ba973d1b250408f70fe3d5a54d9cd6e38520b/ss_047ba973d1b250408f70fe3d5a54d9cd6e38520b.1920x1080.jpg?t=1798566998"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Teacup! Is a beauty game inspired by early 2010 beauty flash games, the game contains a free creative mode that allows the player to customize on a variety of models, and a narrative story mode that looks at themes of body dysmorphia along with horror elements. &lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【新規公開】Tiny Medieval</title>
-      <link>https://store.steampowered.com/app/5850230/</link>
-      <description>Grow a tiny medieval village into a thriving realm. Claim new lands, gather wood, stone, iron and food, keep your settlers hopeful through harsh winters, trade and bargain with rival clans, and defend your homes from raids and monsters in a charming pixel-art world.</description>
-      <pubDate>Tue, 29 Dec 2026 18:02:35 GMT</pubDate>
-      <guid isPermaLink="false">9b7415b4b0c972cb0f15dd86e76e653278a0c5b68b52e63df2b4801abea22962</guid>
-      <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5850230/1d738d125f69c30b45ad4b47607fa4f693fc0336/ss_1d738d125f69c30b45ad4b47607fa4f693fc0336.1920x1080.jpg?t=1798566012" />
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5850230/1d738d125f69c30b45ad4b47607fa4f693fc0336/ss_1d738d125f69c30b45ad4b47607fa4f693fc0336.1920x1080.jpg?t=1798566012" medium="image" />
-      <content:encoded>&lt;p&gt;&lt;a href="https://store.steampowered.com/app/5850230/"&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5850230/1d738d125f69c30b45ad4b47607fa4f693fc0336/ss_1d738d125f69c30b45ad4b47607fa4f693fc0336.1920x1080.jpg?t=1798566012"/&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Grow a tiny medieval village into a thriving realm. Claim new lands, gather wood, stone, iron and food, keep your settlers hopeful through harsh winters, trade and bargain with rival clans, and defend your homes from raids and monsters in a charming pixel-art world.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
